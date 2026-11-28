@@ -3,6 +3,60 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "658",
+      "title": "Magnitude 6.7 earthquake — 62 km NNW of Yelizovo, Russia",
+      "category": "Environmental",
+      "organization": "Verification Pending",
+      "location": "62 km NNW of Yelizovo, Russia",
+      "summary": "Community Radar current event: \"Magnitude 6.7 earthquake — 62 km NNW of Yelizovo, Russia\" (USGS Significant Earthquakes, 2026-11-28). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
+      "plainSummary": "• Cause: Magnitude 6.7 earthquake — 62 km NNW of Yelizovo, Russia\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "USGS Significant Earthquakes",
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
+        "publishedAt": "2026-11-28T13:15:06.781Z",
+        "discoveredAt": "2026-11-28T15:02:43.508Z",
+        "proposedPairing": null,
+        "dedupeHash": "5fd349919ac7ff47ee8476942d7229c6ca74a3b1cf4caf4bdfc13584d39b756c"
+      }
+    },
+    {
+      "id": "659",
+      "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "FL — Orange (County)",
+      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-11-26). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
+      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4957 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4957",
+        "publishedAt": "2026-11-26T00:00:00.000Z",
+        "discoveredAt": "2026-11-28T15:02:43.703Z",
+        "proposedPairing": {
+          "bountyId": "511",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "b003e0d96c0f5063bbeae313a6e6b40cbbeabccc035e0fac2dd2848afa9f81a5"
+      }
+    },
+    {
       "id": "655",
       "title": "Gbadunola Orphanage Home gives learning materials to Lagos p",
       "category": "Classrooms",
@@ -1669,7 +1723,9 @@
     "d2654326f4ec3dc64bba7b93b7630de08f5f1d32190ecd5d0888a3ab2b710628",
     "59c7c38b7a82c41cb23dd54072ac5b3451abf26bf605ff1a7da5097af4e832ac",
     "db65b810141156d0f5532bf804c336e112a7abfa3ddc3dd38c5354fdff6dde5a",
-    "d4ec90cb8f10dca88ffa1ccbba8b20450c10972612428920de033b5a5dae110c"
+    "d4ec90cb8f10dca88ffa1ccbba8b20450c10972612428920de033b5a5dae110c",
+    "5fd349919ac7ff47ee8476942d7229c6ca74a3b1cf4caf4bdfc13584d39b756c",
+    "b003e0d96c0f5063bbeae313a6e6b40cbbeabccc035e0fac2dd2848afa9f81a5"
   ],
-  "nextId": 658
+  "nextId": 660
 }
