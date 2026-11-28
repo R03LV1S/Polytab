@@ -4,12 +4,12 @@
   "chainId": 8453,
   "balanceWei": "0",
   "nonce": 0,
-  "lastBlock": 63419930,
-  "incomingErc20SinceLastCheck": 0,
-  "logScanNote": null,
+  "lastBlock": 63558309,
+  "incomingErc20SinceLastCheck": null,
+  "logScanNote": "log scan skipped: https://mainnet.base.org rate limit: {\"code\":-32011,\"message\":\"request limit reached\"}",
   "allowedSweeps": [],
   "seenLogTxs": [],
-  "lastCheckUtc": "2026-11-28T13:59:20.442Z",
+  "lastCheckUtc": "2026-11-28T21:40:36.293Z",
   "lastStatus": "ok",
   "endpointUsed": "https://1rpc.io/base"
 }
