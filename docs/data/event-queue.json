@@ -3,6 +3,35 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "661",
+      "title": "Magnitude 7.4 earthquake — 295 km ESE of Attu Station, Alaska",
+      "category": "Environmental",
+      "organization": "Save the Children",
+      "location": "295 km ESE of Attu Station, Alaska",
+      "summary": "Community Radar current event: \"Magnitude 7.4 earthquake — 295 km ESE of Attu Station, Alaska\" (USGS Significant Earthquakes, 2026-11-30). Proposed pairing with verified organization Save the Children (Projects bounty #16) — pending governance verification.",
+      "plainSummary": "• Cause: Magnitude 7.4 earthquake — 295 km ESE of Attu Station, Alaska\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "USGS Significant Earthquakes",
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+        "publishedAt": "2026-11-30T03:07:41.480Z",
+        "discoveredAt": "2026-11-30T06:10:02.427Z",
+        "proposedPairing": {
+          "bountyId": "16",
+          "organization": "Save the Children",
+          "keywordMatches": 2
+        },
+        "dedupeHash": "89982bbd4ccf6b67e676b8e9f5326c6f5b2b69c8f525a337c43802c467a7cafb"
+      }
+    },
+    {
       "id": "660",
       "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
       "category": "Environmental",
@@ -1664,35 +1693,6 @@
         "proposedPairing": null,
         "dedupeHash": "b925120c60ad1cef1a3111324996cbf742b7d17ad6b47db91e4479d2207e9a3e"
       }
-    },
-    {
-      "id": "602",
-      "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
-      "category": "Environmental",
-      "organization": "World Central Kitchen",
-      "location": "NM — Jicarilla Apache Indian Reservation",
-      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-10-26). Proposed pairing with verified organization World Central Kitchen (Projects bounty #4) — pending governance verification.",
-      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/3660 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "FEMA OpenFEMA (public domain)",
-        "sourceUrl": "https://www.fema.gov/disaster/3660",
-        "publishedAt": "2026-10-26T00:00:00.000Z",
-        "discoveredAt": "2026-11-10T03:58:48.161Z",
-        "proposedPairing": {
-          "bountyId": "4",
-          "organization": "World Central Kitchen",
-          "keywordMatches": 2
-        },
-        "dedupeHash": "fc56d86f304ca0c2bacb2e8cb1417bd34ddc00309cda91ed61d6b84b3000e470"
-      }
     }
   ],
   "processedHashes": [
@@ -1755,7 +1755,8 @@
     "d4ec90cb8f10dca88ffa1ccbba8b20450c10972612428920de033b5a5dae110c",
     "5fd349919ac7ff47ee8476942d7229c6ca74a3b1cf4caf4bdfc13584d39b756c",
     "b003e0d96c0f5063bbeae313a6e6b40cbbeabccc035e0fac2dd2848afa9f81a5",
-    "79f7736e05d11639c8913b35c4ed33367b1265153912ef3172d19ce1b49b7a7c"
+    "79f7736e05d11639c8913b35c4ed33367b1265153912ef3172d19ce1b49b7a7c",
+    "89982bbd4ccf6b67e676b8e9f5326c6f5b2b69c8f525a337c43802c467a7cafb"
   ],
-  "nextId": 661
+  "nextId": 662
 }
