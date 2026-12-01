@@ -3,6 +3,31 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "662",
+      "title": "Magnitude 6.8 earthquake — 4 km ESE of Nueva Palestina, Mexico",
+      "category": "Environmental",
+      "organization": "Verification Pending",
+      "location": "4 km ESE of Nueva Palestina, Mexico",
+      "summary": "Community Radar current event: \"Magnitude 6.8 earthquake — 4 km ESE of Nueva Palestina, Mexico\" (USGS Significant Earthquakes, 2026-11-30). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
+      "plainSummary": "• Cause: Magnitude 6.8 earthquake — 4 km ESE of Nueva Palestina, Mexico\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "USGS Significant Earthquakes",
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
+        "publishedAt": "2026-11-30T13:36:01.024Z",
+        "discoveredAt": "2026-12-01T01:02:19.202Z",
+        "proposedPairing": null,
+        "dedupeHash": "0c4d8b1aabb78d4d957eea75fc9b4043792e89335e30fb10ac7aff4fb7696008"
+      }
+    },
+    {
       "id": "661",
       "title": "Magnitude 7.4 earthquake — 295 km ESE of Attu Station, Alaska",
       "category": "Environmental",
@@ -1668,31 +1693,6 @@
         },
         "dedupeHash": "79fbef738083bdae5a9f1d72627029690dcc7ea69801eb7e732c4b8561d757ad"
       }
-    },
-    {
-      "id": "601",
-      "title": "Hurricane — HURRICANE ISAIAS — (DR)",
-      "category": "Environmental",
-      "organization": "Verification Pending",
-      "location": "FL — Bay (County)",
-      "summary": "Community Radar current event: \"Hurricane — HURRICANE ISAIAS — (DR)\" (FEMA OpenFEMA (public domain), 2026-10-27). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
-      "plainSummary": "• Cause: Hurricane — HURRICANE ISAIAS — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4955 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "FEMA OpenFEMA (public domain)",
-        "sourceUrl": "https://www.fema.gov/disaster/4955",
-        "publishedAt": "2026-10-27T00:00:00.000Z",
-        "discoveredAt": "2026-11-10T03:58:48.160Z",
-        "proposedPairing": null,
-        "dedupeHash": "b925120c60ad1cef1a3111324996cbf742b7d17ad6b47db91e4479d2207e9a3e"
-      }
     }
   ],
   "processedHashes": [
@@ -1756,7 +1756,8 @@
     "5fd349919ac7ff47ee8476942d7229c6ca74a3b1cf4caf4bdfc13584d39b756c",
     "b003e0d96c0f5063bbeae313a6e6b40cbbeabccc035e0fac2dd2848afa9f81a5",
     "79f7736e05d11639c8913b35c4ed33367b1265153912ef3172d19ce1b49b7a7c",
-    "89982bbd4ccf6b67e676b8e9f5326c6f5b2b69c8f525a337c43802c467a7cafb"
+    "89982bbd4ccf6b67e676b8e9f5326c6f5b2b69c8f525a337c43802c467a7cafb",
+    "0c4d8b1aabb78d4d957eea75fc9b4043792e89335e30fb10ac7aff4fb7696008"
   ],
-  "nextId": 662
+  "nextId": 663
 }
