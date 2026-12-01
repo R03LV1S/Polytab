@@ -1,11 +1,11 @@
 {
   "schema_version": "3.0.0",
-  "generated_at_utc": "2026-11-30T08:30:08.976Z",
-  "total_verified_orgs": 24112,
+  "generated_at_utc": "2026-12-01T02:15:01.637Z",
+  "total_verified_orgs": 24114,
   "total_shards": 108,
   "summary_metrics": {
-    "added_this_cycle": 1,
-    "updated_this_cycle": 5,
+    "added_this_cycle": 2,
+    "updated_this_cycle": 19,
     "irs_revoked_purged_this_cycle": 0
   },
   "shards": [
@@ -245,7 +245,7 @@
       "country_iso2": "GB",
       "admin1_state_province": "ENG-WLS",
       "count": 5017,
-      "sha256": "fbaea1a9fff2eafde9fc92a335af2e1f7ec8ec82f396eb0c98d75efa54d4a12a"
+      "sha256": "59a749e6c2304ba1259f1fe85f4875514204a8cad0bcf8023ad5afcba367c6dd"
     },
     {
       "shard": "orgs/GB/NATIONAL.json",
@@ -279,8 +279,8 @@
       "shard": "orgs/GT/NATIONAL.json",
       "country_iso2": "GT",
       "admin1_state_province": "NATIONAL",
-      "count": 2,
-      "sha256": "29801bc2e9631502026c51a5d642307e368b0c84f3e971fcd55594164f552e50"
+      "count": 3,
+      "sha256": "6ae7f795308dc34ae519a91e884c99e25d9f2831e7fab19d7e39c99b78a3bbae"
     },
     {
       "shard": "orgs/GW/NATIONAL.json",
@@ -329,7 +329,7 @@
       "country_iso2": "IN",
       "admin1_state_province": "NATIONAL",
       "count": 36,
-      "sha256": "38cb438eef5574a343ebbc9a40c2fae09a7a544189521e7b990a8b65af5b14f8"
+      "sha256": "cde33b48b03c872525bee3a600093e53d380de27d8f5399d76bb90cce27c1a8e"
     },
     {
       "shard": "orgs/IQ/NATIONAL.json",
@@ -511,7 +511,7 @@
       "country_iso2": "NL",
       "admin1_state_province": "NATIONAL",
       "count": 5661,
-      "sha256": "661a93c8c0258a83c2f0dafbbe56588ce163d7eb10c082310321e022bbdb3dac"
+      "sha256": "4e0b1b07bb8962716ffcea8a02e93dedc24947bcfc2054669c955cc74e4561f9"
     },
     {
       "shard": "orgs/NO/NATIONAL.json",
@@ -609,7 +609,7 @@
       "country_iso2": "SE",
       "admin1_state_province": "NATIONAL",
       "count": 86,
-      "sha256": "9993d43ec8d2df1406c24d4256ff6dbd46446478f644dc6fd28cb709ad73e822"
+      "sha256": "e45f3be82563a73a57f9bddf335171042bfcd8eff152c4f0866e1f826cc0fd81"
     },
     {
       "shard": "orgs/SG/NATIONAL.json",
@@ -728,7 +728,7 @@
       "country_iso2": "US",
       "admin1_state_province": "NATIONAL",
       "count": 163,
-      "sha256": "298d0b0dfddba151b046e67ed522e2129ce4ec2c10242397bba803536d977640"
+      "sha256": "566a7e98e0756aa3d53819b990f0a9b2dc725e6b2994428a0f67e77d7b0cdcba"
     },
     {
       "shard": "orgs/VN/NATIONAL.json",
@@ -748,8 +748,8 @@
       "shard": "orgs/ZA/NATIONAL.json",
       "country_iso2": "ZA",
       "admin1_state_province": "NATIONAL",
-      "count": 38,
-      "sha256": "e3f8f82c4fd5e93f67bd1ceb7c50cc5ee589e8e3c7c76ad8bb81331d0f2c2a8f"
+      "count": 39,
+      "sha256": "00147eafb0500bc9fadcd65953ccb2488a3c913f21c74a0446517eab6c0601bc"
     },
     {
       "shard": "orgs/ZM/NATIONAL.json",

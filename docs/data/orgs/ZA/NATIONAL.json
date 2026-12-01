@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "ZA",
   "admin1_state_province": "NATIONAL",
-  "count": 38,
+  "count": 39,
   "organizations": [
     {
       "registry_id": "IATI-ZA:XI-BRIDGE-3665722432",
@@ -25,6 +25,28 @@
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
       "last_verified_utc": "2026-11-18T00:24:43.357Z",
       "integrity_sha256": "cb5b5104290164b0e183de71ddf88b648005acc19a9ad0853bbc2770a6957630"
+    },
+    {
+      "registry_id": "IATI-ZA:XI-GRID-GRID_415021_3",
+      "name": "South African Medical Research Council",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_80",
+        "IATI_DATASETS_PUBLISHED_1"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-01T02:15:01.478Z",
+      "integrity_sha256": "0874d2c92f37c1018340d7f52c4f182800d0fd4edd75f6c1b974b283870ad4d1"
     },
     {
       "registry_id": "IATI-ZA:XI-GRID-GRID_7836_A",
