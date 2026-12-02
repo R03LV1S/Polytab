@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "SE",
   "admin1_state_province": "NATIONAL",
-  "count": 86,
+  "count": 87,
   "organizations": [
     {
       "registry_id": "IATI-SE:SE-ON-202100-2817",
@@ -932,6 +932,28 @@
       "integrity_sha256": "4036b684df8d1ed9ffca50406078ba8b53f0b8186c0b2fe1d9cac5554c1f592d"
     },
     {
+      "registry_id": "IATI-SE:SE-ON-802407-2160",
+      "name": "Män för Jämställdhet",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_22",
+        "IATI_DATASETS_PUBLISHED_1"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-02T02:42:16.272Z",
+      "integrity_sha256": "277847f11b83f714ab2bec59f7625b86cf54500d7966de77e787081ae621c67a"
+    },
+    {
       "registry_id": "IATI-SE:SE-ON-802407-6419",
       "name": "Swedish International Liberal Centre",
       "status": "ACTIVE",
@@ -1493,7 +1515,8 @@
         "IATI_STANDARD_OPEN_DATA_PUBLISHER",
         "IATI_ORG_TYPE_24",
         "IATI_DATASETS_PUBLISHED_1",
-        "IATI_ORG_TYPE_22"
+        "IATI_ORG_TYPE_22",
+        "IATI_DATASETS_PUBLISHED_2"
       ],
       "location": {
         "country_iso2": "SE",
@@ -1503,7 +1526,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-11-25T08:41:45.174Z",
+      "last_verified_utc": "2026-12-02T02:42:16.273Z",
       "integrity_sha256": "107f44e145f181aea85cd4edb9fbbac7927410ea320ff19ca637db30e09800f2"
     },
     {

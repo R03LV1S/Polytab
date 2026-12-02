@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "NL",
   "admin1_state_province": "NATIONAL",
-  "count": 5661,
+  "count": 5662,
   "organizations": [
     {
       "registry_id": "IATI-NL:MM-MHA-0295",
@@ -770,7 +770,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-12-01T02:15:01.478Z",
+      "last_verified_utc": "2026-12-02T02:42:16.274Z",
       "integrity_sha256": "5e61391c4e9f0d42de1cb46e86190626d47803780f8c54a8fa3096795d3bd734"
     },
     {
@@ -49262,7 +49262,7 @@
     },
     {
       "registry_id": "NL-RSIN:002960680",
-      "name": "Stichting Wijkcentrum D??oude Stadt",
+      "name": "Stichting Wijkcentrum D'oude Stadt",
       "status": "ACTIVE",
       "verification_tier": "TIER_1_AUDITED",
       "audit_verified": true,
@@ -49277,8 +49277,8 @@
       },
       "website": null,
       "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
-      "last_verified_utc": "2026-11-17T07:58:59.581Z",
-      "integrity_sha256": "09879102949708e1379fc6309a0406f66a23a13e179b0407bc097c0e9a489c76"
+      "last_verified_utc": "2026-12-02T02:42:11.726Z",
+      "integrity_sha256": "de33e69afa0360071d2fcdc7b4a7eb1a000aa79d4a97682faf28973c329284e2"
     },
     {
       "registry_id": "NL-RSIN:002960801",
@@ -49402,7 +49402,7 @@
     },
     {
       "registry_id": "NL-RSIN:002961593",
-      "name": "Stichting Wijkcentrum De Pijp",
+      "name": "Stichting Netwerk De Pijp",
       "status": "ACTIVE",
       "verification_tier": "TIER_1_AUDITED",
       "audit_verified": true,
@@ -49417,8 +49417,8 @@
       },
       "website": null,
       "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
-      "last_verified_utc": "2026-11-17T07:58:59.581Z",
-      "integrity_sha256": "4dd772396c0d513f6057b31f25f61f5ffdd45acc69715c19b8f8be995bbba4f5"
+      "last_verified_utc": "2026-12-02T02:42:11.726Z",
+      "integrity_sha256": "008657b60287505c53cdd5746c30b96cec22bc784ab3ff1d3a65f6809a54d863"
     },
     {
       "registry_id": "NL-RSIN:002961702",
@@ -51982,7 +51982,7 @@
     },
     {
       "registry_id": "NL-RSIN:003000308",
-      "name": "Ver. Scholen M.d. Bijbel V. Basisond. Ouddorp",
+      "name": "Vereniging Tot Stichting En Instandhouding Van Scholen Met De Bijbel Voor Basisonderwijs Op Gerefo",
       "status": "ACTIVE",
       "verification_tier": "TIER_1_AUDITED",
       "audit_verified": true,
@@ -51997,8 +51997,8 @@
       },
       "website": null,
       "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
-      "last_verified_utc": "2026-11-17T07:58:59.582Z",
-      "integrity_sha256": "f77f11942f75f49eb51200f1c4546919c7fbf3187c92e6533beb571cec52e317"
+      "last_verified_utc": "2026-12-02T02:42:11.727Z",
+      "integrity_sha256": "225eb6e378e2d9c0e191d7384bb01ae3b95ef391c3d90e7c448f5081132f017c"
     },
     {
       "registry_id": "NL-RSIN:003001775",
@@ -113599,6 +113599,26 @@
       "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
       "last_verified_utc": "2026-11-24T09:58:12.793Z",
       "integrity_sha256": "a4d95efff992ed4fe43191778541675d2ef1ad060b494e59b3202a3e06d262a7"
+    },
+    {
+      "registry_id": "NL-RSIN:801463166",
+      "name": "Stichting Boerboom-den Daas",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "NL_BELASTINGDIENST_ANBI_TAX_EXEMPT_DECISION"
+      ],
+      "location": {
+        "country_iso2": "NL",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
+      "last_verified_utc": "2026-12-02T02:42:11.736Z",
+      "integrity_sha256": "653a53eeabf992787f0f6b05931e9f2d09632487dd458dbb341027de1446e226"
     }
   ]
 }

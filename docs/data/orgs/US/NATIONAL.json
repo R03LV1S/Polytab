@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "US",
   "admin1_state_province": "NATIONAL",
-  "count": 163,
+  "count": 164,
   "organizations": [
     {
       "registry_id": "IATI-US:061660068",
@@ -423,6 +423,28 @@
       "integrity_sha256": "3c6f6a56e2af59d75ecba75b32475ddec1f7fe785ba46d55a1b37e3b33785cc6"
     },
     {
+      "registry_id": "IATI-US:US-EIN-13-1624102",
+      "name": "National Audubon Society",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_22",
+        "IATI_DATASETS_PUBLISHED_2"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-02T02:42:16.269Z",
+      "integrity_sha256": "35166cf6113350d59dda72538487cd9a11d11b45614a787a59ab825b0ff8a243"
+    },
+    {
       "registry_id": "IATI-US:US-EIN-13-1624114",
       "name": "Near East Foundation (NEF USA)",
       "status": "ACTIVE",
@@ -662,7 +684,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-12-01T02:15:01.478Z",
+      "last_verified_utc": "2026-12-02T02:42:16.274Z",
       "integrity_sha256": "90faa7a2f9039127879069098a9a1619bd32a19ddbfeaad608aca89e3e6e2321"
     },
     {
