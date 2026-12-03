@@ -3,6 +3,89 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "663",
+      "title": "Hurricane — HURRICANE ISAIAS — (DR)",
+      "category": "Environmental",
+      "organization": "Verification Pending",
+      "location": "AL — Sumter (County)",
+      "summary": "Community Radar current event: \"Hurricane — HURRICANE ISAIAS — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-01). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
+      "plainSummary": "• Cause: Hurricane — HURRICANE ISAIAS — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4963 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4963",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "discoveredAt": "2026-12-03T06:14:59.097Z",
+        "proposedPairing": null,
+        "dedupeHash": "06d16ee7cdfc522f294cdab0a4e2dbf53ef76cf738b408d9f83eef9d6b293882"
+      }
+    },
+    {
+      "id": "664",
+      "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "FL — Seminole (County)",
+      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-11-26). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
+      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4957 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4957",
+        "publishedAt": "2026-11-26T00:00:00.000Z",
+        "discoveredAt": "2026-12-03T06:14:59.281Z",
+        "proposedPairing": {
+          "bountyId": "511",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "6bedf358b0349e171b6b73f890ee64a946591979363c301d3a991188ac6a6e68"
+      }
+    },
+    {
+      "id": "665",
+      "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "FL — Hardee (County)",
+      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-11-24). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
+      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4956 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4956",
+        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "discoveredAt": "2026-12-03T06:14:59.452Z",
+        "proposedPairing": {
+          "bountyId": "511",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "9dbcc80fe24da842f3ad7949a9de50673f02ffb09674ddd4b0c2644016b212f0"
+      }
+    },
+    {
       "id": "662",
       "title": "Magnitude 6.8 earthquake — 4 km ESE of Nueva Palestina, Mexico",
       "category": "Environmental",
@@ -1606,93 +1689,6 @@
         "proposedPairing": null,
         "dedupeHash": "65b8dfa20a692d87ddf3b9c9aef5d6fd3c6dd44b70c2225448d0a5690d19e229"
       }
-    },
-    {
-      "id": "604",
-      "title": "FIRST - PERSON : The government must let the Church fulfill its responsibility to the orphan • Biblical Recorder",
-      "category": "Classrooms",
-      "organization": "Fisher House Foundation",
-      "location": "United States",
-      "summary": "Community Radar current event: \"FIRST - PERSON : The government must let the Church fulfill its responsibility to the orphan • Biblical Recorder\" (GDELT (brnow.org), 2026-11-05). Proposed pairing with verified organization Fisher House Foundation (Projects bounty #501) — pending governance verification.",
-      "plainSummary": "• Cause: FIRST - PERSON : The government must let the Church fulfill its responsibility to the orphan • Biblical Recorder\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.brnow.org/opinions/voices-opinion/first-person-the-government-must-let-the-church-fulfill-its-responsibility-to-the-orphan/ (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (brnow.org)",
-        "sourceUrl": "https://www.brnow.org/opinions/voices-opinion/first-person-the-government-must-let-the-church-fulfill-its-responsibility-to-the-orphan/",
-        "publishedAt": "2026-11-05T22:00:00.000Z",
-        "discoveredAt": "2026-11-11T02:48:44.701Z",
-        "proposedPairing": {
-          "bountyId": "501",
-          "organization": "Fisher House Foundation",
-          "keywordMatches": 2
-        },
-        "dedupeHash": "f58510df800d78550aa68677002dff345e91db240d69ee6f65810df85996b49b"
-      }
-    },
-    {
-      "id": "605",
-      "title": "State - Level Children Festival MAHAK - 2026 Kicks Off at Kalinga Stadium - Pragativadi I Latest Odisha News in English…",
-      "category": "Accessibility & Universal Design",
-      "organization": "Pratham",
-      "location": "India",
-      "summary": "Community Radar current event: \"State - Level Children Festival MAHAK - 2026 Kicks Off at Kalinga Stadium - Pragativadi I Latest Odisha News in English I Breaking News\" (GDELT (pragativadi.com), 2026-11-03). Proposed pairing with verified organization Pratham (Projects bounty #410) — pending governance verification.",
-      "plainSummary": "• Cause: State - Level Children Festival MAHAK - 2026 Kicks Off at Kalinga Stadium - Pragativadi I Latest Odisha News in English I Breaking News\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://pragativadi.com/state-level-childrens-festival-mahak-2026-kicks-off-at-kalinga-stadium/ (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (pragativadi.com)",
-        "sourceUrl": "https://pragativadi.com/state-level-childrens-festival-mahak-2026-kicks-off-at-kalinga-stadium/",
-        "publishedAt": "2026-11-03T11:15:00.000Z",
-        "discoveredAt": "2026-11-11T02:48:44.703Z",
-        "proposedPairing": {
-          "bountyId": "410",
-          "organization": "Pratham",
-          "keywordMatches": 3
-        },
-        "dedupeHash": "cda40fd34dd2672056ab1e05917e500207bbe2126c10be40bfc1bd4edfab9dee"
-      }
-    },
-    {
-      "id": "606",
-      "title": "Unregistered shelter homes leave children beyond effective oversight",
-      "category": "Accessibility & Universal Design",
-      "organization": "RedRover",
-      "location": "Pakistan",
-      "summary": "Community Radar current event: \"Unregistered shelter homes leave children beyond effective oversight\" (GDELT (tribune.com.pk), 2026-10-27). Proposed pairing with verified organization RedRover (Projects bounty #305) — pending governance verification.",
-      "plainSummary": "• Cause: Unregistered shelter homes leave children beyond effective oversight\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://tribune.com.pk/story/2637138/unregistered-shelter-homes-leave-children-beyond-effective-oversight-1 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (tribune.com.pk)",
-        "sourceUrl": "https://tribune.com.pk/story/2637138/unregistered-shelter-homes-leave-children-beyond-effective-oversight-1",
-        "publishedAt": "2026-10-27T05:15:00.000Z",
-        "discoveredAt": "2026-11-11T02:48:44.704Z",
-        "proposedPairing": {
-          "bountyId": "305",
-          "organization": "RedRover",
-          "keywordMatches": 3
-        },
-        "dedupeHash": "79fbef738083bdae5a9f1d72627029690dcc7ea69801eb7e732c4b8561d757ad"
-      }
     }
   ],
   "processedHashes": [
@@ -1757,7 +1753,10 @@
     "b003e0d96c0f5063bbeae313a6e6b40cbbeabccc035e0fac2dd2848afa9f81a5",
     "79f7736e05d11639c8913b35c4ed33367b1265153912ef3172d19ce1b49b7a7c",
     "89982bbd4ccf6b67e676b8e9f5326c6f5b2b69c8f525a337c43802c467a7cafb",
-    "0c4d8b1aabb78d4d957eea75fc9b4043792e89335e30fb10ac7aff4fb7696008"
+    "0c4d8b1aabb78d4d957eea75fc9b4043792e89335e30fb10ac7aff4fb7696008",
+    "06d16ee7cdfc522f294cdab0a4e2dbf53ef76cf738b408d9f83eef9d6b293882",
+    "6bedf358b0349e171b6b73f890ee64a946591979363c301d3a991188ac6a6e68",
+    "9dbcc80fe24da842f3ad7949a9de50673f02ffb09674ddd4b0c2644016b212f0"
   ],
-  "nextId": 663
+  "nextId": 666
 }
