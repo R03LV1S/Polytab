@@ -3,6 +3,176 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "666",
+      "title": "Hurricane — HURRICANE ISAIAS — (DR)",
+      "category": "Environmental",
+      "organization": "Verification Pending",
+      "location": "AL — Butler (County)",
+      "summary": "Community Radar current event: \"Hurricane — HURRICANE ISAIAS — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-01). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
+      "plainSummary": "• Cause: Hurricane — HURRICANE ISAIAS — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4963 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4963",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "discoveredAt": "2026-12-04T07:31:28.378Z",
+        "proposedPairing": null,
+        "dedupeHash": "8a98310b0906186356e411e43d464d02b361f89dd8f5b9642e4e228eb60ed1eb"
+      }
+    },
+    {
+      "id": "667",
+      "title": "Flood — SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "NM — Socorro (County)",
+      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-01). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
+      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4964 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4964",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "discoveredAt": "2026-12-04T07:31:28.569Z",
+        "proposedPairing": {
+          "bountyId": "511",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "dc95f98b73d831ed00a961b4b8a5ae4bf906a9f642933e9a8ce4c7181d4aee15"
+      }
+    },
+    {
+      "id": "668",
+      "title": "Severe Storm — SEVERE STORM AND STRAIGHT-LINE WINDS — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "SD — Rosebud Indian Reservation",
+      "summary": "Community Radar current event: \"Severe Storm — SEVERE STORM AND STRAIGHT-LINE WINDS — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-01). Proposed pairing with verified organization World Central Kitchen (Projects bounty #505) — pending governance verification.",
+      "plainSummary": "• Cause: Severe Storm — SEVERE STORM AND STRAIGHT-LINE WINDS — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4960 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4960",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "discoveredAt": "2026-12-04T07:31:28.726Z",
+        "proposedPairing": {
+          "bountyId": "505",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 4
+        },
+        "dedupeHash": "8034eea89da4022da5b80a685a032aad3d7693055815298d7514ebe88f068a9a"
+      }
+    },
+    {
+      "id": "669",
+      "title": "Severe Storm — SEVERE STORMS AND STRAIGHT-LINE WINDS — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "KS — Wyandotte (County)",
+      "summary": "Community Radar current event: \"Severe Storm — SEVERE STORMS AND STRAIGHT-LINE WINDS — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-01). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
+      "plainSummary": "• Cause: Severe Storm — SEVERE STORMS AND STRAIGHT-LINE WINDS — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4958 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4958",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "discoveredAt": "2026-12-04T07:31:28.867Z",
+        "proposedPairing": {
+          "bountyId": "511",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 4
+        },
+        "dedupeHash": "c1507d052b7df6752b7a8c6541144ab68da046c94e358ae1f964b7cf01586062"
+      }
+    },
+    {
+      "id": "670",
+      "title": "Flood — SEVERE STORMS, FLOODING, LANDSLIDES, AND MUDSLIDES — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "CO — Archuleta (County)",
+      "summary": "Community Radar current event: \"Flood — SEVERE STORMS, FLOODING, LANDSLIDES, AND MUDSLIDES — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-01). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
+      "plainSummary": "• Cause: Flood — SEVERE STORMS, FLOODING, LANDSLIDES, AND MUDSLIDES — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4966 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4966",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "discoveredAt": "2026-12-04T07:31:29.039Z",
+        "proposedPairing": {
+          "bountyId": "511",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "8ca4947ece84f7457fe38d328c4d24266b2bcdf2905ac74afd1276ee3eb2ba12"
+      }
+    },
+    {
+      "id": "671",
+      "title": "Severe Storm — SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "KS — Mitchell (County)",
+      "summary": "Community Radar current event: \"Severe Storm — SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-01). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
+      "plainSummary": "• Cause: Severe Storm — SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4965 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4965",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "discoveredAt": "2026-12-04T07:31:29.195Z",
+        "proposedPairing": {
+          "bountyId": "511",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "b95368beed50138802178903efcd7ca7a2dd54a0233d08f4d0f965a40b628481"
+      }
+    },
+    {
       "id": "663",
       "title": "Hurricane — HURRICANE ISAIAS — (DR)",
       "category": "Environmental",
@@ -1519,176 +1689,6 @@
         },
         "dedupeHash": "e6d025d8223f937cf7f2696130c95c9655a63c322306b7233d33f20386810d75"
       }
-    },
-    {
-      "id": "607",
-      "title": "Sports For Kids Foundation fundraiser helps children and families",
-      "category": "Accessibility & Universal Design",
-      "organization": "Fisher House Foundation",
-      "location": "United States",
-      "summary": "Community Radar current event: \"Sports For Kids Foundation fundraiser helps children and families\" (GDELT (ketv.com), 2026-11-09). Proposed pairing with verified organization Fisher House Foundation (Projects bounty #501) — pending governance verification.",
-      "plainSummary": "• Cause: Sports For Kids Foundation fundraiser helps children and families\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.ketv.com/article/la-vista-garage-sale-raises-money/74370382 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (ketv.com)",
-        "sourceUrl": "https://www.ketv.com/article/la-vista-garage-sale-raises-money/74370382",
-        "publishedAt": "2026-11-09T05:00:00.000Z",
-        "discoveredAt": "2026-11-12T23:24:53.961Z",
-        "proposedPairing": {
-          "bountyId": "501",
-          "organization": "Fisher House Foundation",
-          "keywordMatches": 8
-        },
-        "dedupeHash": "106d256fb88521b6051ccd02de5744de6ebc3f76be0bb009825fdcf70f07c5ba"
-      }
-    },
-    {
-      "id": "608",
-      "title": "Flu shots to children under anesthesia raises questions about parental consent",
-      "category": "Accessibility & Universal Design",
-      "organization": "Canine Companions",
-      "location": "United States",
-      "summary": "Community Radar current event: \"Flu shots to children under anesthesia raises questions about parental consent\" (GDELT (cities929.com), 2026-11-08). Proposed pairing with verified organization Canine Companions (Projects bounty #502) — pending governance verification.",
-      "plainSummary": "• Cause: Flu shots to children under anesthesia raises questions about parental consent\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.cities929.com/2026/11/08/flu-shots-to-children-under-anesthesia-raises-questions-about-parental-consent/ (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (cities929.com)",
-        "sourceUrl": "https://www.cities929.com/2026/11/08/flu-shots-to-children-under-anesthesia-raises-questions-about-parental-consent/",
-        "publishedAt": "2026-11-08T20:30:00.000Z",
-        "discoveredAt": "2026-11-12T23:24:53.986Z",
-        "proposedPairing": {
-          "bountyId": "502",
-          "organization": "Canine Companions",
-          "keywordMatches": 11
-        },
-        "dedupeHash": "9e9584275cd9cb848f02b19bfe2edf18f1d1b55dead77d5caf607223029aa834"
-      }
-    },
-    {
-      "id": "609",
-      "title": "DISABILITY INCLUSION : Persons with disabilities demand action beyond policies",
-      "category": "Accessibility & Universal Design",
-      "organization": "Best Buddies International",
-      "location": "Uganda",
-      "summary": "Community Radar current event: \"DISABILITY INCLUSION : Persons with disabilities demand action beyond policies\" (GDELT (ntv.co.ug), 2026-11-08). Proposed pairing with verified organization Best Buddies International (Projects bounty #503) — pending governance verification.",
-      "plainSummary": "• Cause: DISABILITY INCLUSION : Persons with disabilities demand action beyond policies\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://ntv.co.ug/news/disability-inclusion-persons-with-disabilities-demand-action-beyond-policies (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (ntv.co.ug)",
-        "sourceUrl": "https://ntv.co.ug/news/disability-inclusion-persons-with-disabilities-demand-action-beyond-policies",
-        "publishedAt": "2026-11-08T13:30:00.000Z",
-        "discoveredAt": "2026-11-12T23:24:54.005Z",
-        "proposedPairing": {
-          "bountyId": "503",
-          "organization": "Best Buddies International",
-          "keywordMatches": 9
-        },
-        "dedupeHash": "02361d4160f0655a148493af2acb5518d30e3dda17f8a95a818e285cd78e2141"
-      }
-    },
-    {
-      "id": "610",
-      "title": "Wrong to undo protections for Maine children with disabilities",
-      "category": "Accessibility & Universal Design",
-      "organization": "Morgan's Wonderland Inclusion Foundation",
-      "location": "United States",
-      "summary": "Community Radar current event: \"Wrong to undo protections for Maine children with disabilities\" (GDELT (pressherald.com), 2026-11-08). Proposed pairing with verified organization Morgan's Wonderland Inclusion Foundation (Projects bounty #504) — pending governance verification.",
-      "plainSummary": "• Cause: Wrong to undo protections for Maine children with disabilities\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.pressherald.com/2026/11/08/wrong-to-undo-protections-for-maine-children-with-disabilities-opinion/ (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (pressherald.com)",
-        "sourceUrl": "https://www.pressherald.com/2026/11/08/wrong-to-undo-protections-for-maine-children-with-disabilities-opinion/",
-        "publishedAt": "2026-11-08T10:30:00.000Z",
-        "discoveredAt": "2026-11-12T23:24:54.022Z",
-        "proposedPairing": {
-          "bountyId": "504",
-          "organization": "Morgan's Wonderland Inclusion Foundation",
-          "keywordMatches": 7
-        },
-        "dedupeHash": "6ccc62aa0a0aa057eda4e260c158a8c4658672b63aa4851d7e573ec0e4a7f674"
-      }
-    },
-    {
-      "id": "611",
-      "title": "Its befuddling says Surrey disabled children charity founder who facing losing job over DWP cuts",
-      "category": "Accessibility & Universal Design",
-      "organization": "Plan International",
-      "location": "United Kingdom",
-      "summary": "Community Radar current event: \"Its befuddling says Surrey disabled children charity founder who facing losing job over DWP cuts\" (GDELT (getsurrey.co.uk), 2026-10-24). Proposed pairing with verified organization Plan International (Projects bounty #40003) — pending governance verification.",
-      "plainSummary": "• Cause: Its befuddling says Surrey disabled children charity founder who facing losing job over DWP cuts\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.getsurrey.co.uk/news/surrey-news/its-befuddling-says-surrey-disabled-34797466 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (getsurrey.co.uk)",
-        "sourceUrl": "https://www.getsurrey.co.uk/news/surrey-news/its-befuddling-says-surrey-disabled-34797466",
-        "publishedAt": "2026-10-24T13:45:00.000Z",
-        "discoveredAt": "2026-11-12T23:24:54.040Z",
-        "proposedPairing": {
-          "bountyId": "40003",
-          "organization": "Plan International",
-          "keywordMatches": 3
-        },
-        "dedupeHash": "a58ef3b99cae92c8ba9a0bc05b28647f886b348d1617ab8b70ccd7188be095e7"
-      }
-    },
-    {
-      "id": "603",
-      "title": "Hardwick Child Haven presents Indian Dinner",
-      "category": "Accessibility & Universal Design",
-      "organization": "Verification Pending",
-      "location": "Global",
-      "summary": "Community Radar current event: \"Hardwick Child Haven presents Indian Dinner\" (GDELT (vtcng.com), 2026-11-06). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
-      "plainSummary": "• Cause: Hardwick Child Haven presents Indian Dinner\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.vtcng.com/stowetoday/stowetoday/food_and_drink/hardwick-child-haven-presents-indian-dinner/article_3872f536-c28d-461a-a3b0-ffd0f6345ad2.html (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (vtcng.com)",
-        "sourceUrl": "https://www.vtcng.com/stowetoday/stowetoday/food_and_drink/hardwick-child-haven-presents-indian-dinner/article_3872f536-c28d-461a-a3b0-ffd0f6345ad2.html",
-        "publishedAt": "2026-11-06T03:00:00.000Z",
-        "discoveredAt": "2026-11-11T02:48:44.700Z",
-        "proposedPairing": null,
-        "dedupeHash": "65b8dfa20a692d87ddf3b9c9aef5d6fd3c6dd44b70c2225448d0a5690d19e229"
-      }
     }
   ],
   "processedHashes": [
@@ -1756,7 +1756,13 @@
     "0c4d8b1aabb78d4d957eea75fc9b4043792e89335e30fb10ac7aff4fb7696008",
     "06d16ee7cdfc522f294cdab0a4e2dbf53ef76cf738b408d9f83eef9d6b293882",
     "6bedf358b0349e171b6b73f890ee64a946591979363c301d3a991188ac6a6e68",
-    "9dbcc80fe24da842f3ad7949a9de50673f02ffb09674ddd4b0c2644016b212f0"
+    "9dbcc80fe24da842f3ad7949a9de50673f02ffb09674ddd4b0c2644016b212f0",
+    "8a98310b0906186356e411e43d464d02b361f89dd8f5b9642e4e228eb60ed1eb",
+    "dc95f98b73d831ed00a961b4b8a5ae4bf906a9f642933e9a8ce4c7181d4aee15",
+    "8034eea89da4022da5b80a685a032aad3d7693055815298d7514ebe88f068a9a",
+    "c1507d052b7df6752b7a8c6541144ab68da046c94e358ae1f964b7cf01586062",
+    "8ca4947ece84f7457fe38d328c4d24266b2bcdf2905ac74afd1276ee3eb2ba12",
+    "b95368beed50138802178903efcd7ca7a2dd54a0233d08f4d0f965a40b628481"
   ],
-  "nextId": 666
+  "nextId": 672
 }
