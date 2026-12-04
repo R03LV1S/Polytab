@@ -1,11 +1,11 @@
 {
   "schema_version": "3.0.0",
-  "generated_at_utc": "2026-12-03T07:31:28.611Z",
+  "generated_at_utc": "2026-12-04T07:58:42.049Z",
   "total_verified_orgs": 24120,
   "total_shards": 108,
   "summary_metrics": {
-    "added_this_cycle": 2,
-    "updated_this_cycle": 13,
+    "added_this_cycle": 0,
+    "updated_this_cycle": 22,
     "irs_revoked_purged_this_cycle": 0
   },
   "shards": [
@@ -245,7 +245,7 @@
       "country_iso2": "GB",
       "admin1_state_province": "ENG-WLS",
       "count": 5018,
-      "sha256": "fab921c5d64c93b96e109a770694a65683f952dd791442bea05b18a47e44f20c"
+      "sha256": "5eee734619ff858d459c7636b1ce21d36205d33b41b3caedb92f7b775faa623d"
     },
     {
       "shard": "orgs/GB/NATIONAL.json",
@@ -308,7 +308,7 @@
       "country_iso2": "IE",
       "admin1_state_province": "NATIONAL",
       "count": 9,
-      "sha256": "bf3d6404a562e3b8e61786ecc27bc0c3dcb362ffadd18c763c43b19208b44082"
+      "sha256": "67c86cf72a6769807f9f6864857eeb3ad2447d7d6dcc5012e885ace54526ffe0"
     },
     {
       "shard": "orgs/IL/NATIONAL.json",
@@ -364,7 +364,7 @@
       "country_iso2": "KE",
       "admin1_state_province": "NATIONAL",
       "count": 74,
-      "sha256": "e933e31c901765bf85ca79ebfe0ce631cbf63453edfae4dcebaef41593779e22"
+      "sha256": "08fea0f0967d4a535e9b728702deb9d4b8de3cbe76879c88c56058cc890c47ae"
     },
     {
       "shard": "orgs/KG/NATIONAL.json",
@@ -511,7 +511,7 @@
       "country_iso2": "NL",
       "admin1_state_province": "NATIONAL",
       "count": 5662,
-      "sha256": "7a7e57e20fa56eea19f22f92273a2f4fed5f334b6256c1ef4534ead43d2661c2"
+      "sha256": "df5096b1008f17d81a0da8b7aef8943b6817ac75f4444542a247f14ccd7e1321"
     },
     {
       "shard": "orgs/NO/NATIONAL.json",
@@ -728,7 +728,7 @@
       "country_iso2": "US",
       "admin1_state_province": "NATIONAL",
       "count": 165,
-      "sha256": "b3251c924bb2da0206ae00f430d8e2c5c74bcb86130cabc14bbff96e26dd9639"
+      "sha256": "d79d41d5d3aaabc7b87e785c88a0b4781e6f8369334adad2848baa03e3a014cd"
     },
     {
       "shard": "orgs/VN/NATIONAL.json",
