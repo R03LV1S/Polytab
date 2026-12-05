@@ -3,6 +3,31 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "672",
+      "title": "Magnitude 6.4 earthquake — Fiji region",
+      "category": "Environmental",
+      "organization": "Verification Pending",
+      "location": "Fiji region",
+      "summary": "Community Radar current event: \"Magnitude 6.4 earthquake — Fiji region\" (USGS Significant Earthquakes, 2026-12-04). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
+      "plainSummary": "• Cause: Magnitude 6.4 earthquake — Fiji region\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "USGS Significant Earthquakes",
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
+        "publishedAt": "2026-12-04T22:15:57.478Z",
+        "discoveredAt": "2026-12-05T05:59:48.220Z",
+        "proposedPairing": null,
+        "dedupeHash": "3f7f8c7a9de701e621ae3c8a523016e56e47b5e14b7a6e8a64c7a7424f56dc6f"
+      }
+    },
+    {
       "id": "666",
       "title": "Hurricane — HURRICANE ISAIAS — (DR)",
       "category": "Environmental",
@@ -1660,35 +1685,6 @@
         },
         "dedupeHash": "d5adb3cce05de48e0d545e2abb024cb469859e2be00a034a36ab1debe04df757"
       }
-    },
-    {
-      "id": "612",
-      "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
-      "category": "Environmental",
-      "organization": "World Central Kitchen",
-      "location": "NM — Cibola (County)",
-      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-10-26). Proposed pairing with verified organization World Central Kitchen (Projects bounty #505) — pending governance verification.",
-      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/3660 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "FEMA OpenFEMA (public domain)",
-        "sourceUrl": "https://www.fema.gov/disaster/3660",
-        "publishedAt": "2026-10-26T00:00:00.000Z",
-        "discoveredAt": "2026-11-13T23:15:41.633Z",
-        "proposedPairing": {
-          "bountyId": "505",
-          "organization": "World Central Kitchen",
-          "keywordMatches": 4
-        },
-        "dedupeHash": "e6d025d8223f937cf7f2696130c95c9655a63c322306b7233d33f20386810d75"
-      }
     }
   ],
   "processedHashes": [
@@ -1762,7 +1758,8 @@
     "8034eea89da4022da5b80a685a032aad3d7693055815298d7514ebe88f068a9a",
     "c1507d052b7df6752b7a8c6541144ab68da046c94e358ae1f964b7cf01586062",
     "8ca4947ece84f7457fe38d328c4d24266b2bcdf2905ac74afd1276ee3eb2ba12",
-    "b95368beed50138802178903efcd7ca7a2dd54a0233d08f4d0f965a40b628481"
+    "b95368beed50138802178903efcd7ca7a2dd54a0233d08f4d0f965a40b628481",
+    "3f7f8c7a9de701e621ae3c8a523016e56e47b5e14b7a6e8a64c7a7424f56dc6f"
   ],
-  "nextId": 672
+  "nextId": 673
 }
