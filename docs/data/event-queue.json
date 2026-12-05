@@ -3,6 +3,93 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "673",
+      "title": "Coastal Storm — SEVERE STORMS — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "NJ — Atlantic (County)",
+      "summary": "Community Radar current event: \"Coastal Storm — SEVERE STORMS — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-02). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
+      "plainSummary": "• Cause: Coastal Storm — SEVERE STORMS — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4967 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4967",
+        "publishedAt": "2026-12-02T00:00:00.000Z",
+        "discoveredAt": "2026-12-05T15:29:10.567Z",
+        "proposedPairing": {
+          "bountyId": "511",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 4
+        },
+        "dedupeHash": "9cabcd38ab9c59084d7ebbbccfdc16054f15d6de86216a81bda4f3e1e090fe04"
+      }
+    },
+    {
+      "id": "674",
+      "title": "Hurricane — HURRICANE ISAIAS — (DR)",
+      "category": "Environmental",
+      "organization": "ARC-BALDWIN COUNTY INC",
+      "location": "AL — Baldwin (County)",
+      "summary": "Community Radar current event: \"Hurricane — HURRICANE ISAIAS — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-01). Proposed pairing with verified organization ARC-BALDWIN COUNTY INC (Projects bounty #49270) — pending governance verification.",
+      "plainSummary": "• Cause: Hurricane — HURRICANE ISAIAS — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4963 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4963",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "discoveredAt": "2026-12-05T15:29:10.796Z",
+        "proposedPairing": {
+          "bountyId": "49270",
+          "organization": "ARC-BALDWIN COUNTY INC",
+          "keywordMatches": 2
+        },
+        "dedupeHash": "0a7f73c2fd9efcc9c12f9963c9034b7ccdd16d5a7305671070b2160dabcfd6ec"
+      }
+    },
+    {
+      "id": "675",
+      "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "FL — St. Lucie (County)",
+      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-11-24). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
+      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4956 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4956",
+        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "discoveredAt": "2026-12-05T15:29:11.024Z",
+        "proposedPairing": {
+          "bountyId": "511",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "c70acfced83a331f28b43609ffa571eb9aa8a4b1183bac1a4a79438cb71b94a3"
+      }
+    },
+    {
       "id": "672",
       "title": "Magnitude 6.4 earthquake — Fiji region",
       "category": "Environmental",
@@ -1598,93 +1685,6 @@
         },
         "dedupeHash": "4b85f59a3817ab516d6d982c90befc788ce9276a3177342a4e923055a487dcad"
       }
-    },
-    {
-      "id": "619",
-      "title": "Kura Oncology ( KURA ) Q3 2026 Earnings Call Transcript",
-      "category": "Accessibility & Universal Design",
-      "organization": "Fisher House Foundation",
-      "location": "United States",
-      "summary": "Community Radar current event: \"Kura Oncology ( KURA ) Q3 2026 Earnings Call Transcript\" (GDELT (fool.com), 2026-11-11). Proposed pairing with verified organization Fisher House Foundation (Projects bounty #510) — pending governance verification.",
-      "plainSummary": "• Cause: Kura Oncology ( KURA ) Q3 2026 Earnings Call Transcript\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fool.com/earnings/call-transcripts/2026/11/11/kura-oncology-kura-q3-2026-earnings-call-transcript/?source=iedfolrf0000001 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (fool.com)",
-        "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/11/kura-oncology-kura-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
-        "publishedAt": "2026-11-11T05:30:00.000Z",
-        "discoveredAt": "2026-11-16T04:44:46.249Z",
-        "proposedPairing": {
-          "bountyId": "510",
-          "organization": "Fisher House Foundation",
-          "keywordMatches": 5
-        },
-        "dedupeHash": "596d0bb5f700d8c8fe1bd341af4d39c12383cf431f3ee37a3496144535d791c7"
-      }
-    },
-    {
-      "id": "613",
-      "title": "Child abuse in the home : The Royal Commission we need .",
-      "category": "Accessibility & Universal Design",
-      "organization": "The Fred Hollows Foundation",
-      "location": "Australia",
-      "summary": "Community Radar current event: \"Child abuse in the home : The Royal Commission we need .\" (GDELT (mamamia.com.au), 2026-11-12). Proposed pairing with verified organization The Fred Hollows Foundation (Projects bounty #405) — pending governance verification.",
-      "plainSummary": "• Cause: Child abuse in the home : The Royal Commission we need .\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.mamamia.com.au/royal-commission-family-abuse/ (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (mamamia.com.au)",
-        "sourceUrl": "https://www.mamamia.com.au/royal-commission-family-abuse/",
-        "publishedAt": "2026-11-12T03:30:00.000Z",
-        "discoveredAt": "2026-11-14T04:56:01.354Z",
-        "proposedPairing": {
-          "bountyId": "405",
-          "organization": "The Fred Hollows Foundation",
-          "keywordMatches": 2
-        },
-        "dedupeHash": "45a7313fbafcb1ff5c21df80cf3403a067668173ddd1ed0442c1278fcdadc672"
-      }
-    },
-    {
-      "id": "614",
-      "title": "Rare Village : a fiscal sponsor for rare disease research",
-      "category": "Accessibility & Universal Design",
-      "organization": "St. Jude Children's Research Hospital",
-      "location": "United States",
-      "summary": "Community Radar current event: \"Rare Village : a fiscal sponsor for rare disease research\" (GDELT (insidephilanthropy.com), 2026-11-05). Proposed pairing with verified organization St. Jude Children's Research Hospital (Projects bounty #215) — pending governance verification.",
-      "plainSummary": "• Cause: Rare Village : a fiscal sponsor for rare disease research\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.insidephilanthropy.com/home/this-fiscal-sponsor-supports-family-led-foundations-funding-rare-disease-research (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (insidephilanthropy.com)",
-        "sourceUrl": "https://www.insidephilanthropy.com/home/this-fiscal-sponsor-supports-family-led-foundations-funding-rare-disease-research",
-        "publishedAt": "2026-11-05T22:00:00.000Z",
-        "discoveredAt": "2026-11-14T04:56:01.384Z",
-        "proposedPairing": {
-          "bountyId": "215",
-          "organization": "St. Jude Children's Research Hospital",
-          "keywordMatches": 2
-        },
-        "dedupeHash": "d5adb3cce05de48e0d545e2abb024cb469859e2be00a034a36ab1debe04df757"
-      }
     }
   ],
   "processedHashes": [
@@ -1759,7 +1759,10 @@
     "c1507d052b7df6752b7a8c6541144ab68da046c94e358ae1f964b7cf01586062",
     "8ca4947ece84f7457fe38d328c4d24266b2bcdf2905ac74afd1276ee3eb2ba12",
     "b95368beed50138802178903efcd7ca7a2dd54a0233d08f4d0f965a40b628481",
-    "3f7f8c7a9de701e621ae3c8a523016e56e47b5e14b7a6e8a64c7a7424f56dc6f"
+    "3f7f8c7a9de701e621ae3c8a523016e56e47b5e14b7a6e8a64c7a7424f56dc6f",
+    "9cabcd38ab9c59084d7ebbbccfdc16054f15d6de86216a81bda4f3e1e090fe04",
+    "0a7f73c2fd9efcc9c12f9963c9034b7ccdd16d5a7305671070b2160dabcfd6ec",
+    "c70acfced83a331f28b43609ffa571eb9aa8a4b1183bac1a4a79438cb71b94a3"
   ],
-  "nextId": 673
+  "nextId": 676
 }
