@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "GB",
   "admin1_state_province": "ENG-WLS",
-  "count": 5018,
+  "count": 5020,
   "organizations": [
     {
       "registry_id": "GB-CHC:200009",
@@ -11172,7 +11172,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -11182,7 +11183,7 @@
       },
       "website": null,
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.988Z",
+      "last_verified_utc": "2026-12-05T07:53:45.700Z",
       "integrity_sha256": "cfd9f3b1b9a4f287abc6ba84822a8715c54167e5f49611582bb1db492cfc6af7"
     },
     {
@@ -32443,7 +32444,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-06-30 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-06-30 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-06-30 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -32453,7 +32455,7 @@
       },
       "website": "https://www.magistrates-association.org.uk",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.992Z",
+      "last_verified_utc": "2026-12-05T07:53:45.706Z",
       "integrity_sha256": "e8201fc2d7084c90d9704bbb3cb8707dbd587ec43bdf2d3725ae7d282ab2a752"
     },
     {
@@ -34693,11 +34695,11 @@
         "country_iso2": "GB",
         "admin1_state_province": "ENG-WLS",
         "admin2_county_district": null,
-        "locality_city_town": null
+        "locality_city_town": "Church Road"
       },
-      "website": null,
+      "website": "https://johnevansalms.com",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.992Z",
+      "last_verified_utc": "2026-12-05T07:53:45.707Z",
       "integrity_sha256": "304031b648e7621cac22d62765cce2d8a1cfe848a3465692eb9a66de13dc31f8"
     },
     {
@@ -37532,7 +37534,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-06-30 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-06-30 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-06-30 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -37542,7 +37545,7 @@
       },
       "website": null,
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.993Z",
+      "last_verified_utc": "2026-12-05T07:53:45.708Z",
       "integrity_sha256": "714b8b0f02434d49f13898b95daf9f77182d229d9e44b9de31a27affde68008f"
     },
     {
@@ -42495,7 +42498,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -42505,7 +42509,7 @@
       },
       "website": "https://www.corsham.gov.uk",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.994Z",
+      "last_verified_utc": "2026-12-05T07:53:45.710Z",
       "integrity_sha256": "792476c9d8ee4395287b20f7efa274103b9163ca128b965de7ed5bfb80459068"
     },
     {
@@ -43952,7 +43956,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2022-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2022-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -43962,7 +43967,7 @@
       },
       "website": null,
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.994Z",
+      "last_verified_utc": "2026-12-05T07:53:45.711Z",
       "integrity_sha256": "24e2d0481b33acd3d9e79799f8c3766129b5db82b93cd7af729d682f8b9f6a0c"
     },
     {
@@ -48084,6 +48089,28 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-16T16:05:07.994Z",
       "integrity_sha256": "d4a9b389be9ac455800447fba3f5e4b1da04f7a8804b2c583ac7dfc36a07eb21"
+    },
+    {
+      "registry_id": "GB-CHC:225812",
+      "name": "WARKWORTH WAR MEMORIAL HALL",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "MORPETH"
+      },
+      "website": "https://www.wwmh.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-05T07:53:45.712Z",
+      "integrity_sha256": "0f51f474deae7c72d539f654e97f1d7314df0273b37e47ae77dadf5298882d5b"
     },
     {
       "registry_id": "GB-CHC:225814",
@@ -61471,7 +61498,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-06-30 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-06-30 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-06-30 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -61481,7 +61509,7 @@
       },
       "website": null,
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.997Z",
+      "last_verified_utc": "2026-12-05T07:53:45.715Z",
       "integrity_sha256": "173e12c6f331ad8d947fa59a5bbaa62b68e0d2f7c29aa8b11df6247e01aceee0"
     },
     {
@@ -65326,7 +65354,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-04-05 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-04-05 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-04-05 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -65336,7 +65365,7 @@
       },
       "website": "https://daviescharity.org.uk",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.997Z",
+      "last_verified_utc": "2026-12-05T07:53:45.717Z",
       "integrity_sha256": "caaef2aaff9a4095659fdd0253d381814861872bb5cc7114cd84a17270d2242e"
     },
     {
@@ -84273,7 +84302,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -84283,7 +84313,7 @@
       },
       "website": "https://www.ymcamanchester.org.uk",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:08.001Z",
+      "last_verified_utc": "2026-12-05T07:53:45.722Z",
       "integrity_sha256": "43e8d65ff90c9edfa4d75e5069b0be8b5b4a9b11c4e9ad36c79adf686bd86e01"
     },
     {
@@ -106542,6 +106572,28 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-18T03:39:38.467Z",
       "integrity_sha256": "aaebc880ca38d9303a9960a015b13f343e4babf36817a1d1805053fb3581b5a6"
+    },
+    {
+      "registry_id": "GB-CHC:264178",
+      "name": "New Frost Hall",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "Foulsham"
+      },
+      "website": "https://www.foulshamvillagehall.org",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-05T07:53:45.731Z",
+      "integrity_sha256": "972589bfdf73af1de16ef5945a6bc859a0ed995b8399627bfff73e9963c0a8c8"
     },
     {
       "registry_id": "GB-CHC:264180",

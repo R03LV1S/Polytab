@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "SE",
   "admin1_state_province": "NATIONAL",
-  "count": 87,
+  "count": 88,
   "organizations": [
     {
       "registry_id": "IATI-SE:SE-ON-202100-2817",
@@ -1394,6 +1394,28 @@
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
       "last_verified_utc": "2026-11-18T00:24:43.359Z",
       "integrity_sha256": "2a4896e611d6440f76876cd5ec25323410015c3f306fca12a027ce98fee1a68b"
+    },
+    {
+      "registry_id": "IATI-SE:SE-ON-802482-4115",
+      "name": "Insamlingsstiftelsen Shared City Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_22",
+        "IATI_DATASETS_PUBLISHED_1"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-05T07:53:50.752Z",
+      "integrity_sha256": "cce8702419a4d98e794aabe9cac279cf13650bb32b6e64c635a63f7a3968fce2"
     },
     {
       "registry_id": "IATI-SE:SE-ON-802489-3680",
