@@ -1,11 +1,11 @@
 {
   "schema_version": "3.0.0",
-  "generated_at_utc": "2026-12-05T07:53:50.923Z",
+  "generated_at_utc": "2026-12-05T20:34:29.918Z",
   "total_verified_orgs": 24123,
   "total_shards": 108,
   "summary_metrics": {
-    "added_this_cycle": 3,
-    "updated_this_cycle": 13,
+    "added_this_cycle": 0,
+    "updated_this_cycle": 4,
     "irs_revoked_purged_this_cycle": 0
   },
   "shards": [
@@ -511,7 +511,7 @@
       "country_iso2": "NL",
       "admin1_state_province": "NATIONAL",
       "count": 5662,
-      "sha256": "f0bd8e1aae415603241bbaded8b294bccd51418bb69429483afd5011f77ecff6"
+      "sha256": "940c026a8e18a6e02ac4e793369bd202b17db314b1569caaff5fa1a5872c536c"
     },
     {
       "shard": "orgs/NO/NATIONAL.json",
@@ -728,7 +728,7 @@
       "country_iso2": "US",
       "admin1_state_province": "NATIONAL",
       "count": 165,
-      "sha256": "073cfc7642f55da4f8d965b083accbabb9a28c579f9b328b4e8ebcca92eaea2b"
+      "sha256": "9d7a01f718957235cdc2bac274ffa3470d6ef2b269da24fb61e3ce3e1babc6a0"
     },
     {
       "shard": "orgs/VN/NATIONAL.json",
