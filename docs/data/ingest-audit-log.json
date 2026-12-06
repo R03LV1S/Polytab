@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-05T20:34:29.933Z",
-  "merkle_root_sha256": "f7185d101e5a4fb256e6391ba2d26024d14a3a4b9c9e0bfecb1d41710af1eb47",
+  "timestamp": "2026-12-06T07:39:54.800Z",
+  "merkle_root_sha256": "1a45f33c0c1c636397598f8cb5ebf90d2e55c12b42ba0d3652c7649e1f3d76b0",
   "sources": [
     {
       "source": "UK-CCEW-Bulk-ZIP-Stream",
       "status": "OK",
       "fetched": 5000,
       "added": 0,
-      "updated": 0,
-      "duration_ms": 3685
+      "updated": 3,
+      "duration_ms": 2072
     },
     {
       "source": "NL-Belastingdienst-ANBI-ZIP-XML",
@@ -16,7 +16,7 @@
       "fetched": 5000,
       "added": 0,
       "updated": 0,
-      "duration_ms": 1918
+      "duration_ms": 1640
     },
     {
       "source": "US-IRS-EO-BMF-CrossChecked",
@@ -24,7 +24,7 @@
       "fetched": 533,
       "added": 0,
       "updated": 0,
-      "duration_ms": 242
+      "duration_ms": 488
     },
     {
       "source": "IATI-Global-Registry-Stream",
@@ -32,7 +32,7 @@
       "fetched": 1869,
       "added": 0,
       "updated": 4,
-      "duration_ms": 8295
+      "duration_ms": 3820
     }
   ]
 }
