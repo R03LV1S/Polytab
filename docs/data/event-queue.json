@@ -3,6 +3,122 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "676",
+      "title": "Muslim comedians tour united kingdom to support orphaned children",
+      "category": "Accessibility & Universal Design",
+      "organization": "Plan International",
+      "location": "United Kingdom",
+      "summary": "Community Radar current event: \"Muslim comedians tour united kingdom to support orphaned children\" (GDELT (lancashiretelegraph.co.uk), 2026-12-04). Proposed pairing with verified organization Plan International (Projects bounty #40003) — pending governance verification.",
+      "plainSummary": "• Cause: Muslim comedians tour united kingdom to support orphaned children\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.lancashiretelegraph.co.uk/news/26785617.muslim-comedians-tour-uk-support-orphaned-children/ (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (lancashiretelegraph.co.uk)",
+        "sourceUrl": "https://www.lancashiretelegraph.co.uk/news/26785617.muslim-comedians-tour-uk-support-orphaned-children/",
+        "publishedAt": "2026-12-04T06:15:00.000Z",
+        "discoveredAt": "2026-12-07T06:12:28.764Z",
+        "proposedPairing": {
+          "bountyId": "40003",
+          "organization": "Plan International",
+          "keywordMatches": 4
+        },
+        "dedupeHash": "faa8c10c320153ca4af8a657af52937307d1fdcd3ccd8fb2077ab25e9c352fe6"
+      }
+    },
+    {
+      "id": "677",
+      "title": "MSU , Corewell Health expand rare disease research after breakthrough discovery | MSUToday",
+      "category": "Accessibility & Universal Design",
+      "organization": "U.S. House Majority & Speaker Mandate Pool",
+      "location": "United States",
+      "summary": "Community Radar current event: \"MSU , Corewell Health expand rare disease research after breakthrough discovery | MSUToday\" (GDELT (msutoday.msu.edu), 2026-11-30). Proposed pairing with verified organization U.S. House Majority & Speaker Mandate Pool (Projects bounty #92041) — pending governance verification.",
+      "plainSummary": "• Cause: MSU , Corewell Health expand rare disease research after breakthrough discovery | MSUToday\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://msutoday.msu.edu/news/2026/10/rare-disease-cures (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (msutoday.msu.edu)",
+        "sourceUrl": "https://msutoday.msu.edu/news/2026/10/rare-disease-cures",
+        "publishedAt": "2026-11-30T22:30:00.000Z",
+        "discoveredAt": "2026-12-07T06:12:29.054Z",
+        "proposedPairing": {
+          "bountyId": "92041",
+          "organization": "U.S. House Majority & Speaker Mandate Pool",
+          "keywordMatches": 4
+        },
+        "dedupeHash": "9eb6207d94eca1aad8f5cca12cbd67b2729a4de96c07c4e4a03fdef1853fd7f7"
+      }
+    },
+    {
+      "id": "678",
+      "title": "Family plans novel gene therapy trial at Children Hospital Colorado",
+      "category": "Accessibility & Universal Design",
+      "organization": "Ronald McDonald House Charities",
+      "location": "United States",
+      "summary": "Community Radar current event: \"Family plans novel gene therapy trial at Children Hospital Colorado\" (GDELT (canoncitydailyrecord.com), 2026-11-29). Proposed pairing with verified organization Ronald McDonald House Charities (Projects bounty #214) — pending governance verification.",
+      "plainSummary": "• Cause: Family plans novel gene therapy trial at Children Hospital Colorado\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.canoncitydailyrecord.com/2026/11/29/gene-therapy-childrens-hospital-colorado/ (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (canoncitydailyrecord.com)",
+        "sourceUrl": "https://www.canoncitydailyrecord.com/2026/11/29/gene-therapy-childrens-hospital-colorado/",
+        "publishedAt": "2026-11-29T15:30:00.000Z",
+        "discoveredAt": "2026-12-07T06:12:29.328Z",
+        "proposedPairing": {
+          "bountyId": "214",
+          "organization": "Ronald McDonald House Charities",
+          "keywordMatches": 4
+        },
+        "dedupeHash": "9a535f2ef55dbb28b6395a2524399ed1f5ae80f16a9f1059bbc734b58eda3d7b"
+      }
+    },
+    {
+      "id": "679",
+      "title": "NORD Designates 50th Rare Disease Center of Excellence , Expanding National Network to South Carolina",
+      "category": "Accessibility & Universal Design",
+      "organization": "International Fact-Checking Network (Poynter)",
+      "location": "United States",
+      "summary": "Community Radar current event: \"NORD Designates 50th Rare Disease Center of Excellence , Expanding National Network to South Carolina\" (GDELT (greenvillebusinessmag.com), 2026-11-23). Proposed pairing with verified organization International Fact-Checking Network (Poynter) (Projects bounty #30025) — pending governance verification.",
+      "plainSummary": "• Cause: NORD Designates 50th Rare Disease Center of Excellence , Expanding National Network to South Carolina\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: http://www.greenvillebusinessmag.com/stories/nord-designates-50th-rare-disease-center-of-excellence-expanding-national-network-to-south,64764 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (greenvillebusinessmag.com)",
+        "sourceUrl": "http://www.greenvillebusinessmag.com/stories/nord-designates-50th-rare-disease-center-of-excellence-expanding-national-network-to-south,64764",
+        "publishedAt": "2026-11-23T22:30:00.000Z",
+        "discoveredAt": "2026-12-07T06:12:29.623Z",
+        "proposedPairing": {
+          "bountyId": "30025",
+          "organization": "International Fact-Checking Network (Poynter)",
+          "keywordMatches": 3
+        },
+        "dedupeHash": "8bfd68c24894f6129285049d1a6c9dbe441f26c985e9ebbe518e59c9697bb810"
+      }
+    },
+    {
       "id": "673",
       "title": "Coastal Storm — SEVERE STORMS — (DR)",
       "category": "Environmental",
@@ -1569,122 +1685,6 @@
         },
         "dedupeHash": "73558cc2f72e0befe6b545de5953ddce8dfd70d64543f3395d132bd40d2e9cb6"
       }
-    },
-    {
-      "id": "615",
-      "title": "Im still trying to find out who I am : the little - understood plight of Forgotten Australians | Child protection",
-      "category": "Accessibility & Universal Design",
-      "organization": "Plan International",
-      "location": "United Kingdom",
-      "summary": "Community Radar current event: \"Im still trying to find out who I am : the little - understood plight of Forgotten Australians | Child protection\" (GDELT (theguardian.com), 2026-11-14). Proposed pairing with verified organization Plan International (Projects bounty #506) — pending governance verification.",
-      "plainSummary": "• Cause: Im still trying to find out who I am : the little - understood plight of Forgotten Australians | Child protection\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.theguardian.com/society/ng-interactive/2026/nov/15/forgotten-australians-trauma-childrens-homes-orphanages-ntwnfb (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (theguardian.com)",
-        "sourceUrl": "https://www.theguardian.com/society/ng-interactive/2026/nov/15/forgotten-australians-trauma-childrens-homes-orphanages-ntwnfb",
-        "publishedAt": "2026-11-14T20:00:00.000Z",
-        "discoveredAt": "2026-11-16T04:44:46.023Z",
-        "proposedPairing": {
-          "bountyId": "506",
-          "organization": "Plan International",
-          "keywordMatches": 11
-        },
-        "dedupeHash": "d24c61689b3add8b53be593b5d3f0256a736d35a438eeb04e8e11080c78e3da3"
-      }
-    },
-    {
-      "id": "616",
-      "title": "The US Has Officially Lost Its Measles Elimination Status",
-      "category": "Civic Tech",
-      "organization": "Fisher House Foundation",
-      "location": "United States",
-      "summary": "Community Radar current event: \"The US Has Officially Lost Its Measles Elimination Status\" (GDELT (truthout.org), 2026-11-14). Proposed pairing with verified organization Fisher House Foundation (Projects bounty #507) — pending governance verification.",
-      "plainSummary": "• Cause: The US Has Officially Lost Its Measles Elimination Status\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://truthout.org/articles/the-us-has-officially-lost-its-measles-elimination-status/ (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (truthout.org)",
-        "sourceUrl": "https://truthout.org/articles/the-us-has-officially-lost-its-measles-elimination-status/",
-        "publishedAt": "2026-11-14T20:00:00.000Z",
-        "discoveredAt": "2026-11-16T04:44:46.079Z",
-        "proposedPairing": {
-          "bountyId": "507",
-          "organization": "Fisher House Foundation",
-          "keywordMatches": 6
-        },
-        "dedupeHash": "7e551289f028cfd0ca2f33e18dd52da4e36f27776cb215a518b13e6cdeb53cf4"
-      }
-    },
-    {
-      "id": "617",
-      "title": "Bury Lions collecting donations for Children in Need",
-      "category": "Accessibility & Universal Design",
-      "organization": "Theirworld",
-      "location": "United Kingdom",
-      "summary": "Community Radar current event: \"Bury Lions collecting donations for Children in Need\" (GDELT (burytimes.co.uk), 2026-11-12). Proposed pairing with verified organization Theirworld (Projects bounty #508) — pending governance verification.",
-      "plainSummary": "• Cause: Bury Lions collecting donations for Children in Need\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.burytimes.co.uk/news/26718153.bury-lions-collecting-donations-children-need/ (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (burytimes.co.uk)",
-        "sourceUrl": "https://www.burytimes.co.uk/news/26718153.bury-lions-collecting-donations-children-need/",
-        "publishedAt": "2026-11-12T06:45:00.000Z",
-        "discoveredAt": "2026-11-16T04:44:46.130Z",
-        "proposedPairing": {
-          "bountyId": "508",
-          "organization": "Theirworld",
-          "keywordMatches": 6
-        },
-        "dedupeHash": "e827caf8288dd8b08321ac88f913457be5f958d641244962113a41864fc8a875"
-      }
-    },
-    {
-      "id": "618",
-      "title": "Childhood cancer survival reaches nearly 90 %, yet disparities remain",
-      "category": "Accessibility & Universal Design",
-      "organization": "Fisher House Foundation",
-      "location": "United States",
-      "summary": "Community Radar current event: \"Childhood cancer survival reaches nearly 90 %, yet disparities remain\" (GDELT (news-medical.net), 2026-11-12). Proposed pairing with verified organization Fisher House Foundation (Projects bounty #509) — pending governance verification.",
-      "plainSummary": "• Cause: Childhood cancer survival reaches nearly 90 %, yet disparities remain\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.news-medical.net/news/20261111/Childhood-cancer-survival-reaches-nearly-9025-yet-disparities-remain.aspx (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (news-medical.net)",
-        "sourceUrl": "https://www.news-medical.net/news/20261111/Childhood-cancer-survival-reaches-nearly-9025-yet-disparities-remain.aspx",
-        "publishedAt": "2026-11-12T05:30:00.000Z",
-        "discoveredAt": "2026-11-16T04:44:46.193Z",
-        "proposedPairing": {
-          "bountyId": "509",
-          "organization": "Fisher House Foundation",
-          "keywordMatches": 9
-        },
-        "dedupeHash": "4b85f59a3817ab516d6d982c90befc788ce9276a3177342a4e923055a487dcad"
-      }
     }
   ],
   "processedHashes": [
@@ -1762,7 +1762,11 @@
     "3f7f8c7a9de701e621ae3c8a523016e56e47b5e14b7a6e8a64c7a7424f56dc6f",
     "9cabcd38ab9c59084d7ebbbccfdc16054f15d6de86216a81bda4f3e1e090fe04",
     "0a7f73c2fd9efcc9c12f9963c9034b7ccdd16d5a7305671070b2160dabcfd6ec",
-    "c70acfced83a331f28b43609ffa571eb9aa8a4b1183bac1a4a79438cb71b94a3"
+    "c70acfced83a331f28b43609ffa571eb9aa8a4b1183bac1a4a79438cb71b94a3",
+    "faa8c10c320153ca4af8a657af52937307d1fdcd3ccd8fb2077ab25e9c352fe6",
+    "9eb6207d94eca1aad8f5cca12cbd67b2729a4de96c07c4e4a03fdef1853fd7f7",
+    "9a535f2ef55dbb28b6395a2524399ed1f5ae80f16a9f1059bbc734b58eda3d7b",
+    "8bfd68c24894f6129285049d1a6c9dbe441f26c985e9ebbe518e59c9697bb810"
   ],
-  "nextId": 676
+  "nextId": 680
 }
