@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "PR",
   "admin1_state_province": "PR",
-  "count": 565,
+  "count": 578,
   "organizations": [
     {
       "registry_id": "US-EIN:060602997",
@@ -3725,6 +3725,28 @@
       "integrity_sha256": "fb525e9d42401a056f71dcfd2ed71fcfea836c879e05f0ba399eeb7e11e7612d"
     },
     {
+      "registry_id": "US-EIN:660440404",
+      "name": "UNO CHURCH INC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IRS_EO_BMF_ACTIVE_501C3",
+        "IRS_AUTO_REVOCATION_CLEAN",
+        "FORM_990_REVENUE_OVER_250K"
+      ],
+      "location": {
+        "country_iso2": "PR",
+        "admin1_state_province": "PR",
+        "admin2_county_district": null,
+        "locality_city_town": "ANASCO"
+      },
+      "website": null,
+      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
+      "last_verified_utc": "2026-12-07T08:20:35.907Z",
+      "integrity_sha256": "16e3b2a531ceba1fe77b25b7a6fc20bed065625387815eca72d17dfb7f83304e"
+    },
+    {
       "registry_id": "US-EIN:660442165",
       "name": "ASOCIACION PUERTO RICO QUENA DE DIABETES",
       "status": "ACTIVE",
@@ -5912,6 +5934,28 @@
       "integrity_sha256": "d7d6ae33d5a620189925a7bbb1fa2e3115ed3643d53d38e98660e57b1a4549a9"
     },
     {
+      "registry_id": "US-EIN:660545118",
+      "name": "SCUBA DOGS SOCIETY INC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IRS_EO_BMF_ACTIVE_501C3",
+        "IRS_AUTO_REVOCATION_CLEAN",
+        "FORM_990_REVENUE_OVER_250K"
+      ],
+      "location": {
+        "country_iso2": "PR",
+        "admin1_state_province": "PR",
+        "admin2_county_district": null,
+        "locality_city_town": "SAN JUAN"
+      },
+      "website": null,
+      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
+      "last_verified_utc": "2026-12-07T08:20:35.908Z",
+      "integrity_sha256": "9c6e2bfe3407b44aca36f0dd671d2618695ef22928ff6e4bdfd453f96be31cf3"
+    },
+    {
       "registry_id": "US-EIN:660548321",
       "name": "RYDER ASSISTED CARE NUMBER II INC",
       "status": "ACTIVE",
@@ -5978,6 +6022,28 @@
       "integrity_sha256": "46dcf878fd22ac539ec9393e4a524b09d4ea87bd9ebfc2556b670d0491ddc47f"
     },
     {
+      "registry_id": "US-EIN:660550405",
+      "name": "RYDER ASSISTED CARE III INC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IRS_EO_BMF_ACTIVE_501C3",
+        "IRS_AUTO_REVOCATION_CLEAN",
+        "FORM_990_REVENUE_OVER_250K"
+      ],
+      "location": {
+        "country_iso2": "PR",
+        "admin1_state_province": "PR",
+        "admin2_county_district": null,
+        "locality_city_town": "HUMACAO"
+      },
+      "website": null,
+      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
+      "last_verified_utc": "2026-12-07T08:20:35.908Z",
+      "integrity_sha256": "aa2f6d2bb1494b7ab20be380821610565116111cb2b5936af293872c1cfbf9f9"
+    },
+    {
       "registry_id": "US-EIN:660550555",
       "name": "SAVE A GATO INC",
       "status": "ACTIVE",
@@ -6020,6 +6086,28 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.578Z",
       "integrity_sha256": "e74b13608f9c43ed7d96b4a673af818787f7d78a19f619c56445f69243d62b16"
+    },
+    {
+      "registry_id": "US-EIN:660556469",
+      "name": "HOGAR PADRE VENARD INC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IRS_EO_BMF_ACTIVE_501C3",
+        "IRS_AUTO_REVOCATION_CLEAN",
+        "FORM_990_REVENUE_OVER_250K"
+      ],
+      "location": {
+        "country_iso2": "PR",
+        "admin1_state_province": "PR",
+        "admin2_county_district": null,
+        "locality_city_town": "SAN JUAN"
+      },
+      "website": null,
+      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
+      "last_verified_utc": "2026-12-07T08:20:35.908Z",
+      "integrity_sha256": "42c6e646a6547c38a412252979759a5376b2c9a75191d3e4ec87bc02aba1d22c"
     },
     {
       "registry_id": "US-EIN:660556542",
@@ -8606,6 +8694,28 @@
       "integrity_sha256": "6db64c94b8bb04eb3def99ec6150f3f254da3f40b2782a5d3c5ff3fa93502e3a"
     },
     {
+      "registry_id": "US-EIN:660764813",
+      "name": "EQUINOTERAPIA PUERTO RICO INC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IRS_EO_BMF_ACTIVE_501C3",
+        "IRS_AUTO_REVOCATION_CLEAN",
+        "FORM_990_REVENUE_OVER_250K"
+      ],
+      "location": {
+        "country_iso2": "PR",
+        "admin1_state_province": "PR",
+        "admin2_county_district": null,
+        "locality_city_town": "SAN JUAN"
+      },
+      "website": null,
+      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
+      "last_verified_utc": "2026-12-07T08:20:35.908Z",
+      "integrity_sha256": "b6966c19662f9b4b2811e0e4636461e40aa0ab5bbc03cd26baf94cd49395dbfa"
+    },
+    {
       "registry_id": "US-EIN:660765706",
       "name": "A C R E S INC",
       "status": "ACTIVE",
@@ -9200,6 +9310,28 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.578Z",
       "integrity_sha256": "1b83f899d64638093ae0993c9cd4ed887faa5207f1ba82bba41f1d8121801e8a"
+    },
+    {
+      "registry_id": "US-EIN:660806791",
+      "name": "MI CASITA DORADA HOME INC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IRS_EO_BMF_ACTIVE_501C3",
+        "IRS_AUTO_REVOCATION_CLEAN",
+        "FORM_990_REVENUE_OVER_250K"
+      ],
+      "location": {
+        "country_iso2": "PR",
+        "admin1_state_province": "PR",
+        "admin2_county_district": null,
+        "locality_city_town": "SAN JUAN"
+      },
+      "website": null,
+      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
+      "last_verified_utc": "2026-12-07T08:20:35.908Z",
+      "integrity_sha256": "21d6b64e12b7bf56fca545dd4e305b7fd31affb6626a226f45264e3fbfb3859d"
     },
     {
       "registry_id": "US-EIN:660808702",
@@ -9896,7 +10028,8 @@
       "audit_signals": [
         "IRS_EO_BMF_ACTIVE_501C3",
         "IRS_AUTO_REVOCATION_CLEAN",
-        "IRS_990_XML_FILED_202412"
+        "IRS_990_XML_FILED_202412",
+        "FORM_990_REVENUE_OVER_250K"
       ],
       "location": {
         "country_iso2": "PR",
@@ -9906,7 +10039,7 @@
       },
       "website": null,
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-11-18T16:11:25.416Z",
+      "last_verified_utc": "2026-12-07T08:20:35.908Z",
       "integrity_sha256": "61a550995b2796de90b2c72086fb2e2700aecf234648c491c5c2b77fd1248d45"
     },
     {
@@ -10772,6 +10905,28 @@
       "integrity_sha256": "6a0a2cae198c52eba0b6fc2837670e7f009cdbd03686763c363b482a279cdc56"
     },
     {
+      "registry_id": "US-EIN:660917116",
+      "name": "CARIBBEAN PREPAREDNESS AND RESPONSE CPR INC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IRS_EO_BMF_ACTIVE_501C3",
+        "IRS_AUTO_REVOCATION_CLEAN",
+        "FORM_990_REVENUE_OVER_250K"
+      ],
+      "location": {
+        "country_iso2": "PR",
+        "admin1_state_province": "PR",
+        "admin2_county_district": null,
+        "locality_city_town": "CANOVANAS"
+      },
+      "website": null,
+      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
+      "last_verified_utc": "2026-12-07T08:20:35.908Z",
+      "integrity_sha256": "d9539fe704c655c9a5e73028bb8b21586a5adb4139a4c3d255555b9982006db4"
+    },
+    {
       "registry_id": "US-EIN:660917215",
       "name": "ALLIANCE FOR AGRICULTURE CORP",
       "status": "ACTIVE",
@@ -10970,6 +11125,28 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.578Z",
       "integrity_sha256": "e0d86370484b9b35ba3b3b0fcb064d20a3da9e7e6396a37973f35e22ff4432a4"
+    },
+    {
+      "registry_id": "US-EIN:660928372",
+      "name": "LEE CONMIGO INC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IRS_EO_BMF_ACTIVE_501C3",
+        "IRS_AUTO_REVOCATION_CLEAN",
+        "FORM_990_REVENUE_OVER_250K"
+      ],
+      "location": {
+        "country_iso2": "PR",
+        "admin1_state_province": "PR",
+        "admin2_county_district": null,
+        "locality_city_town": "GUAYNABO"
+      },
+      "website": null,
+      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
+      "last_verified_utc": "2026-12-07T08:20:35.908Z",
+      "integrity_sha256": "6cb722c5afe393c683b8c4f3967fd96f935178ef229609d23e8cd584ef0d141d"
     },
     {
       "registry_id": "US-EIN:660931262",
@@ -11613,6 +11790,28 @@
       "integrity_sha256": "446c03029f0137cd22c91eab094fe8953ec5d80f7f2c0fe2712a3552b9587ac5"
     },
     {
+      "registry_id": "US-EIN:660989179",
+      "name": "CORAL NURSERY OF PUERTO RICO INC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IRS_EO_BMF_ACTIVE_501C3",
+        "IRS_AUTO_REVOCATION_CLEAN",
+        "FORM_990_REVENUE_OVER_250K"
+      ],
+      "location": {
+        "country_iso2": "PR",
+        "admin1_state_province": "PR",
+        "admin2_county_district": null,
+        "locality_city_town": "HUMACAO"
+      },
+      "website": null,
+      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
+      "last_verified_utc": "2026-12-07T08:20:35.908Z",
+      "integrity_sha256": "d428848b3965f0a7d890c89176f0a7f2159434a728eca0525e7bf524ec616898"
+    },
+    {
       "registry_id": "US-EIN:660990382",
       "name": "A PUERTO RICAN DREAM INC",
       "status": "ACTIVE",
@@ -11722,6 +11921,28 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.578Z",
       "integrity_sha256": "1d7625a9ad4c30d151a7f5c2feda30b21de7ad95d5c1cacd8a66b1d9b5f6d9f3"
+    },
+    {
+      "registry_id": "US-EIN:661009180",
+      "name": "ARCHIVO HISTORICO DE VIEQUES INC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IRS_EO_BMF_ACTIVE_501C3",
+        "IRS_AUTO_REVOCATION_CLEAN",
+        "FORM_990_REVENUE_OVER_250K"
+      ],
+      "location": {
+        "country_iso2": "PR",
+        "admin1_state_province": "PR",
+        "admin2_county_district": null,
+        "locality_city_town": "VIEQUES"
+      },
+      "website": null,
+      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
+      "last_verified_utc": "2026-12-07T08:20:35.908Z",
+      "integrity_sha256": "f41aea53613d115f7bded64492bf1f3a6f4d52f00e29247f6fc2ea14802e83b7"
     },
     {
       "registry_id": "US-EIN:661010693",
@@ -12107,7 +12328,8 @@
       "audit_signals": [
         "IRS_EO_BMF_ACTIVE_501C3",
         "IRS_AUTO_REVOCATION_CLEAN",
-        "IRS_990_XML_FILED_202412"
+        "IRS_990_XML_FILED_202412",
+        "FORM_990_REVENUE_OVER_250K"
       ],
       "location": {
         "country_iso2": "PR",
@@ -12117,8 +12339,30 @@
       },
       "website": null,
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-11-18T16:11:25.416Z",
+      "last_verified_utc": "2026-12-07T08:20:35.908Z",
       "integrity_sha256": "7d90baf61ec77f3f49c24e31e727c91dba5f82fd161e89d86489791adb96f161"
+    },
+    {
+      "registry_id": "US-EIN:661055876",
+      "name": "ENDOS NETWORK",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IRS_EO_BMF_ACTIVE_501C3",
+        "IRS_AUTO_REVOCATION_CLEAN",
+        "FORM_990_REVENUE_OVER_250K"
+      ],
+      "location": {
+        "country_iso2": "PR",
+        "admin1_state_province": "PR",
+        "admin2_county_district": null,
+        "locality_city_town": "SAN JUAN"
+      },
+      "website": null,
+      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
+      "last_verified_utc": "2026-12-07T08:20:35.908Z",
+      "integrity_sha256": "f04edd117c78cdb346d42c9c1d7c0a1f0f80fc29cc70df55a41fc97150bb9862"
     },
     {
       "registry_id": "US-EIN:661062102",
@@ -12385,6 +12629,28 @@
       "integrity_sha256": "d5dd7e7f236260834233f225c907eada3b2e449979bb48e61c6e2370e24492a9"
     },
     {
+      "registry_id": "US-EIN:811143995",
+      "name": "FRIENDS OF PUERTO RICO",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IRS_EO_BMF_ACTIVE_501C3",
+        "IRS_AUTO_REVOCATION_CLEAN",
+        "FORM_990_REVENUE_OVER_250K"
+      ],
+      "location": {
+        "country_iso2": "PR",
+        "admin1_state_province": "PR",
+        "admin2_county_district": null,
+        "locality_city_town": "AGUADILLA"
+      },
+      "website": null,
+      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
+      "last_verified_utc": "2026-12-07T08:20:35.908Z",
+      "integrity_sha256": "97f4423ca2948b144f8ef58be41fe7051602a44ebb56c67713b7f81abdde47d9"
+    },
+    {
       "registry_id": "US-EIN:821031357",
       "name": "THE HAPPY GIVERS",
       "status": "ACTIVE",
@@ -12427,6 +12693,28 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.578Z",
       "integrity_sha256": "ddbb6e6d48421cdd6aacd40737de7fa882fed4fa04e2e0cf35b4e8e5235e7bc0"
+    },
+    {
+      "registry_id": "US-EIN:843087671",
+      "name": "BARRIO ELECTRICO",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IRS_EO_BMF_ACTIVE_501C3",
+        "IRS_AUTO_REVOCATION_CLEAN",
+        "FORM_990_REVENUE_OVER_250K"
+      ],
+      "location": {
+        "country_iso2": "PR",
+        "admin1_state_province": "PR",
+        "admin2_county_district": null,
+        "locality_city_town": "ISABELA"
+      },
+      "website": null,
+      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
+      "last_verified_utc": "2026-12-07T08:20:35.908Z",
+      "integrity_sha256": "a3d24ee4bd1c544ae1f6a25adb56556768b316cb2eed36fad0183302e51440bb"
     },
     {
       "registry_id": "US-EIN:882305550",
