@@ -3,6 +3,35 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "682",
+      "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "FL — Broward (County)",
+      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-11-26). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
+      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4957 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4957",
+        "publishedAt": "2026-11-26T00:00:00.000Z",
+        "discoveredAt": "2026-12-08T17:40:34.618Z",
+        "proposedPairing": {
+          "bountyId": "511",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "14416c116dd4aec2d14788256be6e19c25c181ee72509bf28c574780a469914a"
+      }
+    },
+    {
       "id": "680",
       "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
       "category": "Environmental",
@@ -1660,35 +1689,6 @@
         },
         "dedupeHash": "416d84588059a403266ad2e9dd6dbb8393ef888ee53c7b50cbfabf09574ce7a6"
       }
-    },
-    {
-      "id": "622",
-      "title": "Orange notification for tropical cyclone AKVAN-26. Population affected by Category 1 (120 km/h) wind speeds or higher i…",
-      "category": "Environmental",
-      "organization": "Education Cannot Wait",
-      "location": "Tropical Storm).",
-      "summary": "Community Radar current event: \"Orange notification for tropical cyclone AKVAN-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (15.371 million in Tropical Storm).\" (GDACS (EU JRC), 2026-11-16). Proposed pairing with verified organization Education Cannot Wait (Projects bounty #40004) — pending governance verification.",
-      "plainSummary": "• Cause: Orange notification for tropical cyclone AKVAN-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (15.371 million in Tropical Storm).\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001351 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDACS (EU JRC)",
-        "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001351",
-        "publishedAt": "2026-11-16T20:06:39.000Z",
-        "discoveredAt": "2026-11-17T15:30:10.925Z",
-        "proposedPairing": {
-          "bountyId": "40004",
-          "organization": "Education Cannot Wait",
-          "keywordMatches": 2
-        },
-        "dedupeHash": "1a4b7b742c7f23aaa3dc5eb19bcec3069000608384f40cf21c758291379c032c"
-      }
     }
   ],
   "processedHashes": [
@@ -1772,7 +1772,8 @@
     "9a535f2ef55dbb28b6395a2524399ed1f5ae80f16a9f1059bbc734b58eda3d7b",
     "8bfd68c24894f6129285049d1a6c9dbe441f26c985e9ebbe518e59c9697bb810",
     "d6ea04065cdb203010c946e74602ac2f289f338d5bc31bf0b4dffb64be192b1d",
-    "a08ec5bc5eb9a7eae456190c4f7229b208da9cd7bfe90f69a668de76248045bf"
+    "a08ec5bc5eb9a7eae456190c4f7229b208da9cd7bfe90f69a668de76248045bf",
+    "14416c116dd4aec2d14788256be6e19c25c181ee72509bf28c574780a469914a"
   ],
-  "nextId": 682
+  "nextId": 683
 }
