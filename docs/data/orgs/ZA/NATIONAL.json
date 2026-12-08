@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "ZA",
   "admin1_state_province": "NATIONAL",
-  "count": 39,
+  "count": 40,
   "organizations": [
     {
       "registry_id": "IATI-ZA:XI-BRIDGE-3665722432",
@@ -135,6 +135,28 @@
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
       "last_verified_utc": "2026-11-18T00:24:43.359Z",
       "integrity_sha256": "fb348601362bd8eb78573a57d8417594efb9a3949945b4979391436792189a91"
+    },
+    {
+      "registry_id": "IATI-ZA:ZA-CIP-2002-024027-08",
+      "name": "Centre for the AIDS Program of Research in South Africa NPC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_80",
+        "IATI_DATASETS_PUBLISHED_1"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-08T18:35:12.314Z",
+      "integrity_sha256": "a8c6ada70356263ee86f6d8826eef4c4a2f6ca3b645f680e9eb29e9a6a6b300b"
     },
     {
       "registry_id": "IATI-ZA:ZA-CIP-2005-028883-23",

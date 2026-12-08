@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "PR",
   "admin1_state_province": "PR",
-  "count": 578,
+  "count": 580,
   "organizations": [
     {
       "registry_id": "US-EIN:060602997",
@@ -3946,6 +3946,28 @@
       "integrity_sha256": "7289f56cf63b1c8d851c45b5f57a157724d3eb9b9e2ed34d8490d0507eee90f5"
     },
     {
+      "registry_id": "US-EIN:660462822",
+      "name": "CASA PENSAMIENTO DE MUJER DEL CENTRO INC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IRS_EO_BMF_ACTIVE_501C3",
+        "IRS_AUTO_REVOCATION_CLEAN",
+        "FORM_990_REVENUE_OVER_250K"
+      ],
+      "location": {
+        "country_iso2": "PR",
+        "admin1_state_province": "PR",
+        "admin2_county_district": null,
+        "locality_city_town": "AIBONITO"
+      },
+      "website": null,
+      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
+      "last_verified_utc": "2026-12-08T18:35:05.351Z",
+      "integrity_sha256": "9e65a00570227e234df1ad2c129f26fc8358115e09217b6f7cd732b7eb917997"
+    },
+    {
       "registry_id": "US-EIN:660463223",
       "name": "VIEQUES HUMANE SOCIETY & ANIMAL RESCUE INC",
       "status": "ACTIVE",
@@ -7719,6 +7741,28 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.578Z",
       "integrity_sha256": "3ea4204274e3ffd469a86cb5cd95ead4bfbcd99d777ff7787642e72a498883e5"
+    },
+    {
+      "registry_id": "US-EIN:660673019",
+      "name": "EL HOGAR ADVENTISTA INC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IRS_EO_BMF_ACTIVE_501C3",
+        "IRS_AUTO_REVOCATION_CLEAN",
+        "FORM_990_REVENUE_OVER_250K"
+      ],
+      "location": {
+        "country_iso2": "PR",
+        "admin1_state_province": "PR",
+        "admin2_county_district": null,
+        "locality_city_town": "SAN JUAN"
+      },
+      "website": null,
+      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
+      "last_verified_utc": "2026-12-08T18:35:05.352Z",
+      "integrity_sha256": "61d4769ececa5ba8cca194e95167723c6a7063896883f4f2f27435defb333efe"
     },
     {
       "registry_id": "US-EIN:660675963",
