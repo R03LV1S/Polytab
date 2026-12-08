@@ -3,6 +3,64 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "680",
+      "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "FL — Brevard (County)",
+      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-11-26). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
+      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4957 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4957",
+        "publishedAt": "2026-11-26T00:00:00.000Z",
+        "discoveredAt": "2026-12-08T01:16:23.413Z",
+        "proposedPairing": {
+          "bountyId": "511",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "d6ea04065cdb203010c946e74602ac2f289f338d5bc31bf0b4dffb64be192b1d"
+      }
+    },
+    {
+      "id": "681",
+      "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "FL — Palm Beach (County)",
+      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-11-24). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
+      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4956 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4956",
+        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "discoveredAt": "2026-12-08T01:16:23.555Z",
+        "proposedPairing": {
+          "bountyId": "511",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "a08ec5bc5eb9a7eae456190c4f7229b208da9cd7bfe90f69a668de76248045bf"
+      }
+    },
+    {
       "id": "676",
       "title": "Muslim comedians tour united kingdom to support orphaned children",
       "category": "Accessibility & Universal Design",
@@ -1631,60 +1689,6 @@
         },
         "dedupeHash": "1a4b7b742c7f23aaa3dc5eb19bcec3069000608384f40cf21c758291379c032c"
       }
-    },
-    {
-      "id": "620",
-      "title": "Magnitude 6.6 earthquake — 148 km WSW of Tual, Indonesia",
-      "category": "Environmental",
-      "organization": "Verification Pending",
-      "location": "148 km WSW of Tual, Indonesia",
-      "summary": "Community Radar current event: \"Magnitude 6.6 earthquake — 148 km WSW of Tual, Indonesia\" (USGS Significant Earthquakes, 2026-11-16). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
-      "plainSummary": "• Cause: Magnitude 6.6 earthquake — 148 km WSW of Tual, Indonesia\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://earthquake.usgs.gov/earthquakes/eventpage/us7000tymu (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "USGS Significant Earthquakes",
-        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tymu",
-        "publishedAt": "2026-11-16T21:11:20.515Z",
-        "discoveredAt": "2026-11-17T01:35:23.624Z",
-        "proposedPairing": null,
-        "dedupeHash": "d2ee3b0ca3f78e36fbbcc47b047187dddc8cbe4314eb3d1eb305335117550686"
-      }
-    },
-    {
-      "id": "621",
-      "title": "Orange notification for tropical cyclone AKVAN-26. Population affected by Category 1 (120 km/h) wind speeds or higher i…",
-      "category": "Environmental",
-      "organization": "Education Cannot Wait",
-      "location": "Tropical Storm).",
-      "summary": "Community Radar current event: \"Orange notification for tropical cyclone AKVAN-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (20.826 million in Tropical Storm).\" (GDACS (EU JRC), 2026-11-16). Proposed pairing with verified organization Education Cannot Wait (Projects bounty #40004) — pending governance verification.",
-      "plainSummary": "• Cause: Orange notification for tropical cyclone AKVAN-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (20.826 million in Tropical Storm).\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001351 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDACS (EU JRC)",
-        "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001351",
-        "publishedAt": "2026-11-16T20:06:39.000Z",
-        "discoveredAt": "2026-11-17T01:35:23.688Z",
-        "proposedPairing": {
-          "bountyId": "40004",
-          "organization": "Education Cannot Wait",
-          "keywordMatches": 2
-        },
-        "dedupeHash": "73558cc2f72e0befe6b545de5953ddce8dfd70d64543f3395d132bd40d2e9cb6"
-      }
     }
   ],
   "processedHashes": [
@@ -1766,7 +1770,9 @@
     "faa8c10c320153ca4af8a657af52937307d1fdcd3ccd8fb2077ab25e9c352fe6",
     "9eb6207d94eca1aad8f5cca12cbd67b2729a4de96c07c4e4a03fdef1853fd7f7",
     "9a535f2ef55dbb28b6395a2524399ed1f5ae80f16a9f1059bbc734b58eda3d7b",
-    "8bfd68c24894f6129285049d1a6c9dbe441f26c985e9ebbe518e59c9697bb810"
+    "8bfd68c24894f6129285049d1a6c9dbe441f26c985e9ebbe518e59c9697bb810",
+    "d6ea04065cdb203010c946e74602ac2f289f338d5bc31bf0b4dffb64be192b1d",
+    "a08ec5bc5eb9a7eae456190c4f7229b208da9cd7bfe90f69a668de76248045bf"
   ],
-  "nextId": 680
+  "nextId": 682
 }
