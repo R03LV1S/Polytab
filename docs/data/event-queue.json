@@ -3,6 +3,201 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "689",
+      "title": "UN chief warns Israeli aid obstacles are compounding Gaza catastrophic flooding crisis",
+      "category": "Accessibility & Universal Design",
+      "organization": "Verification Pending",
+      "location": "Iraq",
+      "summary": "Community Radar current event: \"UN chief warns Israeli aid obstacles are compounding Gaza catastrophic flooding crisis\" (GDELT (iraqsun.com), 2026-12-04). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
+      "plainSummary": "• Cause: UN chief warns Israeli aid obstacles are compounding Gaza catastrophic flooding crisis\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: http://www.iraqsun.com/news/279482903/un-chief-warns-israeli-aid-obstacles-are-compounding-gaza-catastrophic-flooding-crisis (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (iraqsun.com)",
+        "sourceUrl": "http://www.iraqsun.com/news/279482903/un-chief-warns-israeli-aid-obstacles-are-compounding-gaza-catastrophic-flooding-crisis",
+        "publishedAt": "2026-12-04T06:30:00.000Z",
+        "discoveredAt": "2026-12-10T12:59:45.543Z",
+        "proposedPairing": null,
+        "dedupeHash": "0ed517a5a0a4fa5c6767aa07dde027bc2c783ad87f8d9084b2f413058222c4cc"
+      }
+    },
+    {
+      "id": "690",
+      "title": "UN chief warns Israeli aid obstacles are compounding Gaza catastrophic flooding crisis",
+      "category": "Accessibility & Universal Design",
+      "organization": "Verification Pending",
+      "location": "Greece",
+      "summary": "Community Radar current event: \"UN chief warns Israeli aid obstacles are compounding Gaza catastrophic flooding crisis\" (GDELT (greekherald.com), 2026-12-04). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
+      "plainSummary": "• Cause: UN chief warns Israeli aid obstacles are compounding Gaza catastrophic flooding crisis\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: http://www.greekherald.com/news/279482903/un-chief-warns-israeli-aid-obstacles-are-compounding-gaza-catastrophic-flooding-crisis (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (greekherald.com)",
+        "sourceUrl": "http://www.greekherald.com/news/279482903/un-chief-warns-israeli-aid-obstacles-are-compounding-gaza-catastrophic-flooding-crisis",
+        "publishedAt": "2026-12-04T06:30:00.000Z",
+        "discoveredAt": "2026-12-10T12:59:45.822Z",
+        "proposedPairing": null,
+        "dedupeHash": "878ed63aa9328f8c90f4293988667a17826e0223ac5f402532b22dc82e12b243"
+      }
+    },
+    {
+      "id": "691",
+      "title": "How a donation from a North East charity foundation directly improved the lives of 40 local children",
+      "category": "Accessibility & Universal Design",
+      "organization": "COPTIC ORTHODOX CHURCH FOUNDATION FOR THE ARCH DIOCESE OF THE UNITED KINGDOM AND THE REPUBLIC OF IRELAND",
+      "location": "United Kingdom",
+      "summary": "Community Radar current event: \"How a donation from a North East charity foundation directly improved the lives of 40 local children\" (GDELT (chroniclelive.co.uk), 2026-12-04). Proposed pairing with verified organization COPTIC ORTHODOX CHURCH FOUNDATION FOR THE ARCH DIOCESE OF THE UNITED KINGDOM AND THE REPUBLIC OF IRELAND (Projects bounty #45030) — pending governance verification.",
+      "plainSummary": "• Cause: How a donation from a North East charity foundation directly improved the lives of 40 local children\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.chroniclelive.co.uk/news/north-east-news/how-donation-north-east-charity-35004812 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (chroniclelive.co.uk)",
+        "sourceUrl": "https://www.chroniclelive.co.uk/news/north-east-news/how-donation-north-east-charity-35004812",
+        "publishedAt": "2026-12-04T03:30:00.000Z",
+        "discoveredAt": "2026-12-10T12:59:46.095Z",
+        "proposedPairing": {
+          "bountyId": "45030",
+          "organization": "COPTIC ORTHODOX CHURCH FOUNDATION FOR THE ARCH DIOCESE OF THE UNITED KINGDOM AND THE REPUBLIC OF IRELAND",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "dbf25b5cb2107d7c718164f31d9bc07f939538ee996ef7657f3f6e9d157b799c"
+      }
+    },
+    {
+      "id": "692",
+      "title": "Rivers Govt Reaffirms Push For Inclusive Classrooms As State Marks Disability Day",
+      "category": "Accessibility & Universal Design",
+      "organization": "Marine Toys for Tots Foundation",
+      "location": "Nigeria",
+      "summary": "Community Radar current event: \"Rivers Govt Reaffirms Push For Inclusive Classrooms As State Marks Disability Day\" (GDELT (thetidenewsonline.com), 2026-12-04). Proposed pairing with verified organization Marine Toys for Tots Foundation (Projects bounty #113) — pending governance verification.",
+      "plainSummary": "• Cause: Rivers Govt Reaffirms Push For Inclusive Classrooms As State Marks Disability Day\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.thetidenewsonline.com/2026/12/rivers-govt-reaffirms-push-for-inclusive-classrooms-as-state-marks-disability-day/ (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (thetidenewsonline.com)",
+        "sourceUrl": "https://www.thetidenewsonline.com/2026/12/rivers-govt-reaffirms-push-for-inclusive-classrooms-as-state-marks-disability-day/",
+        "publishedAt": "2026-12-04T01:30:00.000Z",
+        "discoveredAt": "2026-12-10T12:59:46.375Z",
+        "proposedPairing": {
+          "bountyId": "113",
+          "organization": "Marine Toys for Tots Foundation",
+          "keywordMatches": 2
+        },
+        "dedupeHash": "7290c3b0f3e1325a00af746c89c8347011142f738e91f9e193db49209bf02117"
+      }
+    },
+    {
+      "id": "693",
+      "title": "Capable Kids seeking toy donations for children ahead of Winter Wonderland event",
+      "category": "Accessibility & Universal Design",
+      "organization": "Morgan's Wonderland Inclusion Foundation",
+      "location": "United States",
+      "summary": "Community Radar current event: \"Capable Kids seeking toy donations for children ahead of Winter Wonderland event\" (GDELT (krgv.com), 2026-12-03). Proposed pairing with verified organization Morgan's Wonderland Inclusion Foundation (Projects bounty #504) — pending governance verification.",
+      "plainSummary": "• Cause: Capable Kids seeking toy donations for children ahead of Winter Wonderland event\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.krgv.com/news/capable-kids-seeking-toy-donations-for-children-ahead-of-winter-wonderland-event (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (krgv.com)",
+        "sourceUrl": "https://www.krgv.com/news/capable-kids-seeking-toy-donations-for-children-ahead-of-winter-wonderland-event",
+        "publishedAt": "2026-12-03T03:30:00.000Z",
+        "discoveredAt": "2026-12-10T12:59:46.655Z",
+        "proposedPairing": {
+          "bountyId": "504",
+          "organization": "Morgan's Wonderland Inclusion Foundation",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "1954b1b6f1dbe40f4f8da79960d2693ecd6f3d7b9b263e93fb3145604a38ff8d"
+      }
+    },
+    {
+      "id": "694",
+      "title": "Fewer Children Behind Bars , but a Crueller Justice System",
+      "category": "Accessibility & Universal Design",
+      "organization": "Child's Play Charity",
+      "location": "Sri Lanka",
+      "summary": "Community Radar current event: \"Fewer Children Behind Bars , but a Crueller Justice System\" (GDELT (slguardian.org), 2026-12-03). Proposed pairing with verified organization Child's Play Charity (Projects bounty #313) — pending governance verification.",
+      "plainSummary": "• Cause: Fewer Children Behind Bars , but a Crueller Justice System\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://slguardian.org/fewer-children-behind-bars-but-a-crueller-justice-system/ (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (slguardian.org)",
+        "sourceUrl": "https://slguardian.org/fewer-children-behind-bars-but-a-crueller-justice-system/",
+        "publishedAt": "2026-12-03T00:30:00.000Z",
+        "discoveredAt": "2026-12-10T12:59:46.895Z",
+        "proposedPairing": {
+          "bountyId": "313",
+          "organization": "Child's Play Charity",
+          "keywordMatches": 2
+        },
+        "dedupeHash": "dc8489e83bef2c056661463995e1bc20ea85c9d13bbc2a437ed4b5354c364794"
+      }
+    },
+    {
+      "id": "695",
+      "title": "China improves health , rehabilitation services for persons with disabilities : white paper",
+      "category": "Accessibility & Universal Design",
+      "organization": "George Whitesides (D-CA) Accountability Pool",
+      "location": "United States",
+      "summary": "Community Radar current event: \"China improves health , rehabilitation services for persons with disabilities : white paper\" (GDELT (bignewsnetwork.com), 2026-12-02). Proposed pairing with verified organization George Whitesides (D-CA) Accountability Pool (Projects bounty #92481) — pending governance verification.",
+      "plainSummary": "• Cause: China improves health , rehabilitation services for persons with disabilities : white paper\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: http://www.bignewsnetwork.com/news/279478673/china-improves-health-rehabilitation-services-for-persons-with-disabilities-white-paper (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (bignewsnetwork.com)",
+        "sourceUrl": "http://www.bignewsnetwork.com/news/279478673/china-improves-health-rehabilitation-services-for-persons-with-disabilities-white-paper",
+        "publishedAt": "2026-12-02T04:30:00.000Z",
+        "discoveredAt": "2026-12-10T12:59:47.178Z",
+        "proposedPairing": {
+          "bountyId": "92481",
+          "organization": "George Whitesides (D-CA) Accountability Pool",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "b76e0aba3380d144e19c386f286e2522d3f6535855ad41d40d3f8a97be2cc5e4"
+      }
+    },
+    {
       "id": "683",
       "title": "Federal audit finds key data - collection gaps in Yukon child care support",
       "category": "Accessibility & Universal Design",
@@ -1498,197 +1693,6 @@
         },
         "dedupeHash": "e4cea4c1c4407762c5a3aeba51528b19a8662532dba25ec74c3b035dbad2d8f3"
       }
-    },
-    {
-      "id": "634",
-      "title": "Magnitude 5.9 earthquake — 238 km SW of Yanglong, China",
-      "category": "Environmental",
-      "organization": "Verification Pending",
-      "location": "238 km SW of Yanglong, China",
-      "summary": "Community Radar current event: \"Magnitude 5.9 earthquake — 238 km SW of Yanglong, China\" (USGS Significant Earthquakes, 2026-11-21). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
-      "plainSummary": "• Cause: Magnitude 5.9 earthquake — 238 km SW of Yanglong, China\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucly (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "USGS Significant Earthquakes",
-        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucly",
-        "publishedAt": "2026-11-21T10:45:33.230Z",
-        "discoveredAt": "2026-11-21T14:13:23.577Z",
-        "proposedPairing": null,
-        "dedupeHash": "eb61db8859f6956876d1944f9ffeebaa9a3f17d626459d9c439f0cfcc2557178"
-      }
-    },
-    {
-      "id": "635",
-      "title": "Magnitude 6.8 earthquake — 105 km NE of Lospalos, Timor Leste",
-      "category": "Environmental",
-      "organization": "Verification Pending",
-      "location": "105 km NE of Lospalos, Timor Leste",
-      "summary": "Community Radar current event: \"Magnitude 6.8 earthquake — 105 km NE of Lospalos, Timor Leste\" (USGS Significant Earthquakes, 2026-11-21). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
-      "plainSummary": "• Cause: Magnitude 6.8 earthquake — 105 km NE of Lospalos, Timor Leste\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucij (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "USGS Significant Earthquakes",
-        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucij",
-        "publishedAt": "2026-11-21T09:42:09.120Z",
-        "discoveredAt": "2026-11-21T14:13:23.803Z",
-        "proposedPairing": null,
-        "dedupeHash": "433fc1ba3698aa7e98ffd599cc368fe9d3619c140798d9bc5e36081e90720bc7"
-      }
-    },
-    {
-      "id": "633",
-      "title": "Magnitude 6.7 earthquake — 9 km NE of Carhuamayo, Peru",
-      "category": "Environmental",
-      "organization": "Verification Pending",
-      "location": "9 km NE of Carhuamayo, Peru",
-      "summary": "Community Radar current event: \"Magnitude 6.7 earthquake — 9 km NE of Carhuamayo, Peru\" (USGS Significant Earthquakes, 2026-11-21). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
-      "plainSummary": "• Cause: Magnitude 6.7 earthquake — 9 km NE of Carhuamayo, Peru\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucfm (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "USGS Significant Earthquakes",
-        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucfm",
-        "publishedAt": "2026-11-21T00:09:19.667Z",
-        "discoveredAt": "2026-11-21T05:38:38.822Z",
-        "proposedPairing": null,
-        "dedupeHash": "da256e7d60a697920fe7e1946950de96e2f4eabf007d846ce2b9e91137025394"
-      }
-    },
-    {
-      "id": "632",
-      "title": "Health Secretary pressed over failings in cancer case",
-      "category": "Accessibility & Universal Design",
-      "organization": "Sightsavers",
-      "location": "United Kingdom",
-      "summary": "Community Radar current event: \"Health Secretary pressed over failings in cancer case\" (GDELT (heraldscotland.com), 2026-11-20). Proposed pairing with verified organization Sightsavers (Projects bounty #10005) — pending governance verification.",
-      "plainSummary": "• Cause: Health Secretary pressed over failings in cancer case\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.heraldscotland.com/news/26746491.health-secretary-pressed-failings-cancer-case/ (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (heraldscotland.com)",
-        "sourceUrl": "https://www.heraldscotland.com/news/26746491.health-secretary-pressed-failings-cancer-case/",
-        "publishedAt": "2026-11-20T01:30:00.000Z",
-        "discoveredAt": "2026-11-20T14:54:04.624Z",
-        "proposedPairing": {
-          "bountyId": "10005",
-          "organization": "Sightsavers",
-          "keywordMatches": 3
-        },
-        "dedupeHash": "935a8970b0bbce74d8aa1c6bb40b0d9e223c3ce0b72d02a69a10c8213c9b8117"
-      }
-    },
-    {
-      "id": "631",
-      "title": "Orange notification for tropical cyclone AKVAN-26. Population affected by Category 1 (120 km/h) wind speeds or higher i…",
-      "category": "Environmental",
-      "organization": "Education Cannot Wait",
-      "location": "Tropical Storm).",
-      "summary": "Community Radar current event: \"Orange notification for tropical cyclone AKVAN-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (11.754 million in Tropical Storm).\" (GDACS (EU JRC), 2026-11-16). Proposed pairing with verified organization Education Cannot Wait (Projects bounty #40004) — pending governance verification.",
-      "plainSummary": "• Cause: Orange notification for tropical cyclone AKVAN-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (11.754 million in Tropical Storm).\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001351 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDACS (EU JRC)",
-        "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001351",
-        "publishedAt": "2026-11-16T20:06:39.000Z",
-        "discoveredAt": "2026-11-19T15:16:10.899Z",
-        "proposedPairing": {
-          "bountyId": "40004",
-          "organization": "Education Cannot Wait",
-          "keywordMatches": 2
-        },
-        "dedupeHash": "893aef644445b2b41213c4c234c4b4f8f9c09fe90ec738efd88674d237e43b54"
-      }
-    },
-    {
-      "id": "630",
-      "title": "Orange notification for tropical cyclone AKVAN-26. Population affected by Category 1 (120 km/h) wind speeds or higher i…",
-      "category": "Environmental",
-      "organization": "Education Cannot Wait",
-      "location": "Tropical Storm).",
-      "summary": "Community Radar current event: \"Orange notification for tropical cyclone AKVAN-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (39.362 million in Tropical Storm).\" (GDACS (EU JRC), 2026-11-16). Proposed pairing with verified organization Education Cannot Wait (Projects bounty #40004) — pending governance verification.",
-      "plainSummary": "• Cause: Orange notification for tropical cyclone AKVAN-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (39.362 million in Tropical Storm).\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001351 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDACS (EU JRC)",
-        "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001351",
-        "publishedAt": "2026-11-16T20:06:39.000Z",
-        "discoveredAt": "2026-11-19T05:54:30.096Z",
-        "proposedPairing": {
-          "bountyId": "40004",
-          "organization": "Education Cannot Wait",
-          "keywordMatches": 2
-        },
-        "dedupeHash": "72a0f5673aae817df0f3b16a7b633cc08fcdb558e2124f7d3401ba6d776fa25b"
-      }
-    },
-    {
-      "id": "626",
-      "title": "Applicants sought for State Advisory Panel for Exceptional Children ( SAPEC ) vacancies – Kentucky Teacher",
-      "category": "Classrooms",
-      "organization": "Fisher House Foundation",
-      "location": "United States",
-      "summary": "Community Radar current event: \"Applicants sought for State Advisory Panel for Exceptional Children ( SAPEC ) vacancies – Kentucky Teacher\" (GDELT (kentuckyteacher.org), 2026-11-18). Proposed pairing with verified organization Fisher House Foundation (Projects bounty #501) — pending governance verification.",
-      "plainSummary": "• Cause: Applicants sought for State Advisory Panel for Exceptional Children ( SAPEC ) vacancies – Kentucky Teacher\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.kentuckyteacher.org/news/2026/11/applicants-sought-for-state-advisory-panel-for-exceptional-children-sapec-vacancies/ (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 5000,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (kentuckyteacher.org)",
-        "sourceUrl": "https://www.kentuckyteacher.org/news/2026/11/applicants-sought-for-state-advisory-panel-for-exceptional-children-sapec-vacancies/",
-        "publishedAt": "2026-11-18T17:30:00.000Z",
-        "discoveredAt": "2026-11-18T23:53:31.386Z",
-        "proposedPairing": {
-          "bountyId": "501",
-          "organization": "Fisher House Foundation",
-          "keywordMatches": 4
-        },
-        "dedupeHash": "5211319b40a7fe509c1e7c37e5a348cd4cb6bff0aad090c26d5a802548ceea77"
-      }
     }
   ],
   "processedHashes": [
@@ -1779,7 +1783,14 @@
     "2f65e97c8037429f91395035a2ff39961a470e5b737635d27bd1e6a1c44e330b",
     "fe9be5bfc0a134d9703491e09fe546a6bfeda28d5115e21a4c44efcdeba7aed8",
     "ac2d57363b72e34df94812c063b5b2a850bc7c114bb07b315d154e834aa67a65",
-    "b5cabb45a638906ea502bfbec69a6697cf0a8ee16b907229a41bec44d29de8d8"
+    "b5cabb45a638906ea502bfbec69a6697cf0a8ee16b907229a41bec44d29de8d8",
+    "0ed517a5a0a4fa5c6767aa07dde027bc2c783ad87f8d9084b2f413058222c4cc",
+    "878ed63aa9328f8c90f4293988667a17826e0223ac5f402532b22dc82e12b243",
+    "dbf25b5cb2107d7c718164f31d9bc07f939538ee996ef7657f3f6e9d157b799c",
+    "7290c3b0f3e1325a00af746c89c8347011142f738e91f9e193db49209bf02117",
+    "1954b1b6f1dbe40f4f8da79960d2693ecd6f3d7b9b263e93fb3145604a38ff8d",
+    "dc8489e83bef2c056661463995e1bc20ea85c9d13bbc2a437ed4b5354c364794",
+    "b76e0aba3380d144e19c386f286e2522d3f6535855ad41d40d3f8a97be2cc5e4"
   ],
-  "nextId": 689
+  "nextId": 696
 }
