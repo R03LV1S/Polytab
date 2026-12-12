@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "PR",
   "admin1_state_province": "PR",
-  "count": 605,
+  "count": 580,
   "organizations": [
     {
       "registry_id": "US-EIN:060602997",
@@ -844,28 +844,6 @@
       "integrity_sha256": "e5589030bf5e79e4160e44f19e261a5b97484504f6f97dfbf384ae9ec1ce2998"
     },
     {
-      "registry_id": "US-EIN:660217275",
-      "name": "SOCIEDAD PARA ASISTENCIA LEGAL DE PUERTO RICO INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "SAN JUAN"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.769Z",
-      "integrity_sha256": "b0178576c1deb9e057bd1c393776942706093c2a4295fc4ce722f8a0889ba735"
-    },
-    {
       "registry_id": "US-EIN:660219031",
       "name": "FUNDACION MODESTO GOTAY PRO PERSONAS CON DISCAPACIDAD INTELECT",
       "status": "ACTIVE",
@@ -1333,28 +1311,6 @@
       "integrity_sha256": "f2cc41c09f9998f6d889c5acd9576109a89117950c0341f5a92d41b00f646737"
     },
     {
-      "registry_id": "US-EIN:660276597",
-      "name": "CASA LA PROVIDENCIA INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "SAN JUAN"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.769Z",
-      "integrity_sha256": "843eac29627a65380398a75a7298800492820b30dabd4926b359e3d77789a4f0"
-    },
-    {
       "registry_id": "US-EIN:660277132",
       "name": "EDP UNIVERSITY OF PUERTO RICO INC",
       "status": "ACTIVE",
@@ -1419,28 +1375,6 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.577Z",
       "integrity_sha256": "1d5f8c95fc9eef3b061113a1aa516172faa806a78771badf33e0aab973f51c71"
-    },
-    {
-      "registry_id": "US-EIN:660290927",
-      "name": "HTAS DE LOS ANCIANOS DESAMPARADOS HOGAR STA TERESA JORNET DE CUPEY",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "SAN JUAN"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.769Z",
-      "integrity_sha256": "a8c65764ef00e57b2889e78eedba0c4ecea4a6a7196f65304137a27c644016a2"
     },
     {
       "registry_id": "US-EIN:660292961",
@@ -1529,28 +1463,6 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.577Z",
       "integrity_sha256": "a9e6b9e2301a8e1a1f318b044438243d499a7ad40e3003184f0bd6759256114b"
-    },
-    {
-      "registry_id": "US-EIN:660311529",
-      "name": "HERMANITAS DE LOS ANCIANOS DESAMPARADOS HOGAR SANTA MARTA",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "MERCEDITA"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.769Z",
-      "integrity_sha256": "dc9f093d3640658699ded41a6d15ce7bbc4a34f1cf2e8d385f09ab3b167e7201"
     },
     {
       "registry_id": "US-EIN:660312587",
@@ -2728,28 +2640,6 @@
       "integrity_sha256": "73fe11361b59bb79e6d81657d5f3e352e7f811a42852a2d047a636bb60569f45"
     },
     {
-      "registry_id": "US-EIN:660389698",
-      "name": "ASOCIACION EL ZEYBAL INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "PONCE"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.769Z",
-      "integrity_sha256": "49797865b31b039b545415c79d27d3c64984c8c43af921861c82011591db2d64"
-    },
-    {
       "registry_id": "US-EIN:660390449",
       "name": "HIJAS DE MARIA AUXILIADORA INC",
       "status": "ACTIVE",
@@ -3326,28 +3216,6 @@
       "integrity_sha256": "de9f5a7efe098e0e6ddc54f7db7e514e3939b8d92c2166ebcb6607fec501b5be"
     },
     {
-      "registry_id": "US-EIN:660424216",
-      "name": "ASOCIACION BENEFICA DE PONCE INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "PONCE"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.769Z",
-      "integrity_sha256": "ed1c9657e84da17f7228a28d80ff94c05acfeb19ce6d41d1962eb1a6ec909c62"
-    },
-    {
       "registry_id": "US-EIN:660425840",
       "name": "INSTITUTO SOCIO-ECONOMICO COMUNITARIO INC",
       "status": "ACTIVE",
@@ -3591,28 +3459,6 @@
       "integrity_sha256": "51f494e8643d76dc37218aa89d2304117b7144bd9ea4b2ae1c23097bf77e2e86"
     },
     {
-      "registry_id": "US-EIN:660428997",
-      "name": "CENTRO DE SERVICIOS A LA JUVENTUD INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "ARECIBO"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.769Z",
-      "integrity_sha256": "c64ac136a96c590d11883935a22a54d65bb853af2cb84bde625f18caeaf521b4"
-    },
-    {
       "registry_id": "US-EIN:660429598",
       "name": "THE VIEQUES CONSERVATION AND HISTORICAL TRUST INC",
       "status": "ACTIVE",
@@ -3677,28 +3523,6 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.577Z",
       "integrity_sha256": "a49303462532cea6441d7003095e0f05176aca2b7c2c8c95f36d113c36639310"
-    },
-    {
-      "registry_id": "US-EIN:660430961",
-      "name": "CODEVISA INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "SAN JUAN"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.769Z",
-      "integrity_sha256": "c8d60c840b2759e34611bb2626eb2aca86d23559ad2508ee94395350b1351b2a"
     },
     {
       "registry_id": "US-EIN:660432361",
@@ -4076,28 +3900,6 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.578Z",
       "integrity_sha256": "e88322b5bbd2b731771f480059f13b0931544383db36680c084113f193bf06ad"
-    },
-    {
-      "registry_id": "US-EIN:660453769",
-      "name": "LIGA ATLETICA INTERUNIVERSITARIA",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "SAN GERMAN"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.769Z",
-      "integrity_sha256": "c7bbcf3c844fc9de8fd4289363f207ddfda0ea6a094eb523830133ce95c29ca6"
     },
     {
       "registry_id": "US-EIN:660459355",
@@ -7985,28 +7787,6 @@
       "integrity_sha256": "7017d2c691731f16751d4b154797d053611ca6350145763642fb00c3d3cc9cb2"
     },
     {
-      "registry_id": "US-EIN:660681446",
-      "name": "FUNDACION ALAS A LA MUJER INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "SAN JUAN"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "aa4d975b24a552f2990739829fb454e511f2d73bddc983fceccca1daf75f6620"
-    },
-    {
       "registry_id": "US-EIN:660683189",
       "name": "PALMAS LADIES COMMUNITY CLUB INC",
       "status": "ACTIVE",
@@ -8049,28 +7829,6 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.578Z",
       "integrity_sha256": "de9928257c3303e69ec5e158830e46586cdd6fc700a7d8b85a0e4578c4791f40"
-    },
-    {
-      "registry_id": "US-EIN:660688720",
-      "name": "COOPERATIVA DE SERVICIOS INTEGRADOS A LA NINEZ COSIANI",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "SAINT JUST"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "264a6881375868b3355138392dfee7a9173697d202cf4d6454a6516641910f7e"
     },
     {
       "registry_id": "US-EIN:660692000",
@@ -8116,28 +7874,6 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-18T16:11:25.415Z",
       "integrity_sha256": "075e1cdde5d5193081dff0c95def78abe7689ed0ba815d3fe1418d24e1a6375e"
-    },
-    {
-      "registry_id": "US-EIN:660696668",
-      "name": "HOGAR SUSTITUTO Y EDUCATIVO ROSANNA CORP",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "SAN JUAN"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "c245355f76be4aab19950e11391cdd76a952c0370c805bcc0368d9de917902f2"
     },
     {
       "registry_id": "US-EIN:660698414",
@@ -8361,28 +8097,6 @@
       "integrity_sha256": "c25060627ae30c88ef5358473db446f0d3b32d86970d68231ed1d97783b43b82"
     },
     {
-      "registry_id": "US-EIN:660714669",
-      "name": "CORPORACION EL PUNTO EN LA MONTANA",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "SAN JUAN"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "5a1938f984cb14740f3a91c94f303a00c3334d7600587ff93fc6dd66d1bf8933"
-    },
-    {
       "registry_id": "US-EIN:660719172",
       "name": "COLEGIO DE APRENDIZAJE Y DESAROLLO INTEGRADO CORP",
       "status": "ACTIVE",
@@ -8425,28 +8139,6 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.578Z",
       "integrity_sha256": "f519a117be41d9299c39b7ab0c35dd69c6b913c6443ea2abc226ba8191d0f7e9"
-    },
-    {
-      "registry_id": "US-EIN:660721432",
-      "name": "PEQUENO CAMPEON DE JESUS INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "BARCELONETA"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "d92e2e7d55c8e5d79d9ef03b84e676be33c3437fced013c7f3297d0fb56e8ac2"
     },
     {
       "registry_id": "US-EIN:660723251",
@@ -8535,50 +8227,6 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.578Z",
       "integrity_sha256": "e98196620c9923c4fa55d6c455bcdb8666d0e3f779961ec9042e98988c3df608"
-    },
-    {
-      "registry_id": "US-EIN:660727301",
-      "name": "FUNDACION DR CARLOS LOPEZ SOMOLINOS INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "DORADO"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "47e59f19cc2cad0acce23ed0956aac5a0144323379e6b2985262d09ecc2dd035"
-    },
-    {
-      "registry_id": "US-EIN:660728293",
-      "name": "MENTES PUERTORRIQUENAS EN ACCION INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "SAN JUAN"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "6e2123f8d565f4d8da03073bc52830b4e082a3b1cfbef1d9c8d36c773f5c388d"
     },
     {
       "registry_id": "US-EIN:660729493",
@@ -8824,28 +8472,6 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.578Z",
       "integrity_sha256": "9af2bc981d444d2007f075b40fddd0e437096a6261924eb0f5f7f03a7adac2c2"
-    },
-    {
-      "registry_id": "US-EIN:660747970",
-      "name": "PUERTO RICO ADVANCE INSTITUTE CORP",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "BAYAMON"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "3e659d629e83f819ccd85ae94028c402ab08adabada4de175e7fe068b1836728"
     },
     {
       "registry_id": "US-EIN:660749601",
@@ -9200,28 +8826,6 @@
       "integrity_sha256": "9c20fe88549205745064d68bcf4b0ca5f911b9aca200f8347514cc047e7df0b9"
     },
     {
-      "registry_id": "US-EIN:660770270",
-      "name": "FILANTROPIA PUERTO RICO INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "SAN JUAN"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "cf071900ef20a7b236c8bc886c5c2a3559136ea8e8b2600d5aae30c02ad42f5a"
-    },
-    {
       "registry_id": "US-EIN:660773070",
       "name": "FUNDACION 4 INC",
       "status": "ACTIVE",
@@ -9508,28 +9112,6 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.578Z",
       "integrity_sha256": "ec0ca8a074e667cd6e914c87c21fb1ede605500272e8614a9f15f05f51aef25a"
-    },
-    {
-      "registry_id": "US-EIN:660790014",
-      "name": "CORPORACION JUVENIL PARA EL DESARROLLO DE COMUNIDADES SOSTENIB",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "CAGUAS"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "914b5f253fb6a2532b351069608e3f636f8c0edeef4cc644a62986f575785575"
     },
     {
       "registry_id": "US-EIN:660790427",
@@ -9974,28 +9556,6 @@
       "integrity_sha256": "892347b8192e1078f0a7368ef4e580ccd89cb9c39fd14455a6938be58bb3ce0a"
     },
     {
-      "registry_id": "US-EIN:660822928",
-      "name": "INSTITUTO DE PSICOTRAUMATOLOGIA DE PR",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "BAYAMON"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "9314b1e4e9ab83b9c6150f12e43e6abe1efc0a74cb8612861335c91759620c3b"
-    },
-    {
       "registry_id": "US-EIN:660823462",
       "name": "2022 ACT FOUNDATION INC",
       "status": "ACTIVE",
@@ -10040,28 +9600,6 @@
       "integrity_sha256": "756c20f3641ca14d9730d9d09e47c15551852fbc1b4facda403ba078ef892dbd"
     },
     {
-      "registry_id": "US-EIN:660830558",
-      "name": "FUNDACION ALMA DE BAHIA",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "RIO GRANDE"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "315d1f1b172de9837880f3d6098ae6fb42800ea55ca704a2e7b46c2ae8e9bf94"
-    },
-    {
       "registry_id": "US-EIN:660831873",
       "name": "FUNDACION LUIS G FORTUNO",
       "status": "ACTIVE",
@@ -10082,28 +9620,6 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.578Z",
       "integrity_sha256": "a96b18d959355394186ef8e4d883f614b147dfb27402e927d6852a804da2d024"
-    },
-    {
-      "registry_id": "US-EIN:660833244",
-      "name": "ESCUELA AURORA",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "SAN JUAN"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "3c5555352f84dbea6123d71d0631fe876aebd5674394ce1bf779d18d4537ea7d"
     },
     {
       "registry_id": "US-EIN:660837063",
@@ -10302,28 +9818,6 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.578Z",
       "integrity_sha256": "63f8fd7ae604a6fedc175826a6c1d7109622a2d7241d833e7c7b0050c7f5e053"
-    },
-    {
-      "registry_id": "US-EIN:660848608",
-      "name": "FUNDACION JOSE LA MAKINA BERRIOS INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "COTO LAUREL"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "567c8faa869539e657f051e51a8bc03c778ad5a7c254c76e7d11a7eda8de4840"
     },
     {
       "registry_id": "US-EIN:660851275",
@@ -12097,28 +11591,6 @@
       "integrity_sha256": "7f7db6439e50af620c84127938fee4308b1b66b29bd4512c32d69fe024dfd225"
     },
     {
-      "registry_id": "US-EIN:660965517",
-      "name": "CENTRO DE CONSERVACION Y RESTAURACION DE PUERTO RICO INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "CAROLINA"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "8fe18e2ee24f2ccaad36dec0565eaecc77800fbb12f4bb6e8ebe193441bbd654"
-    },
-    {
       "registry_id": "US-EIN:660971530",
       "name": "RED NACIONAL DE ALBERGUES DE VIOLENCIA DE GENERO CORPORACION",
       "status": "ACTIVE",
@@ -12139,28 +11611,6 @@
       "source_authority": "US Internal Revenue Service (eo_pr.csv)",
       "last_verified_utc": "2026-11-16T16:05:11.578Z",
       "integrity_sha256": "6b76337c72a0e0b17e93392a69ab210a582dea01ca0636bd2cb9b893f4d31125"
-    },
-    {
-      "registry_id": "US-EIN:660974745",
-      "name": "PUERTO RICO BLOCKCHAIN TRADE ASSOCIATION CORP",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "FORM_990_REVENUE_OVER_250K"
-      ],
-      "location": {
-        "country_iso2": "PR",
-        "admin1_state_province": "PR",
-        "admin2_county_district": null,
-        "locality_city_town": "SAN JUAN"
-      },
-      "website": null,
-      "source_authority": "US Internal Revenue Service (eo_pr.csv)",
-      "last_verified_utc": "2026-12-11T15:13:18.770Z",
-      "integrity_sha256": "7ba19cf4ea3cc0ae15fb77fa5c9c89600326199531c3b2abf945fd28803365da"
     },
     {
       "registry_id": "US-EIN:660975633",

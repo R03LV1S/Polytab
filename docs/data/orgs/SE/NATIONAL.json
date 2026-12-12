@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "SE",
   "admin1_state_province": "NATIONAL",
-  "count": 89,
+  "count": 90,
   "organizations": [
     {
       "registry_id": "IATI-SE:SE-ON-202100-2817",
@@ -941,7 +941,8 @@
       "audit_signals": [
         "IATI_STANDARD_OPEN_DATA_PUBLISHER",
         "IATI_ORG_TYPE_22",
-        "IATI_DATASETS_PUBLISHED_1"
+        "IATI_DATASETS_PUBLISHED_1",
+        "IATI_DATASETS_PUBLISHED_2"
       ],
       "location": {
         "country_iso2": "SE",
@@ -951,7 +952,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-12-02T02:42:16.272Z",
+      "last_verified_utc": "2026-12-12T09:39:53.201Z",
       "integrity_sha256": "277847f11b83f714ab2bec59f7625b86cf54500d7966de77e787081ae621c67a"
     },
     {
@@ -1507,6 +1508,28 @@
       "integrity_sha256": "a29b359e6542ff935dfb6b702bb437d779d2140565c68310dc6cf7c54315bdeb"
     },
     {
+      "registry_id": "IATI-SE:SE-ON-802497-5123",
+      "name": "Global Idé ideell förening",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_22",
+        "IATI_DATASETS_PUBLISHED_1"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-12T09:39:53.200Z",
+      "integrity_sha256": "aa6fa63aa8533dd727ad860b787764b60ff4dedc415a114f327e7e581b74f403"
+    },
+    {
       "registry_id": "IATI-SE:SE-ON-802497-7434",
       "name": "IOGT-NTO-rorelsen Ideell Forening",
       "status": "ACTIVE",
@@ -1803,7 +1826,8 @@
       "audit_signals": [
         "IATI_STANDARD_OPEN_DATA_PUBLISHER",
         "IATI_ORG_TYPE_22",
-        "IATI_DATASETS_PUBLISHED_2"
+        "IATI_DATASETS_PUBLISHED_2",
+        "IATI_DATASETS_PUBLISHED_1"
       ],
       "location": {
         "country_iso2": "SE",
@@ -1813,7 +1837,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-11-18T00:24:43.359Z",
+      "last_verified_utc": "2026-12-12T09:39:53.201Z",
       "integrity_sha256": "70ef10f30e738f354ae5c9bcd3077a66a0e5d1d882b424bc17cc37c88b72cf9a"
     },
     {
