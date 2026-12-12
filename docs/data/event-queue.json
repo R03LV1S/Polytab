@@ -3,6 +3,35 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "696",
+      "title": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
+      "category": "Civic Tech",
+      "organization": "U.S. House Majority & Speaker Mandate Pool",
+      "location": "United States",
+      "summary": "Community Radar current event: \"CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths\" (CDC Online Newsroom, 2026-12-11). Proposed pairing with verified organization U.S. House Majority & Speaker Mandate Pool (Projects bounty #92041) — pending governance verification.",
+      "plainSummary": "• Cause: CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=767059 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "CDC Online Newsroom",
+        "sourceUrl": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=767059",
+        "publishedAt": "2026-12-11T18:30:00.000Z",
+        "discoveredAt": "2026-12-12T05:06:18.065Z",
+        "proposedPairing": {
+          "bountyId": "92041",
+          "organization": "U.S. House Majority & Speaker Mandate Pool",
+          "keywordMatches": 4
+        },
+        "dedupeHash": "57161abf5d44332f253419237b42d228bd31391fbb628dc0e4ca670bbfe043fa"
+      }
+    },
+    {
       "id": "689",
       "title": "UN chief warns Israeli aid obstacles are compounding Gaza catastrophic flooding crisis",
       "category": "Accessibility & Universal Design",
@@ -1664,35 +1693,6 @@
         },
         "dedupeHash": "1c97883438f46d835504d0516733e1c820150b3387e7b17dfd83c4356132c67e"
       }
-    },
-    {
-      "id": "637",
-      "title": "Israeli engineers build assistive tech center for children in Ghana",
-      "category": "Accessibility & Universal Design",
-      "organization": "Room to Read",
-      "location": "Israel",
-      "summary": "Community Radar current event: \"Israeli engineers build assistive tech center for children in Ghana\" (GDELT (jpost.com), 2026-11-20). Proposed pairing with verified organization Room to Read (Projects bounty #105) — pending governance verification.",
-      "plainSummary": "• Cause: Israeli engineers build assistive tech center for children in Ghana\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: http://www.jpost.com/israel-news/article-915557 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (jpost.com)",
-        "sourceUrl": "http://www.jpost.com/israel-news/article-915557",
-        "publishedAt": "2026-11-20T05:15:00.000Z",
-        "discoveredAt": "2026-11-21T22:47:00.692Z",
-        "proposedPairing": {
-          "bountyId": "105",
-          "organization": "Room to Read",
-          "keywordMatches": 2
-        },
-        "dedupeHash": "e4cea4c1c4407762c5a3aeba51528b19a8662532dba25ec74c3b035dbad2d8f3"
-      }
     }
   ],
   "processedHashes": [
@@ -1790,7 +1790,8 @@
     "7290c3b0f3e1325a00af746c89c8347011142f738e91f9e193db49209bf02117",
     "1954b1b6f1dbe40f4f8da79960d2693ecd6f3d7b9b263e93fb3145604a38ff8d",
     "dc8489e83bef2c056661463995e1bc20ea85c9d13bbc2a437ed4b5354c364794",
-    "b76e0aba3380d144e19c386f286e2522d3f6535855ad41d40d3f8a97be2cc5e4"
+    "b76e0aba3380d144e19c386f286e2522d3f6535855ad41d40d3f8a97be2cc5e4",
+    "57161abf5d44332f253419237b42d228bd31391fbb628dc0e4ca670bbfe043fa"
   ],
-  "nextId": 696
+  "nextId": 697
 }
