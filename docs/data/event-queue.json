@@ -3,6 +3,122 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "697",
+      "title": "Severe Storm — SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "KS — Jewell County",
+      "summary": "Community Radar current event: \"Severe Storm — SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-01). Proposed pairing with verified organization World Central Kitchen (Projects bounty #521) — pending governance verification.",
+      "plainSummary": "• Cause: Severe Storm — SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4965 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4965",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "discoveredAt": "2026-12-12T21:34:25.089Z",
+        "proposedPairing": {
+          "bountyId": "521",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 8
+        },
+        "dedupeHash": "759319186445873b0dfff1d90851a60c6cf7a683d02f4d83ed599d299dfe2609"
+      }
+    },
+    {
+      "id": "698",
+      "title": "Flood — SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "NM — Mescalero Tribe",
+      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-01). Proposed pairing with verified organization World Central Kitchen (Projects bounty #516) — pending governance verification.",
+      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4964 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4964",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "discoveredAt": "2026-12-12T21:34:25.260Z",
+        "proposedPairing": {
+          "bountyId": "516",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 6
+        },
+        "dedupeHash": "646618d5ef7a38cec782b94c29f694deae298958880310f05236e468243aea79"
+      }
+    },
+    {
+      "id": "699",
+      "title": "Hurricane — HURRICANE ISAIAS — (DR)",
+      "category": "Environmental",
+      "organization": "ARC-BALDWIN COUNTY INC",
+      "location": "AL — Perry County",
+      "summary": "Community Radar current event: \"Hurricane — HURRICANE ISAIAS — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-01). Proposed pairing with verified organization ARC-BALDWIN COUNTY INC (Projects bounty #515) — pending governance verification.",
+      "plainSummary": "• Cause: Hurricane — HURRICANE ISAIAS — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4963 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4963",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "discoveredAt": "2026-12-12T21:34:25.400Z",
+        "proposedPairing": {
+          "bountyId": "515",
+          "organization": "ARC-BALDWIN COUNTY INC",
+          "keywordMatches": 3
+        },
+        "dedupeHash": "20c7e99c4d007da5e31225890a1a1593dcefda349c9b4f417dcc0d61c2c59a3a"
+      }
+    },
+    {
+      "id": "700",
+      "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
+      "category": "Environmental",
+      "organization": "World Central Kitchen",
+      "location": "FL — Volusia County",
+      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-11-26). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
+      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4957 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "FEMA OpenFEMA (public domain)",
+        "sourceUrl": "https://www.fema.gov/disaster/4957",
+        "publishedAt": "2026-11-26T00:00:00.000Z",
+        "discoveredAt": "2026-12-12T21:34:25.550Z",
+        "proposedPairing": {
+          "bountyId": "511",
+          "organization": "World Central Kitchen",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "729caf9880f637505dea93e8f16b8f6cc9e9806dbcf8108ad594e26cc4424276"
+      }
+    },
+    {
       "id": "696",
       "title": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
       "category": "Civic Tech",
@@ -1581,118 +1697,6 @@
         "proposedPairing": null,
         "dedupeHash": "436f7f4dbbb611b0bb52c1f22aec1b1e02ef06ed9f8e27e9e243086c922f7f2d"
       }
-    },
-    {
-      "id": "641",
-      "title": "Kansas City nonprofit leader accused of child sex crimes in India",
-      "category": "Accessibility & Universal Design",
-      "organization": "Fisher House Foundation",
-      "location": "United States",
-      "summary": "Community Radar current event: \"Kansas City nonprofit leader accused of child sex crimes in India\" (GDELT (jcpost.com), 2026-11-20). Proposed pairing with verified organization Fisher House Foundation (Projects bounty #501) — pending governance verification.",
-      "plainSummary": "• Cause: Kansas City nonprofit leader accused of child sex crimes in India\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://jcpost.com/posts/d2356604-327d-4434-b909-a16c034d3eab (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (jcpost.com)",
-        "sourceUrl": "https://jcpost.com/posts/d2356604-327d-4434-b909-a16c034d3eab",
-        "publishedAt": "2026-11-20T05:45:00.000Z",
-        "discoveredAt": "2026-11-24T16:58:58.337Z",
-        "proposedPairing": {
-          "bountyId": "501",
-          "organization": "Fisher House Foundation",
-          "keywordMatches": 3
-        },
-        "dedupeHash": "88d95e2cdad39527112a8c0ba8e149d52af51db3f94213df880a8a1690d6ede3"
-      }
-    },
-    {
-      "id": "639",
-      "title": "Magnitude 6.5 earthquake — Vanuatu region",
-      "category": "Environmental",
-      "organization": "Verification Pending",
-      "location": "Vanuatu region",
-      "summary": "Community Radar current event: \"Magnitude 6.5 earthquake — Vanuatu region\" (USGS Significant Earthquakes, 2026-11-23). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
-      "plainSummary": "• Cause: Magnitude 6.5 earthquake — Vanuatu region\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucvm (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "USGS Significant Earthquakes",
-        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucvm",
-        "publishedAt": "2026-11-23T02:40:58.052Z",
-        "discoveredAt": "2026-11-23T05:46:09.705Z",
-        "proposedPairing": null,
-        "dedupeHash": "6cc47ff7f7761615ef89cf8e500cc01c14a9eb48f6b1413328b0aceafc27071a"
-      }
-    },
-    {
-      "id": "638",
-      "title": "Prepare Before the Storm : Lessons in Faith , Food , and Neighborly Love",
-      "category": "Environmental",
-      "organization": "Polytab Community — Policy & Governance Votes",
-      "location": "United States",
-      "summary": "Community Radar current event: \"Prepare Before the Storm : Lessons in Faith , Food , and Neighborly Love\" (GDELT (afr.net), 2026-11-22). Proposed pairing with verified organization Polytab Community — Policy & Governance Votes (Projects bounty #93020) — pending governance verification.",
-      "plainSummary": "• Cause: Prepare Before the Storm : Lessons in Faith , Food , and Neighborly Love\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://afr.net/podcasts/a-disciples-view-with-todd-herman/2026/november/prepare-before-the-storm-lessons-in-faith-food-and-neighborly-love/ (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (afr.net)",
-        "sourceUrl": "https://afr.net/podcasts/a-disciples-view-with-todd-herman/2026/november/prepare-before-the-storm-lessons-in-faith-food-and-neighborly-love/",
-        "publishedAt": "2026-11-22T20:30:00.000Z",
-        "discoveredAt": "2026-11-22T23:14:58.624Z",
-        "proposedPairing": {
-          "bountyId": "93020",
-          "organization": "Polytab Community — Policy & Governance Votes",
-          "keywordMatches": 3
-        },
-        "dedupeHash": "f9abee6fb3999269c48ecc36a8ae478c7e26048b03832aafc12d9fe9113277c2"
-      }
-    },
-    {
-      "id": "636",
-      "title": "Sudan war leaves disabled children missing out on education - Dominican Republic Post – Caribbean News , Business , Tra…",
-      "category": "Accessibility & Universal Design",
-      "organization": "U.S. Senate 56-44 Majority Mandate Pool",
-      "location": "United States",
-      "summary": "Community Radar current event: \"Sudan war leaves disabled children missing out on education - Dominican Republic Post – Caribbean News , Business , Travel & Culture\" (GDELT (dominicanrepublicpost.com), 2026-11-20). Proposed pairing with verified organization U.S. Senate 56-44 Majority Mandate Pool (Projects bounty #92038) — pending governance verification.",
-      "plainSummary": "• Cause: Sudan war leaves disabled children missing out on education - Dominican Republic Post – Caribbean News , Business , Travel & Culture\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://dominicanrepublicpost.com/sudans-war-leaves-disabled-children-missing-out-on-education/ (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (dominicanrepublicpost.com)",
-        "sourceUrl": "https://dominicanrepublicpost.com/sudans-war-leaves-disabled-children-missing-out-on-education/",
-        "publishedAt": "2026-11-20T21:45:00.000Z",
-        "discoveredAt": "2026-11-21T22:47:00.429Z",
-        "proposedPairing": {
-          "bountyId": "92038",
-          "organization": "U.S. Senate 56-44 Majority Mandate Pool",
-          "keywordMatches": 4
-        },
-        "dedupeHash": "1c97883438f46d835504d0516733e1c820150b3387e7b17dfd83c4356132c67e"
-      }
     }
   ],
   "processedHashes": [
@@ -1791,7 +1795,11 @@
     "1954b1b6f1dbe40f4f8da79960d2693ecd6f3d7b9b263e93fb3145604a38ff8d",
     "dc8489e83bef2c056661463995e1bc20ea85c9d13bbc2a437ed4b5354c364794",
     "b76e0aba3380d144e19c386f286e2522d3f6535855ad41d40d3f8a97be2cc5e4",
-    "57161abf5d44332f253419237b42d228bd31391fbb628dc0e4ca670bbfe043fa"
+    "57161abf5d44332f253419237b42d228bd31391fbb628dc0e4ca670bbfe043fa",
+    "759319186445873b0dfff1d90851a60c6cf7a683d02f4d83ed599d299dfe2609",
+    "646618d5ef7a38cec782b94c29f694deae298958880310f05236e468243aea79",
+    "20c7e99c4d007da5e31225890a1a1593dcefda349c9b4f417dcc0d61c2c59a3a",
+    "729caf9880f637505dea93e8f16b8f6cc9e9806dbcf8108ad594e26cc4424276"
   ],
-  "nextId": 697
+  "nextId": 701
 }
