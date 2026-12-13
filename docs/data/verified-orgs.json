@@ -2,14 +2,14 @@
   "schema_version": "3.0.0",
   "sharded": true,
   "manifest_path": "docs/data/orgs/manifest.json",
-  "merkle_root_sha256": "a285a2467cbf1b93a352ea2b4d439585a06272c3e478e87df73ccd61f719e109",
-  "generated_at_utc": "2026-12-12T19:31:26.975Z",
+  "merkle_root_sha256": "31dde47c48e965785b9d3136c5dca823446de3297e0ecb6be277ad6e035ab891",
+  "generated_at_utc": "2026-12-13T01:45:08.481Z",
   "cost_policy": "ZERO_COST_KEYLESS_PUBLIC_REGISTRIES_ONLY",
-  "total_verified_orgs": 24152,
+  "total_verified_orgs": 24154,
   "total_shards": 108,
   "summary_metrics": {
-    "added_this_cycle": 0,
-    "updated_this_cycle": 4,
+    "added_this_cycle": 2,
+    "updated_this_cycle": 6,
     "irs_revoked_purged_this_cycle": 0
   },
   "organizations": [
@@ -948,6 +948,29 @@
       "integrity_sha256": "8442c634d6efb34a30bd96b630b96828a2d3b2cb8e11ff2fe796bed8268c56c4"
     },
     {
+      "registry_id": "GB-CHC:205377",
+      "name": "Royal Society for the Prevention of Cruelty to Animals Northamptonshire Branch",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2024-12-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2025-12-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "Newton Road"
+      },
+      "website": "https://www.rspca-northamptonshire.org.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-13T01:45:01.030Z",
+      "integrity_sha256": "f0e50e85850c365d78e0f6ad417c84f0bb346cc471eb5d08e133d0f4e8272e7d"
+    },
+    {
       "registry_id": "GB-CHC:205856",
       "name": "HAMMERSMITH UNITED CHARITIES",
       "status": "ACTIVE",
@@ -1774,6 +1797,29 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-12-08T02:06:05.117Z",
       "integrity_sha256": "31905806ea5371de9611ea7d25fd42430cbbeeee8d8b48dbbe811f3981af50be"
+    },
+    {
+      "registry_id": "GB-CHC:210234",
+      "name": "LEAGUE OF FRIENDS OF THE QUEEN ELIZABETH THE QUEEN MOTHER HOSPITAL",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "THE QUEEN MOTHER HOSPITAL"
+      },
+      "website": "https://www.qeqmfriends.com",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-13T01:45:01.033Z",
+      "integrity_sha256": "85fad7f59a177906a4080ba5595c6fb2695853031d0c1404fe78feff46e7cf65"
     },
     {
       "registry_id": "GB-CHC:210254",
@@ -7568,7 +7614,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-12-12T19:31:26.838Z",
+      "last_verified_utc": "2026-12-13T01:45:08.351Z",
       "integrity_sha256": "90faa7a2f9039127879069098a9a1619bd32a19ddbfeaad608aca89e3e6e2321"
     },
     {
@@ -17264,28 +17310,6 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-16T16:05:07.988Z",
       "integrity_sha256": "337cb11492ebe2467f636b2bd2c4be873c83cf8a4541fda736ac70e46723da1b"
-    },
-    {
-      "registry_id": "GB-CHC:205377",
-      "name": "Royal Society for the Prevention of Cruelty to Animals Northamptonshire Branch",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2024-12-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "Newton Road"
-      },
-      "website": "https://www.rspca-northamptonshire.org.uk",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.988Z",
-      "integrity_sha256": "f0e50e85850c365d78e0f6ad417c84f0bb346cc471eb5d08e133d0f4e8272e7d"
     },
     {
       "registry_id": "GB-CHC:205395",
@@ -28178,28 +28202,6 @@
       "integrity_sha256": "6e98c85d7288cac598d9102f14e45b6d5454516d9ecb40d5aa28ce7ece14172d"
     },
     {
-      "registry_id": "GB-CHC:210234",
-      "name": "LEAGUE OF FRIENDS OF THE QUEEN ELIZABETH THE QUEEN MOTHER HOSPITAL",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "THE QUEEN MOTHER HOSPITAL"
-      },
-      "website": "https://www.qeqmfriends.com",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.990Z",
-      "integrity_sha256": "85fad7f59a177906a4080ba5595c6fb2695853031d0c1404fe78feff46e7cf65"
-    },
-    {
       "registry_id": "GB-CHC:210252",
       "name": "THE INSTITUTION OF CIVIL ENGINEERS",
       "status": "ACTIVE",
@@ -30070,6 +30072,28 @@
       "integrity_sha256": "603ad179bb33ed55786435dab9669800afe6cca0738ab9375b5075352a77e72c"
     },
     {
+      "registry_id": "GB-CHC:211158",
+      "name": "THE PLOUGHLET CHARITY",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2022-12-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "NORFOLK"
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-13T01:45:01.034Z",
+      "integrity_sha256": "68fadd29c61d053db8559a89b9245c311420ca063958f3cb20fe9c1471158875"
+    },
+    {
       "registry_id": "GB-CHC:211161",
       "name": "ROYAL INSTITUTION OF NAVAL ARCHITECTS",
       "status": "ACTIVE",
@@ -30420,6 +30444,28 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-16T16:05:07.991Z",
       "integrity_sha256": "f520b4de0adc6d29fdd847c86fdf696decea49b997f33998517f7184f87f2140"
+    },
+    {
+      "registry_id": "GB-CHC:211312",
+      "name": "REDENHALL WITH HARLESTON RELIEF IN NEED CHARITY",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-12-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-13T01:45:01.034Z",
+      "integrity_sha256": "63a76f1856fe9f4052ec8c0b1571ee34fd7f707a9e706d114ccc450fd9b3c023"
     },
     {
       "registry_id": "GB-CHC:211317",
@@ -55368,50 +55414,6 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-16T16:05:07.995Z",
       "integrity_sha256": "97a53f8023ff012bfd84ad5769e31610b623eba3df62c7978142d0ff431e95e8"
-    },
-    {
-      "registry_id": "GB-CHC:226748",
-      "name": "ROYAL COMMONWEALTH SOCIETY",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "London"
-      },
-      "website": "https://www.royalcwsociety.org",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.995Z",
-      "integrity_sha256": "5a25941832d2a9eccde0996396e4fdf0986427371e831c213fff5424ca1c0269"
-    },
-    {
-      "registry_id": "GB-CHC:226776",
-      "name": "STUART COURT MEMORIAL CHARITY",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-10-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": null
-      },
-      "website": "https://www.norwichhousingsociety.org",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.995Z",
-      "integrity_sha256": "8cb602e32927a4c761bdb67d53d32466c6a4279e0a87941e6f418970e47eda19"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "GB",
   "admin1_state_province": "ENG-WLS",
-  "count": 5026,
+  "count": 5028,
   "organizations": [
     {
       "registry_id": "GB-CHC:200009",
@@ -8971,7 +8971,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2024-12-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2024-12-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2025-12-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -8981,7 +8982,7 @@
       },
       "website": "https://www.rspca-northamptonshire.org.uk",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.988Z",
+      "last_verified_utc": "2026-12-13T01:45:01.030Z",
       "integrity_sha256": "f0e50e85850c365d78e0f6ad417c84f0bb346cc471eb5d08e133d0f4e8272e7d"
     },
     {
@@ -20735,7 +20736,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -20745,7 +20747,7 @@
       },
       "website": "https://www.qeqmfriends.com",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.990Z",
+      "last_verified_utc": "2026-12-13T01:45:01.033Z",
       "integrity_sha256": "85fad7f59a177906a4080ba5595c6fb2695853031d0c1404fe78feff46e7cf65"
     },
     {
@@ -22757,6 +22759,28 @@
       "integrity_sha256": "603ad179bb33ed55786435dab9669800afe6cca0738ab9375b5075352a77e72c"
     },
     {
+      "registry_id": "GB-CHC:211158",
+      "name": "THE PLOUGHLET CHARITY",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2022-12-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "NORFOLK"
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-13T01:45:01.034Z",
+      "integrity_sha256": "68fadd29c61d053db8559a89b9245c311420ca063958f3cb20fe9c1471158875"
+    },
+    {
       "registry_id": "GB-CHC:211161",
       "name": "ROYAL INSTITUTION OF NAVAL ARCHITECTS",
       "status": "ACTIVE",
@@ -23154,6 +23178,28 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-12-10T03:10:21.125Z",
       "integrity_sha256": "eab7584dd1e975769df8a396576c51bf818f25d928467ab0165da0ca1bcd9884"
+    },
+    {
+      "registry_id": "GB-CHC:211312",
+      "name": "REDENHALL WITH HARLESTON RELIEF IN NEED CHARITY",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-12-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-13T01:45:01.034Z",
+      "integrity_sha256": "63a76f1856fe9f4052ec8c0b1571ee34fd7f707a9e706d114ccc450fd9b3c023"
     },
     {
       "registry_id": "GB-CHC:211317",
