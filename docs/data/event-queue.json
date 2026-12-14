@@ -3,6 +3,35 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "701",
+      "title": "Generosity fills the ambulance with gifts for foster children in Camden pop - up toy drive",
+      "category": "Accessibility & Universal Design",
+      "organization": "Fisher House Foundation",
+      "location": "United States",
+      "summary": "Community Radar current event: \"Generosity fills the ambulance with gifts for foster children in Camden pop - up toy drive\" (GDELT (penbaypilot.com), 2026-12-13). Proposed pairing with verified organization Fisher House Foundation (Projects bounty #501) — pending governance verification.",
+      "plainSummary": "• Cause: Generosity fills the ambulance with gifts for foster children in Camden pop - up toy drive\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.penbaypilot.com/article/generosity-camden-fills-ambulance-toys-foster-children/277118 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (penbaypilot.com)",
+        "sourceUrl": "https://www.penbaypilot.com/article/generosity-camden-fills-ambulance-toys-foster-children/277118",
+        "publishedAt": "2026-12-13T03:00:00.000Z",
+        "discoveredAt": "2026-12-14T03:15:05.783Z",
+        "proposedPairing": {
+          "bountyId": "501",
+          "organization": "Fisher House Foundation",
+          "keywordMatches": 3
+        },
+        "dedupeHash": "28c2ed23574511975baeac930670725a41234a45b8e2afb5779b0f32429c7a93"
+      }
+    },
+    {
       "id": "697",
       "title": "Severe Storm — SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING — (DR)",
       "category": "Environmental",
@@ -1672,31 +1701,6 @@
         },
         "dedupeHash": "50cde064d1991199ecdc22bcd1b8e998222f5efaf3a162c32d9b33bd65303efa"
       }
-    },
-    {
-      "id": "640",
-      "title": "Magnitude 6.4 earthquake — Mauritius - Reunion region",
-      "category": "Environmental",
-      "organization": "Verification Pending",
-      "location": "Mauritius - Reunion region",
-      "summary": "Community Radar current event: \"Magnitude 6.4 earthquake — Mauritius - Reunion region\" (USGS Significant Earthquakes, 2026-11-24). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
-      "plainSummary": "• Cause: Magnitude 6.4 earthquake — Mauritius - Reunion region\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6h (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "USGS Significant Earthquakes",
-        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6h",
-        "publishedAt": "2026-11-24T11:06:14.036Z",
-        "discoveredAt": "2026-11-24T16:58:58.173Z",
-        "proposedPairing": null,
-        "dedupeHash": "436f7f4dbbb611b0bb52c1f22aec1b1e02ef06ed9f8e27e9e243086c922f7f2d"
-      }
     }
   ],
   "processedHashes": [
@@ -1799,7 +1803,8 @@
     "759319186445873b0dfff1d90851a60c6cf7a683d02f4d83ed599d299dfe2609",
     "646618d5ef7a38cec782b94c29f694deae298958880310f05236e468243aea79",
     "20c7e99c4d007da5e31225890a1a1593dcefda349c9b4f417dcc0d61c2c59a3a",
-    "729caf9880f637505dea93e8f16b8f6cc9e9806dbcf8108ad594e26cc4424276"
+    "729caf9880f637505dea93e8f16b8f6cc9e9806dbcf8108ad594e26cc4424276",
+    "28c2ed23574511975baeac930670725a41234a45b8e2afb5779b0f32429c7a93"
   ],
-  "nextId": 701
+  "nextId": 702
 }
