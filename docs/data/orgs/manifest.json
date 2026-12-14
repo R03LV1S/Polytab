@@ -1,11 +1,11 @@
 {
   "schema_version": "3.0.0",
-  "generated_at_utc": "2026-12-13T21:44:30.527Z",
-  "total_verified_orgs": 24154,
+  "generated_at_utc": "2026-12-14T14:15:32.487Z",
+  "total_verified_orgs": 24155,
   "total_shards": 108,
   "summary_metrics": {
-    "added_this_cycle": 0,
-    "updated_this_cycle": 4,
+    "added_this_cycle": 1,
+    "updated_this_cycle": 8,
     "irs_revoked_purged_this_cycle": 0
   },
   "shards": [
@@ -210,7 +210,7 @@
       "country_iso2": "EG",
       "admin1_state_province": "NATIONAL",
       "count": 4,
-      "sha256": "34deaeb72531d25e59e0192c3e4fc0d3a9055f137bea31e4b405ebe4ad9a8d46"
+      "sha256": "ef4ef5fbbaf2edfbd241b0974cc04e44cd5bed677275a5151dc0ce70401a7b1c"
     },
     {
       "shard": "orgs/ES/NATIONAL.json",
@@ -511,7 +511,7 @@
       "country_iso2": "NL",
       "admin1_state_province": "NATIONAL",
       "count": 5662,
-      "sha256": "26614e79741ddb523ddab653e35a7b4b3d18c831803c3798f700f34564d66506"
+      "sha256": "fdcf180d5317325d786e67c96e7bf0bc942086f26dfe92295950f30a0b9bc5b6"
     },
     {
       "shard": "orgs/NO/NATIONAL.json",
@@ -545,8 +545,8 @@
       "shard": "orgs/PH/NATIONAL.json",
       "country_iso2": "PH",
       "admin1_state_province": "NATIONAL",
-      "count": 6,
-      "sha256": "8048935b306446a81b5754410bab7c64f7beec42ff1b1311c1116e15897dc0d3"
+      "count": 7,
+      "sha256": "6bc68bc51f458a0ae5b5549dc611836afee9fbc69f67b07e7c46755c18acccda"
     },
     {
       "shard": "orgs/PK/NATIONAL.json",
@@ -728,7 +728,7 @@
       "country_iso2": "US",
       "admin1_state_province": "NATIONAL",
       "count": 165,
-      "sha256": "c91b268b188801a8713ef1d970ac7df5985dc362bc43d378fd44da31d00edaa1"
+      "sha256": "f63ce75f0d3ba2c4d31e4f55fc271201c485d0e33d5bd2fcd586017b0450468a"
     },
     {
       "shard": "orgs/VN/NATIONAL.json",
@@ -749,7 +749,7 @@
       "country_iso2": "ZA",
       "admin1_state_province": "NATIONAL",
       "count": 40,
-      "sha256": "c2d185b16e937547d97cb0f9b5183c811026b513c11adcfdc71c94be3ab86b02"
+      "sha256": "53c96114a2cb55f247a3d0aec96039b33c701d7c6e6ee1f5f5649a3e8f2e3398"
     },
     {
       "shard": "orgs/ZM/NATIONAL.json",
