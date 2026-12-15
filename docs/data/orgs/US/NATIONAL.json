@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "US",
   "admin1_state_province": "NATIONAL",
-  "count": 165,
+  "count": 166,
   "organizations": [
     {
       "registry_id": "IATI-US:061660068",
@@ -685,7 +685,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-12-14T14:15:32.324Z",
+      "last_verified_utc": "2026-12-15T13:59:41.793Z",
       "integrity_sha256": "90faa7a2f9039127879069098a9a1619bd32a19ddbfeaad608aca89e3e6e2321"
     },
     {
@@ -2090,6 +2090,28 @@
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
       "last_verified_utc": "2026-11-18T00:24:43.359Z",
       "integrity_sha256": "08a35e1b016f2f7b0d05ef823769b0143fb3f8e01205ceb102a5bcd951ae337a"
+    },
+    {
+      "registry_id": "IATI-US:US-EIN-47-5412885",
+      "name": "Amped Innovation PBC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_70",
+        "IATI_DATASETS_PUBLISHED_1"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-15T13:59:41.789Z",
+      "integrity_sha256": "cbbf861ad84a8c0a7bf2452bd4aef722d2a2fc925e15bca5c951feb2706f8c68"
     },
     {
       "registry_id": "IATI-US:US-EIN-47-5677755",
