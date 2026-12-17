@@ -98,3 +98,23 @@ curl -s -o /dev/null -w "%{http_code}\n" https://r03lv1s.github.io/Polytab/data/
 - Do not auto-promote Event-Radar queue items into `feed.json`.
 - Do not commit coordinates or any home-address-adjacent data.
 - Do not add paid infrastructure.
+
+## Integrity Remediation (2026-12-17) — read before touching data
+
+**What was found:** the four data layers had silently drifted apart — shards on disk held 38,877 orgs / 278 files while the manifest+index claimed 32,157 / 257 and feed.json (32,750 items) was 3+ weeks stale. Root causes: (1) a `us-state-charities-v1` flat-schema leak — 21 orphan state shard files were never manifested, and their 16,320 orgs (which lack a `location` field) had been absorbed into `orgs/GLOBAL/_NATIONAL.json` by the 2026-12-15 commit's location fallback; (2) an invalid-ISO `orgs/AN/` dir (deprecated code, 2 orgs); (3) 756 fabricated coordinates published across 8 shelf files + feed.json + the geoRSS mirror — a direct violation of the no-coordinates rule above.
+
+**What was fixed (committed locally; NOT pushed):**
+- `scripts/verify-integrity.js` — the cross-layer spine (checks S1–S10: shard coverage, schema uniformity, count coherence, merkle digests, ISO validation, honest-zero INV-DATA-01, zero-coordinates INV-DATA-02, feed freshness, US-EIN location, duplicate registry_ids). Exit 1 on any FAIL; `--json` for machines. **Run before any commit/push.**
+- `tests/integrity.test.js` — 4-test gate wrapping the spine; local verification gate is now 5 suites / 50 tests.
+- `scripts/migrate-us-state-shards.js` — one-shot remediation: quarantined the 21 v1 orphans + AN dir, converted all 16,320 flat US-EIN orgs to canonical 3.0.0 (location recovered from their own `state`/`city` fields — 0 missing; BMF financial extras preserved as additive fields), resynced manifest+index+merkle. Post-state: **32,155 orgs / 276 shards, every layer coherent, verifier PASS 0/0**.
+- Coordinates nulled at source (8 shelf files) + feed.json; feeds regenerated (0 geotagged). The geoRSS feature stays in `generate-feeds.js` but publishes nothing until the owner explicitly approves an organization-coordinate policy.
+- `scripts/Polytab-Continuous-Ingest.ps1` — versioned orchestrator (RepoPath fixed to `X:\PolyTab`; **integrity gate now blocks commit/push on any drift**). The Desktop copy is deprecated; scheduling is deliberately not registered (owner opt-in).
+
+**Quarantines (never deleted; see X:\scratch\MANIFEST.jsonl):**
+- `X:\scratch\polytab_us_state_migration_20261217T115433\` — 21 v1 orphan shards + AN dir (restore.ps1 inside)
+- `X:\scratch\polytab_root_clutter_20261217_065750\` — root scratch_*/enhance_*/apply_* files (restore.ps1 inside)
+
+**Known honest gaps (pending owner review — do not commit blindly):**
+- Uncommitted prior-session work left dirty: `scripts/enrich-charity-links.js`, `workers/endorsement-ledger*`, `docs/index.html`, `docs/project.html`, `docs/data/shelves/community-and-creator-causes.json`.
+- Feed items (32,750 causes) and verified orgs (32,155) are different entities — never conflate these numbers in docs.
+- `scripts/ingest-commonwealth-charities.js`: only its 5 Phase-1 API fetchers (HDX, IATI, ProPublica, OpenCollective, Grants.gov) are real; the 27 keyless registry stubs and 2 MCP stubs return empty by design — docs/comments must not overclaim.

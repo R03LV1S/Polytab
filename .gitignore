@@ -6,3 +6,15 @@ docs/data/cache/blobs/
 docs/data/cache/fec-bulk-index.json
 docs/data/cache/irs-revoked-eins.txt
 docs/data/beta/votes-2026/*.draft.json
+
+# --- Agent / tooling / scratch hygiene (added 2026-12-17, integrity remediation) ---
+# NOTE: .opencode/TASK_LEDGER.md is tracked; ignoring the dir only hides untracked agent state.
+.opencode/
+stage/
+.swarm/
+.ruff_cache/
+scratch_*
+temp_output.txt
+enhance_*.ps1
+apply_*.ps1
+*.bak-*
