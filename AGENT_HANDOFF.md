@@ -6,6 +6,22 @@ stubbed, nothing is fabricated.
 
 ---
 
+## Product concept (read before any product work — lesson learned 2026-12-17)
+
+**Polytab = direct community funding, transparent voting, zero platform fees.** Communities fund verified local charities/public services on Base (chain 8453): every contribution is simultaneously a support signal and direct funding — 100% to the verified org, 0% platform cut, no mystery custody. Canonical concept docs (read them, don't infer the product from data alone): `README.md` (product promise + mechanics), `docs/CAMPAIGN_FRAMEWORK.md` (Likes vs Endorsements, fixed vs open-ended campaigns, support-unit semantics, stewards, endorsed members), `docs/ESCROW_WATCH.md` (claim-first non-custodial model; the omnibus escrow is LEGACY/alarm-only).
+
+Core shape: **claim-first** — unverified pages cannot accept funds; supporters pay straight into the verified org's wallet; the legacy escrow address only ever holds unclaimed bounties until verification/sweep, and the watchdog is a theft ALARM (every outgoing movement opens a hard issue; silence never hides a theft). **Honest-zero until on-chain reality** — no funded/vote numbers exist until real on-chain votes do (INV-DATA-01). **Futarchy settlement is settled** — stakes fund the project the staker chose; no betting/redistribution language, ever (INV-DATA-04). **Evidence-backed** — org records carry registry provenance; coordinates never (INV-DATA-02). The product promises donors "100% public accounting" — the repo's own data accounting must match that promise: merkle-rooted shards, integrity gates, honest strata, gated publishes.
+
+**Concept/reality gap register (the honest future plan — do NOT fabricate any of these into existence; honest-zero applies to product mechanics too):**
+1. **5% single-wallet voting cap** (README core principle "Fair Participation"): NOT implemented anywhere in code/workers. Needs real wallet-level enforcement at contribution time (worker/contract territory).
+2. **Accountability-fund mechanic** ($5,000 threshold → 60-day countdown → YES≥60% funds community remedies / NO funds essential local services): implemented ONLY in the legislative-vote template domain (`scripts/generate-vote-template.js` L448-481; live on the policy-and-governance-votes shelf). NOT generalized to arbitrary campaigns.
+3. **Steward / endorsed-member fields** (CAMPAIGN_FRAMEWORK §4-5, §7): 0 of 32,751 feed items carry them. Additive schema + UI + worker work planned, not started.
+4. **Likes vs Endorsements rename migration** (CAMPAIGN_FRAMEWORK §1, §7): like-guard worker copy still mixes "like/endorsement"; the legacy endorsement ledger historically powers Like counts. Rename must preserve counting correctness. In progress per framework, not done.
+5. **Worker deploys** (Tasks 1-2 below): blocked on owner's Cloudflare secrets; deploy-workers workflow currently FAILS (not no-ops) without them — hardening needed (Task 4).
+6. **Safe multisig migration** for the legacy escrow (ESCROW_WATCH "natural next hardening step") — once it holds material funds.
+
+---
+
 ## Non-negotiable rules (read first)
 
 1. **Honest-zero, always.** `fundedUSD = 0`, `votesCount = 0` in every feed, market,
@@ -24,7 +40,9 @@ stubbed, nothing is fabricated.
 
 ---
 
-## Task 1 — Deploy the Cloudflare Workers (self-serve, zero cost)
+## Task 1 - Deploy the Cloudflare Workers (self-serve, zero cost)
+
+**Status (2026-12-17): BLOCKED on owner** - requires `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` repo secrets. Nothing has been deployed; the endorsement-ledger worker (D1-backed, owner-sanctioned within free-tier limits) must stay undeployed until the owner explicitly decides. Verify the three names below still match live workers before deploying.
 
 The worker source is up to date but has not been deployed. Deploy all three:
 
@@ -42,7 +60,9 @@ Requirements / notes:
   `name =` line rather than creating a duplicate.
 - Free tier only. Do not enable paid features (no R2, no D1, no paid plan).
 
-## Task 2 — Enable automatic worker deploys
+## Task 2 - Enable automatic worker deploys
+
+**Status (2026-12-17): BLOCKED on owner (same secrets) + prerequisite Task 4.** The claimed "no-ops until secrets exist" guard is NOT airtight: on 2026-12-17 the workflow ran on a push touching `workers/**` and FAILED (conclusion: failure) because the secrets are absent - nothing deployed, but the guard should skip cleanly, not fail.
 
 `.github/workflows/deploy-workers.yml` already exists and is **guarded**: it no-ops
 until the secrets exist. To turn it on, add repo secrets:
@@ -53,7 +73,9 @@ until the secrets exist. To turn it on, add repo secrets:
 After that, any push touching `workers/**` redeploys automatically. (If you prefer
 to deploy manually via Task 1, Task 2 is optional.)
 
-## Task 3 — Verify the whole pipeline
+## Task 3 - Verify the whole pipeline
+
+**Status (2026-12-17): DONE + AUTOMATED.** All suites green (now 5 suites / 50 tests - `tests/integrity.test.js` added: cross-layer shard/manifest/index/feed coherence, ISO validation, honest-zero INV-DATA-01, zero-coordinates INV-DATA-02, feed freshness, US-EIN location, duplicate rids). `scripts/verify-integrity.js` (S1-S10) is now a hard gate in the versioned orchestrator (`scripts/Polytab-Continuous-Ingest.ps1`) AND in the 3 data-writing GitHub workflows (fail closed before commit/push). Live-site verification done via GitHub API (deployed manifest 32,250 orgs/278 shards; 0 georss published). Remaining manual step: the curl checks below when convenient.
 
 ```bash
 node tests/event-radar.test.js
