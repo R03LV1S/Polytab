@@ -108,7 +108,11 @@ function main() {
 
   let promotedCount = 0;
   for (const org of candidates) {
-    const category = detectCategory(org.name);
+    // Stratum fix (2026-12-17): promoted org records are ORG RECORDS, not keyword-guessed
+    // causes. They get their own honest stratum. detectCategory() (keyword guessing that
+    // defaulted everything unmatched to 'Civic Tech', skewing that shelf to 75% of the site)
+    // is retired for promotions; the function remains below for reference only.
+    const category = 'Verified Organizations';
     const id = getNextId(category);
     const locStr = formatLocation(org.location);
     const authority = org.source_authority || 'Official Public Registry';
