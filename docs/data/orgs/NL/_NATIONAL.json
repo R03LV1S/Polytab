@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "NL",
   "admin1_state_province": "_NATIONAL",
-  "count": 207,
+  "count": 208,
   "organizations": [
     {
       "registry_id": "IATI:MM-MHA-0295",
@@ -4043,6 +4043,26 @@
       "source_authority": "IATI Registry (Open Data, keyless)",
       "last_verified_utc": "2026-12-15T15:07:23.935Z",
       "integrity_sha256": "03e8b990e782638f9cae716e518fe4997877d8b23f14337aba4e2134825dec5d"
+    },
+    {
+      "registry_id": "IATI:SV-NIT-9498-180400-101-7",
+      "name": "NIMD",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "NL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-17T12:27:13.484Z",
+      "integrity_sha256": "f7d070481c865962931cdcd22de3b8a664cdc96412ed29a3e34e2095bf5069f7"
     },
     {
       "registry_id": "IATI:XI-IATI-NSO",

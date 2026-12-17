@@ -1,11 +1,11 @@
 {
   "schema_version": "3.0.0",
-  "generated_at_utc": "2026-12-17T12:28:29.247Z",
-  "total_verified_orgs": 32250,
+  "generated_at_utc": "2026-12-17T15:32:40.524Z",
+  "total_verified_orgs": 32251,
   "total_shards": 278,
   "summary_metrics": {
-    "source": "AN re-quarantine resync (ISO gate)",
-    "note": "NIMD IATI:SV-NIT-9498-180400-101-7 withheld; quarantined to scratch"
+    "source": "NIMD re-add as NL (owner decision #5, 2026-12-17)",
+    "note": "IATI mislabels NIMD with deprecated AN; evidence nimd.nl supports NL; ISO gate unchanged for future AN-coded copies"
   },
   "shards": [
     {
@@ -1041,8 +1041,8 @@
       "shard": "orgs/NL/_NATIONAL.json",
       "country_iso2": "NL",
       "admin1_state_province": "_NATIONAL",
-      "count": 207,
-      "sha256": "a5d1a3d9e7a5cc2970424b99e535b0c3e8f8df2eff87ea499fa10dab18eaf32e"
+      "count": 208,
+      "sha256": "dc337792b558f308503b99d7ba0c44d83dc02ebcfd6b843a8bbbb4f391b48cd3"
     },
     {
       "shard": "orgs/NO/NATIONAL.json",

@@ -2,14 +2,14 @@
   "schema_version": "3.0.0",
   "sharded": true,
   "manifest_path": "docs/data/orgs/manifest.json",
-  "merkle_root_sha256": "ddd9027bf70c409f8d48f535f589a6a580c56cbb478fa43941bd31f0ae7859af",
-  "generated_at_utc": "2026-12-17T12:28:29.247Z",
+  "merkle_root_sha256": "ab8c2c3e6ab5c94b4c45df09fc216ba7d67021c6268902171507da5be303f03f",
+  "generated_at_utc": "2026-12-17T15:32:40.524Z",
   "cost_policy": "ZERO_COST_KEYLESS_PUBLIC_REGISTRIES_ONLY",
-  "total_verified_orgs": 32250,
+  "total_verified_orgs": 32251,
   "total_shards": 278,
   "summary_metrics": {
-    "source": "AN re-quarantine resync (ISO gate)",
-    "note": "NIMD IATI:SV-NIT-9498-180400-101-7 withheld; quarantined to scratch"
+    "source": "NIMD re-add as NL (owner decision #5, 2026-12-17)",
+    "note": "IATI mislabels NIMD with deprecated AN; evidence nimd.nl supports NL; ISO gate unchanged for future AN-coded copies"
   },
   "organizations": [
     {
