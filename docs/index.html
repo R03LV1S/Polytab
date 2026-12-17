@@ -16,7 +16,7 @@
   <link rel="icon" type="image/jpeg" href="./favicon.jpg" />
   <link rel="apple-touch-icon" href="./favicon.jpg" />
 
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: https:; connect-src 'self' https://api.coinbase.com https://api.zippopotam.us https://nominatim.openstreetmap.org https://api.github.com https://mainnet.base.org https://*.workers.dev https://polytab.store; object-src 'none'; base-uri 'self';" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: https:; connect-src 'self' https://api.coinbase.com https://api.zippopotam.us https://nominatim.openstreetmap.org https://api.github.com https://mainnet.base.org https://*.workers.dev https://polytab.store https://challenges.cloudflare.com; object-src 'none'; base-uri 'self';" />
 
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.min.css" integrity="sha384-b8ANgTJvdlAnWM5YGMpKn7Kodm+1k7NYNG9zdjTCcZcKatzYHwZ0RLdWarbJJVzU" crossorigin="anonymous" />
@@ -681,6 +681,10 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
     // cooldown, 1/day default). Leave empty "" to disable. Best-effort deterrence only;
     // global endorsement counts remain authoritative from aggregated snapshots.
     window.POLYTAB_LIKE_GUARD = window.POLYTAB_LIKE_GUARD || "https://polytab-like-guard.roelvis35.workers.dev";
+    // Cloudflare Turnstile sitekey for like-guard captcha (PUBLIC by design - safe to embed).
+    // Widget: managed mode; domains polytab.store / r03lv1s.github.io / localhost.
+    // Empty "" = no captcha (guard falls back to IP-cooldown-only).
+    window.POLYTAB_TURNSTILE_SITEKEY = window.POLYTAB_TURNSTILE_SITEKEY || "0x4AAAAAAG0lOO6tfipPc2eM";
   </script>
   <script>
     (function () {
@@ -1006,17 +1010,75 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
         const nowEngaged = !!(prev.liked || prev.shared);
         return { delta: (nowEngaged ? 1 : 0) - (alreadyEngaged ? 1 : 0), nowEngaged };
       }
+      // --- Turnstile on-demand token (managed widget, $0) ------------------------
+      // Resolves with a token string or null; never throws/rejects. null = captcha
+      // not obtainable (script blocked/failed/timed out): the guard then applies
+      // IP-cooldown only in soft mode; in strict mode the worker rejects tokenless
+      // likes with 403 and the user sees an honest "could not be verified" error.
+      let __turnstileScriptPromise = null;
+      function loadTurnstileScript() {
+        if (window.turnstile) return Promise.resolve(true);
+        if (__turnstileScriptPromise) return __turnstileScriptPromise;
+        __turnstileScriptPromise = new Promise((resolve) => {
+          const s = document.createElement("script");
+          s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+          s.async = true;
+          s.defer = true;
+          s.onload = () => resolve(!!window.turnstile);
+          s.onerror = () => { __turnstileScriptPromise = null; resolve(false); };
+          document.head.appendChild(s);
+        });
+        return __turnstileScriptPromise;
+      }
+      function acquireTurnstileToken(timeoutMs) {
+        const sitekey = String(window.POLYTAB_TURNSTILE_SITEKEY || "").trim();
+        if (!sitekey) return Promise.resolve(null);
+        return loadTurnstileScript().then((ok) => {
+          if (!ok || !window.turnstile || typeof window.turnstile.render !== "function") return null;
+          return new Promise((resolve) => {
+            let settled = false;
+            let wid = null;
+            const HIDDEN = "position:fixed;left:-99999px;top:-99999px;width:1px;height:1px;overflow:hidden;";
+            const container = document.createElement("div");
+            container.style.cssText = HIDDEN;
+            const finish = (tok) => {
+              if (settled) return;
+              settled = true;
+              try { clearTimeout(timer); } catch (_) {}
+              try { if (wid != null && window.turnstile && window.turnstile.remove) window.turnstile.remove(wid); } catch (_) {}
+              try { container.remove(); } catch (_) {}
+              resolve(typeof tok === "string" && tok ? tok : null);
+            };
+            const timer = setTimeout(() => finish(null), Math.max(1000, Number(timeoutMs) || 4500));
+            document.body.appendChild(container);
+            try {
+              wid = window.turnstile.render(container, {
+                sitekey: sitekey,
+                callback: (tok) => finish(tok),
+                "error-callback": () => finish(null),
+                "timeout-callback": () => finish(null),
+                "expired-callback": () => finish(null),
+                // If Cloudflare wants an interactive challenge, surface the widget
+                // bottom-right so the user can solve it; hide again afterwards.
+                "before-interactive-callback": () => { container.style.cssText = "position:fixed;right:16px;bottom:16px;z-index:2147483647;"; },
+                "after-interactive-callback": () => { container.style.cssText = HIDDEN; },
+              });
+            } catch (_) { finish(null); }
+          });
+        }).catch(() => null);
+      }
       async function checkLikeGuard(projectId) {
         if (!LIKE_GUARD) return { ok: true, skipped: true };
         const pid = String(projectId || "").trim();
         if (!/^[A-Za-z0-9_-]{1,64}$/.test(pid)) return { ok: false, error: "invalid_project_id" };
+        const tsToken = await acquireTurnstileToken(4500);
         try {
           const ctrl = new AbortController();
           const t = setTimeout(() => ctrl.abort(), 5000);
           const res = await fetch(LIKE_GUARD + "/api/like", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ project_id: pid }),
+            body: JSON.stringify(tsToken ? { project_id: pid, turnstile_token: tsToken } : { project_id: pid }),
             signal: ctrl.signal,
           });
           clearTimeout(t);

@@ -2,7 +2,13 @@
 # No D1/KV/R2 bindings. Uses Cache API best-effort cooldown + optional Turnstile.
 #
 # Deploy: wrangler deploy --config wrangler.like-guard.toml
-# Secrets (optional): wrangler secret put TURNSTILE_SECRET_KEY --config wrangler.like-guard.toml
+# Secret: TURNSTILE_SECRET_KEY (Cloudflare Turnstile widget secret - set via
+#   `wrangler secret put TURNSTILE_SECRET_KEY --config wrangler.like-guard.toml`
+#   or the Cloudflare API. NEVER commit it. Widget sitekey is public and is
+#   embedded in the site pages as POLYTAB_TURNSTILE_SITEKEY.)
+# Strict mode: uncomment REQUIRE_TURNSTILE = "1" to require a valid Turnstile
+#   token on every like (403 otherwise; needs the secret above). Unset/other =
+#   soft mode: token verified when present, tokenless passes under cooldown.
 
 name = "polytab-like-guard"
 main = "like-guard.js"

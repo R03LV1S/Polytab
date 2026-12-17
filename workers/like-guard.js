@@ -8,7 +8,9 @@
  *   global counts as authoritative only from aggregated endorsements snapshot.
  *
  * Env vars/secrets:
- *   TURNSTILE_SECRET_KEY   (optional; if set, token verification required)
+ *   TURNSTILE_SECRET_KEY   (optional; if set, a present turnstile_token is verified)
+ *   REQUIRE_TURNSTILE      ("1" = strict: valid Turnstile token REQUIRED, else 403.
+ *                           Requires TURNSTILE_SECRET_KEY or the worker 503s.)
  *   ALLOWED_ORIGINS        (comma-separated, default polytab origins)
  *   COOLDOWN_SECONDS       (default 86400)
  */
@@ -102,15 +104,25 @@ export default {
     const token = typeof body.turnstile_token === "string" ? body.turnstile_token : "";
     if (!isValidProjectId(projectId)) return json({ ok: false, error: "invalid_project_id" }, 400, cors);
 
+    // Turnstile policy (progressive rollout, 2026-12-17):
+    // - soft (secret set, REQUIRE_TURNSTILE != "1"): verify a token WHEN PRESENT;
+    //   tokenless requests still pass under IP cooldown (graceful for users whose
+    //   browser cannot load the Turnstile script).
+    // - strict (REQUIRE_TURNSTILE = "1"): a valid token is REQUIRED; missing or
+    //   invalid -> 403. Strict without a secret is a misconfiguration -> 503
+    //   (fail closed; never silently unguarded while strict is intended).
     const turnstileSecretSet = !!String(env.TURNSTILE_SECRET_KEY || "").trim();
-    if (turnstileSecretSet && String(env.REQUIRE_TURNSTILE || "") !== "1") {
+    const turnstileRequired = String(env.REQUIRE_TURNSTILE || "") === "1";
+    if (turnstileRequired && !turnstileSecretSet) {
       return json({ ok: false, error: "server_misconfigured_turnstile" }, 503, cors);
     }
 
     const ip = String(request.headers.get("CF-Connecting-IP") || "").trim();
     if (!ip) return json({ ok: false, error: "client_ip_unavailable" }, 400, cors);
-    const turnstile = await verifyTurnstile(env, token, ip);
-    if (!turnstile.ok) return json({ ok: false, error: turnstile.error || "turnstile_rejected" }, 403, cors);
+    if (turnstileSecretSet && (turnstileRequired || token)) {
+      const turnstile = await verifyTurnstile(env, token, ip);
+      if (!turnstile.ok) return json({ ok: false, error: turnstile.error || "turnstile_rejected" }, 403, cors);
+    }
 
     const cooldownSeconds = Math.max(60, Number(env.COOLDOWN_SECONDS || 86400) || 86400);
     const ipHash = await sha256Hex("ip:" + ip);
