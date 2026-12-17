@@ -71,6 +71,11 @@ jobs:
         working-directory: workers
         run: npx --yes wrangler@3 deploy --config wrangler.market-oracle.toml
 
+      - name: Deploy like-guard (stateless; no D1/secrets required)
+        if: env.CLOUDFLARE_API_TOKEN != '' && steps.cf_preflight.outputs.ok == 'true'
+        working-directory: workers
+        run: npx --yes wrangler@3 deploy --config wrangler.like-guard.toml
+
       - name: Deploy endorsement-ledger (requires D1 + secrets configured)
         if: env.CLOUDFLARE_API_TOKEN != '' && steps.cf_preflight.outputs.ok == 'true'
         id: deploy_ledger

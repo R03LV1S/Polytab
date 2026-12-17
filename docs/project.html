@@ -172,9 +172,10 @@
     // Cloud endorsement backend (optional): set to your Cloudflare Worker URL, e.g. "https://polytab-endorsement-ledger.<subdomain>.workers.dev"
     // Leave empty "" to keep using GitHub-issue endorsements only.
     window.POLYTAB_ENDORSEMENT_API = window.POLYTAB_ENDORSEMENT_API || "";
-    // Basic like deterrence gate (optional, $0-safe Cloudflare Worker). Leave empty to disable.
-    // This is best-effort deterrence only; global endorsement counts remain authoritative from aggregated snapshots.
-    window.POLYTAB_LIKE_GUARD = window.POLYTAB_LIKE_GUARD || "";
+    // Basic like deterrence gate ($0-safe stateless Cloudflare Worker; per-IP + per-project
+    // cooldown, 1/day default). Leave empty "" to disable. Best-effort deterrence only;
+    // global endorsement counts remain authoritative from aggregated snapshots.
+    window.POLYTAB_LIKE_GUARD = window.POLYTAB_LIKE_GUARD || "https://polytab-like-guard.roelvis35.workers.dev";
   </script>
   <script>
     (function(){
