@@ -41,8 +41,10 @@ Owner/lead: PolyTab SME session. Mandate: "proceed with your recommendations/pla
 - [x] D1: tests/integrity.test.js (4 tests); all 5 suites green = 50/50
 - [x] Orchestrator versioned: scripts/Polytab-Continuous-Ingest.ps1 (RepoPath fixed; integrity gate blocks commit/push on drift; GRA mode untouched)
 - [x] AGENT_HANDOFF.md: Integrity Remediation section appended
-- [x] D2: commits C1 (tooling) / C2 (data) / C3 (ingest rebuild) — see git log
+- [x] D2: commits landed — f663931 (tooling spine) / 7a3009e (data resync, 185 files) / 7c6911c (ingest rebuild) / 2d10262 (run manifest chore) / 29c44ba (test hygiene)
 - [x] D3: NO push (owner reviews new numbers first)
+- [x] EXTRA (found in final sweep): feeds.test.js called gen.main() -> rewrote docs feeds every run (lastBuildDate churn dirtying repo). Fixed: main(outDir) override + temp-dir test. Verified side-effect-free (test x2, status clean). 29c44ba.
+- FINAL STATE: 50/50 tests green; verify-integrity PASS (0/0, ~560ms); 32,155 orgs / 276 shards / all layers coherent; dirty set = 7 pending-review prior-session files only
 
 ## Pending owner review (NOT committed)
 - scripts/enrich-charity-links.js (+323/-...), workers/endorsement-ledger* (+131), docs/index.html (+41), docs/project.html (+142), docs/data/shelves/community-and-creator-causes.json (+77) — prior-session in-flight work, provenance unverified this session
