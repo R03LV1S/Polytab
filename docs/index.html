@@ -1254,21 +1254,29 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
               if (isValidAddress(e.wallet)) map.set(String(id), { wallet: e.wallet, org: String(e.org || ""), issue: Number(e.issue) || 0, source: "org" });
             }
           }
+          state.creatorProfiles = state.creatorProfiles || {};
           try {
             if (ENDORSEMENT_API) {
-              const cc = await fetch(ENDORSEMENT_API + "/api/creator-claims.json", { cache: "no-store" });
-              if (cc.ok) {
-                const ccj = await cc.json();
+              const [ccRes, cpRes] = await Promise.allSettled([
+                fetch(ENDORSEMENT_API + "/api/creator-claims.json", { cache: "no-store" }),
+                fetch(ENDORSEMENT_API + "/api/creator-profiles.json", { cache: "no-store" })
+              ]);
+              if (ccRes.status === "fulfilled" && ccRes.value && ccRes.value.ok) {
+                const ccj = await ccRes.value.json();
                 const claims = (ccj && ccj.claims) || {};
                 for (const id of Object.keys(claims)) {
                   const c = claims[id] || {};
                   if (c.status === "verified" && isValidAddress(c.wallet)) map.set(String(id), { wallet: c.wallet, org: String(c.label || ""), issue: 0, source: "creator_claim" });
                 }
               }
+              if (cpRes.status === "fulfilled" && cpRes.value && cpRes.value.ok) {
+                const cpj = await cpRes.value.json();
+                state.creatorProfiles = (cpj && cpj.profiles) || {};
+              }
             }
           } catch (_) {}
           state.orgWallets = map;
-        } catch (_) { state.orgWallets = new Map(); }
+        } catch (_) { state.orgWallets = new Map(); state.creatorProfiles = state.creatorProfiles || {}; }
       }
 
       function inferVoteModeForMeta(meta, id) {
@@ -1380,6 +1388,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
           }
           if (newProps.length > 0) {
             state.proposals = state.proposals.concat(newProps);
+            mergeCreatorProfiles();
             renderProposalsGrid();
             updateTelemetry();
             refreshOpenEndedWalletBalances();
@@ -1405,11 +1414,33 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
           }
           if (newProps.length > 0) {
             state.proposals = state.proposals.concat(newProps);
+            mergeCreatorProfiles();
             renderProposalsGrid();
             updateTelemetry();
             refreshOpenEndedWalletBalances();
           }
         } catch (_) {}
+      }
+
+      function mergeCreatorProfiles() {
+        const profiles = state.creatorProfiles || {};
+        if (!profiles || !Array.isArray(state.proposals)) return;
+        state.proposals = state.proposals.map((p) => {
+          const cp = profiles[String(p.id)] || profiles[p.id];
+          if (!cp || !isCreatorCauseItem(p)) return p;
+          const next = Object.assign({}, p);
+          if (cp.title) next.title = String(cp.title).slice(0, 140);
+          if (cp.summary) next.summary = String(cp.summary).slice(0, 1200);
+          if (cp.plainSummary) next.plainSummary = String(cp.plainSummary).slice(0, 2400);
+          if (cp.about) next.about = String(cp.about).slice(0, 1200);
+          if (cp.category === "Community & Creator Causes") next.category = cp.category;
+          if (cp.location) next.location = String(cp.location).slice(0, 140);
+          if (cp.website && /^https?:\/\//i.test(cp.website)) next.website = String(cp.website).slice(0, 500);
+          if (cp.proofLinks) next.proofLinks = String(cp.proofLinks).slice(0, 1200);
+          if (cp.socials && typeof cp.socials === "object") next.socials = Object.assign({}, next.socials, cp.socials);
+          if (Array.isArray(cp.labels)) next.labels = cp.labels.slice(0, 12);
+          return next;
+        });
       }
 
       async function loadFeedState() {
@@ -1425,6 +1456,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
               state.totalCatalogCount = initData.total_items || (initData.items || []).length;
               if (Array.isArray(initData.items) && initData.items.length > 0) {
                 state.proposals = initData.items.map((item, idx) => mapFeedItemToProposal(item, idx));
+                mergeCreatorProfiles();
                 loadedInitial = true;
               }
             }
@@ -1439,6 +1471,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
               state.proposals = feed.items.map((item, idx) => mapFeedItemToProposal(item, idx));
               state.totalCatalogCount = feed.items.length;
               state.fullFeedLoaded = true;
+              mergeCreatorProfiles();
             } else {
               state.proposals = FALLBACK_PROPOSALS;
             }

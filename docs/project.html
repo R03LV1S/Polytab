@@ -96,6 +96,27 @@
           </div>
           <p id="creatorWalletStatus" class="text-[11px] text-zinc-400"></p>
         </div>
+        <div id="creatorEditPanel" class="hidden mt-3 p-4 rounded-xl border border-cyan-500/30 bg-cyan-500/5 space-y-3">
+          <div class="flex items-center justify-between gap-2"><div class="text-sm font-bold text-cyan-200">Edit Creator Campaign</div><button id="creatorEditClose" type="button" class="text-xs text-zinc-400 hover:text-zinc-200">Close</button></div>
+          <p class="text-xs text-zinc-300 leading-relaxed">Customize your campaign after TikTok verification. You’ll need a fresh TikTok verification token (re-verify if expired). Changes are saved as a verified creator overlay.</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <input id="editTitle" type="text" maxlength="140" placeholder="Campaign title" class="bg-black border border-zinc-700 rounded-xl px-3 py-2 text-xs text-white outline-none focus:border-cyan-500" />
+            <input id="editLocation" type="text" maxlength="140" placeholder="Location (public)" class="bg-black border border-zinc-700 rounded-xl px-3 py-2 text-xs text-white outline-none focus:border-cyan-500" />
+          </div>
+          <textarea id="editSummary" rows="3" maxlength="1200" placeholder="Summary / what supporters are funding" class="w-full bg-black border border-zinc-700 rounded-xl px-3 py-2 text-xs text-white outline-none focus:border-cyan-500"></textarea>
+          <textarea id="editPlainSummary" rows="4" maxlength="2400" placeholder="Goals / plan / how support helps (plain summary)" class="w-full bg-black border border-zinc-700 rounded-xl px-3 py-2 text-xs text-white outline-none focus:border-cyan-500"></textarea>
+          <textarea id="editAbout" rows="3" maxlength="1200" placeholder="About you / your cause" class="w-full bg-black border border-zinc-700 rounded-xl px-3 py-2 text-xs text-white outline-none focus:border-cyan-500"></textarea>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <input id="editWebsite" type="text" maxlength="500" placeholder="Website/profile URL (https://...)" class="bg-black border border-zinc-700 rounded-xl px-3 py-2 text-xs text-white outline-none focus:border-cyan-500" />
+            <input id="editProof" type="text" maxlength="1200" placeholder="Proof links (profile/post/updates)" class="bg-black border border-zinc-700 rounded-xl px-3 py-2 text-xs text-white outline-none focus:border-cyan-500" />
+          </div>
+          <input id="editLabels" type="text" maxlength="300" placeholder="Labels/tags (comma separated)" class="w-full bg-black border border-zinc-700 rounded-xl px-3 py-2 text-xs text-white outline-none focus:border-cyan-500" />
+          <div class="flex gap-2 flex-wrap">
+            <button id="creatorEditSave" type="button" class="px-4 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold transition">Save Campaign</button>
+            <a id="creatorEditReverify" href="#" class="px-4 py-2 rounded-xl bg-zinc-100 text-black text-xs font-bold transition hover:bg-white">Re-verify TikTok to Edit</a>
+          </div>
+          <p id="creatorEditStatus" class="text-[11px] text-zinc-400"></p>
+        </div>
       </section>
 
       <section class="grid grid-cols-1 lg:grid-cols-2 gap-5">
@@ -107,6 +128,13 @@
           <h2 class="text-sm font-bold text-white uppercase tracking-wider">Project Goals</h2>
           <p id="plainSummary" class="text-sm text-zinc-300 leading-relaxed whitespace-pre-line"></p>
         </div>
+      </section>
+      <section id="creatorAboutSection" class="hidden card p-5 space-y-3">
+        <div class="flex items-center justify-between gap-2 flex-wrap">
+          <h2 class="text-sm font-bold text-white uppercase tracking-wider">About the Creator</h2>
+          <div id="creatorLabels" class="flex flex-wrap gap-1.5"></div>
+        </div>
+        <p id="creatorAboutText" class="text-sm text-zinc-300 leading-relaxed whitespace-pre-line"></p>
       </section>
 
       <section id="positionsSection" class="card p-5 space-y-3 hidden">
@@ -427,10 +455,72 @@
         const p = document.createElement("p"); p.className = "text-zinc-500 italic"; p.textContent = placeholder; el.appendChild(p);
       }
 
+      function openCreatorEditPanel(item) {
+        const panel = document.getElementById("creatorEditPanel");
+        if (!panel) return;
+        panel.classList.remove("hidden");
+        panel.scrollIntoView({ block: "center" });
+        const ct = getCreatorClaimToken(item.id);
+        const reverify = document.getElementById("creatorEditReverify");
+        const ttUrl = creatorTikTokVerifyUrl(item);
+        if (reverify) { reverify.href = ttUrl || "#"; reverify.classList.toggle("hidden", !!ct); }
+        const setVal = (id, v) => { const el = document.getElementById(id); if (el) el.value = v == null ? "" : String(v); };
+        setVal("editTitle", item.title || "");
+        setVal("editLocation", item.location || "");
+        setVal("editSummary", item.summary || "");
+        setVal("editPlainSummary", item.plainSummary || "");
+        setVal("editAbout", item.about || "");
+        setVal("editWebsite", item.website || "");
+        setVal("editProof", item.proofLinks || "");
+        setVal("editLabels", Array.isArray(item.labels) ? item.labels.join(", ") : "");
+        const status = document.getElementById("creatorEditStatus");
+        if (status) { status.textContent = ct ? "Verified edit token found. You can save changes." : "Re-verify TikTok to get a fresh edit token."; status.className = "text-[11px] " + (ct ? "text-emerald-300" : "text-amber-300"); }
+        const close = document.getElementById("creatorEditClose");
+        if (close) close.onclick = () => panel.classList.add("hidden");
+        const save = document.getElementById("creatorEditSave");
+        if (save && !save.dataset.bound) {
+          save.dataset.bound = "1";
+          save.onclick = async () => {
+            const token = getCreatorClaimToken(item.id);
+            const st = document.getElementById("creatorEditStatus");
+            if (!token) { if (st) { st.textContent = "Missing edit token. Re-verify TikTok first."; st.className = "text-[11px] text-amber-300"; } return; }
+            if (!ENDORSEMENT_API) { if (st) { st.textContent = "Endorsement service not configured."; st.className = "text-[11px] text-red-300"; } return; }
+            const body = {
+              project_id: String(item.id),
+              claim_token: token,
+              title: (document.getElementById("editTitle")||{}).value || "",
+              location: (document.getElementById("editLocation")||{}).value || "",
+              summary: (document.getElementById("editSummary")||{}).value || "",
+              plainSummary: (document.getElementById("editPlainSummary")||{}).value || "",
+              about: (document.getElementById("editAbout")||{}).value || "",
+              website: (document.getElementById("editWebsite")||{}).value || "",
+              proofLinks: (document.getElementById("editProof")||{}).value || "",
+              labels: String((document.getElementById("editLabels")||{}).value || "").split(",").map(s => s.trim()).filter(Boolean).slice(0,12),
+              category: "Community & Creator Causes"
+            };
+            save.disabled = true;
+            if (st) { st.textContent = "Saving..."; st.className = "text-[11px] text-zinc-300"; }
+            try {
+              const resp = await fetch(ENDORSEMENT_API + "/api/creator-profile", {
+                method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body)
+              });
+              const data = await resp.json().catch(() => ({}));
+              if (!resp.ok || !data.ok) throw new Error(data.error || "Save failed");
+              if (st) { st.textContent = "Saved. Reloading..."; st.className = "text-[11px] text-emerald-300"; }
+              setTimeout(() => window.location.reload(), 700);
+            } catch (e) {
+              if (st) { st.textContent = String(e && e.message || e || "Save failed"); st.className = "text-[11px] text-red-300"; }
+              save.disabled = false;
+            }
+          };
+        }
+      }
+
       async function main(){
         if (!wantId){ statusMsg.textContent = "No project ID provided. Go back to Browse Projects and select a project."; return; }
         let orgOverlay = new Map();
         let creatorClaimOverlay = new Map();
+        let creatorProfiles = {};
         try {
           const ov = await fetch("./data/org-wallets.json", { cache: "no-store" });
           if (ov.ok) {
@@ -444,14 +534,21 @@
         } catch (_) {}
         try {
           if (ENDORSEMENT_API) {
-            const cc = await fetch(ENDORSEMENT_API + "/api/creator-claims.json", { cache: "no-store" });
-            if (cc.ok) {
-              const ccj = await cc.json();
+            const [ccRes, cpRes] = await Promise.allSettled([
+              fetch(ENDORSEMENT_API + "/api/creator-claims.json", { cache: "no-store" }),
+              fetch(ENDORSEMENT_API + "/api/creator-profiles.json", { cache: "no-store" })
+            ]);
+            if (ccRes.status === "fulfilled" && ccRes.value && ccRes.value.ok) {
+              const ccj = await ccRes.value.json();
               const claims = (ccj && ccj.claims) || {};
               for (const id of Object.keys(claims)) {
                 const c = claims[id] || {};
                 if (c.status === "verified" && typeof c.wallet === "string" && /^0x[a-fA-F0-9]{40}$/.test(c.wallet)) creatorClaimOverlay.set(String(id), c.wallet);
               }
+            }
+            if (cpRes.status === "fulfilled" && cpRes.value && cpRes.value.ok) {
+              const cpj = await cpRes.value.json();
+              creatorProfiles = (cpj && cpj.profiles) || {};
             }
           }
         } catch (_) {}
@@ -543,6 +640,20 @@
             positionAccounting,
             selectionPolicy: (m && m.selectionPolicy) ? m.selectionPolicy : { requiresSelection: voteMode !== "direct_funding", multiSelect: false }
           };
+
+          const cp = creatorProfiles[String(item.id)] || creatorProfiles[item.id];
+          if (cp && isCreatorCauseItem(item)) {
+            if (cp.title) item.title = String(cp.title).slice(0, 140);
+            if (cp.summary) item.summary = String(cp.summary).slice(0, 1200);
+            if (cp.plainSummary) item.plainSummary = String(cp.plainSummary).slice(0, 2400);
+            if (cp.about) item.about = String(cp.about).slice(0, 1200);
+            if (cp.category === "Community & Creator Causes") item.category = cp.category;
+            if (cp.location) item.location = String(cp.location).slice(0, 140);
+            if (cp.website && /^https?:\/\//i.test(cp.website)) item.website = String(cp.website).slice(0, 500);
+            if (cp.proofLinks) item.proofLinks = String(cp.proofLinks).slice(0, 1200);
+            if (cp.socials && typeof cp.socials === "object") item.socials = Object.assign({}, item.socials, cp.socials);
+            if (Array.isArray(cp.labels)) item.labels = cp.labels.slice(0, 12);
+          }
 
           document.title = item.title + " — Polytab";
           const isOpenEnded = item.campaignType === "open_ended" || item.targetUSD == null || item.targetUSD <= 0;
@@ -683,6 +794,13 @@
             claim.className = "inline-flex items-center px-2.5 py-1 rounded-md bg-amber-500/10 border border-amber-500/30 text-amber-300 hover:text-amber-200 font-semibold text-[11px]";
             claim.textContent = creator ? (ct ? "Manual claim fallback" : "2. Submit Wallet + Proof Claim") : "Is This Your Org? Claim This Page";
             links.appendChild(claim);
+          } else if (isCreatorCauseItem(item) && !!getCreatorClaimToken(item.id)) {
+            const editBtn = document.createElement("button");
+            editBtn.type = "button";
+            editBtn.className = "inline-flex items-center px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/30 text-cyan-200 hover:text-cyan-100 font-semibold text-[11px]";
+            editBtn.textContent = "Edit Campaign";
+            editBtn.onclick = () => openCreatorEditPanel(item);
+            links.appendChild(editBtn);
           }
           const socialDefs = [
             ["x", "X", '<svg viewBox="0 0 24 24" class="w-3.5 h-3.5 fill-current" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.657l-5.214-6.817-5.965 6.817H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/></svg>'],
@@ -873,6 +991,13 @@
                 : "Contributions unlock after org verification. If you represent this organization, claim the page.";
               if (!ttUrl) { buy.target = "_blank"; buy.rel = "noopener noreferrer"; }
             }
+          } else if (isCreatorCauseItem(item) && !!getCreatorClaimToken(item.id)) {
+            // Verified creator cause: user has completed TikTok + wallet attach, show Edit Campaign
+            buy.href = "#creatorEditPanel";
+            buy.textContent = "Edit Campaign";
+            buy.className = "inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-white text-xs font-bold transition";
+            buy.title = "Edit your creator campaign after TikTok verification";
+            buy.onclick = (e) => { e.preventDefault(); openCreatorEditPanel(item); };
           } else {
             buy.href = "./index.html#" + encodeURIComponent(item.id);
             buy.textContent = "Fund this intervention (min $" + item.votePriceUSD.toFixed(2) + " / unit)";
@@ -926,6 +1051,17 @@
           const spaced = (s) => String(s || "").replace(/\n+/g, "\n\n").trim();
           escText(document.getElementById("summary"), spaced(item.summary) || "No summary provided.");
           escText(document.getElementById("plainSummary"), spaced(item.plainSummary) || "No project goals provided.");
+          const aboutSec = document.getElementById("creatorAboutSection");
+          const aboutText = document.getElementById("creatorAboutText");
+          const labelsWrap = document.getElementById("creatorLabels");
+          const hasAbout = !!String(item.about || "").trim();
+          const labels = Array.isArray(item.labels) ? item.labels.filter(Boolean).slice(0, 12) : [];
+          if (aboutSec) aboutSec.classList.toggle("hidden", !(hasAbout || labels.length));
+          if (aboutText) escText(aboutText, spaced(item.about) || "");
+          if (labelsWrap) {
+            labelsWrap.replaceChildren();
+            labels.forEach((l) => { const s = document.createElement("span"); s.className = "text-[10px] font-mono px-2 py-0.5 rounded bg-zinc-800 text-zinc-300 border border-zinc-700"; s.textContent = String(l).slice(0, 40); labelsWrap.appendChild(s); });
+          }
           const positionsSection = document.getElementById("positionsSection");
           const positionsList = document.getElementById("positionsList");
           const positionsHint = document.getElementById("positionsHint");
