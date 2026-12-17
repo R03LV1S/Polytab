@@ -20,7 +20,10 @@ const path = require('path');
 
 const FEED_PATH = path.join(__dirname, '..', 'docs', 'feed.json');
 const GLOBAL_PATH = path.join(__dirname, '..', 'docs', 'data', 'global-charities.json');
-const VERIFIED_PATH = path.join(__dirname, '..', 'docs', 'data', 'verified-orgs.json');
+// 2026-12-17 (integrity remediation): enrichment targets the ProPublica EIN master list
+// (Format A .orgs), which moved out of verified-orgs.json (now the canonical sharded
+// index - Format B, no .orgs key, which silently no-opped enrichment). Same data, new path.
+const VERIFIED_PATH = path.join(__dirname, '..', 'docs', 'data', 'propublica-master-list.json');
 
 const USER_AGENT = 'Polytab-LinkEnrichment/1.0 (+https://github.com/R03LV1S/Polytab)';
 const MAX_FETCHES_PER_RUN = Number(process.env.MAX_ENRICH_FETCHES || 500);

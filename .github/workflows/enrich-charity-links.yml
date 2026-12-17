@@ -34,6 +34,8 @@ jobs:
         run: node scripts/enrich-charity-links.js
       - name: Generate feeds (if changed)
         run: node scripts/generate-feeds.js
+      - name: Integrity gate (fail closed - no commit on data drift)
+        run: node scripts/verify-integrity.js
       - name: Commit enriched data and feeds
         run: |
           git config user.name "polytab-bot"

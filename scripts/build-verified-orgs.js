@@ -20,7 +20,13 @@
 const fs = require('fs');
 const path = require('path');
 
-const REGISTRY_PATH = path.join(__dirname, '..', 'docs', 'data', 'verified-orgs.json');
+// 2026-12-17 (integrity remediation): the ProPublica EIN master list MOVED OUT of
+// verified-orgs.json. That path is now the CANONICAL SHARDED INDEX (Format B:
+// schema_version 3.0.0, merkle_root_sha256, organizations[]) owned by
+// scripts/lib/shard-store.js. This script's rolling scan list (Format A: {orgs, counts,
+// progress}) was clobbering the sharded index - two writers fought over one path every
+// 6h on the Actions lineage. Separated files; this script's scan/merge logic is unchanged.
+const REGISTRY_PATH = path.join(__dirname, '..', 'docs', 'data', 'propublica-master-list.json');
 const BASE = 'https://projects.propublica.org/nonprofits/api/v2';
 const USER_AGENT = 'Polytab-VerifiedOrgs/1.0 (+https://github.com/R03LV1S/Polytab)';
 const MAX_NEW_PER_RUN = 200;      // capture quickly but finish within job time

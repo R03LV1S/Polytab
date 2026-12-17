@@ -32,6 +32,8 @@ jobs:
         run: node scripts/ingest-global-verified-orgs.js --promote
       - name: Generate feeds
         run: node scripts/generate-feeds.js
+      - name: Integrity gate (fail closed - no commit on data drift)
+        run: node scripts/verify-integrity.js
       - name: Commit and push updates (verified orgs + promoted shelf/feeds)
         env:
           EVENT_NAME: ${{ github.event_name }}
