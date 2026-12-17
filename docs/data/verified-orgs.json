@@ -2,14 +2,14 @@
   "schema_version": "3.0.0",
   "sharded": true,
   "manifest_path": "docs/data/orgs/manifest.json",
-  "merkle_root_sha256": "4b030c923668056dfd76d7777762d1115dde9a4045af8512e35c998ea68c764e",
-  "generated_at_utc": "2026-12-16T23:11:10.097Z",
+  "merkle_root_sha256": "c0bc8c6af0be355922d9dfb7afd5f4b6357efd71cce2cd8ed56290dc8ae73d0b",
+  "generated_at_utc": "2026-12-17T05:25:03.062Z",
   "cost_policy": "ZERO_COST_KEYLESS_PUBLIC_REGISTRIES_ONLY",
-  "total_verified_orgs": 24167,
+  "total_verified_orgs": 24176,
   "total_shards": 108,
   "summary_metrics": {
-    "added_this_cycle": 0,
-    "updated_this_cycle": 4,
+    "added_this_cycle": 9,
+    "updated_this_cycle": 29,
     "irs_revoked_purged_this_cycle": 0
   },
   "organizations": [
@@ -254,6 +254,30 @@
       "integrity_sha256": "ba1633a44fac0778acb9d1f45248e3979183a889e3b58911a96a5d220455afa1"
     },
     {
+      "registry_id": "GB-CHC:233277",
+      "name": "EDITH BESSIE GIBSON TRUST",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-04-05 00:00:00.0000000",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2026-04-05 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "NORWICH"
+      },
+      "website": "https://www.quidenhamcarmel.org.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.908Z",
+      "integrity_sha256": "a2c399d221ca1bd0bbe72a9d952b33ce0b99205b776bc6fe7f40b4178ef0c0f8"
+    },
+    {
       "registry_id": "GB-CHC:250797",
       "name": "LEAGUE OF FRIENDS MUSGROVE PARK HOSPITAL",
       "status": "ACTIVE",
@@ -441,6 +465,29 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-12-04T07:58:35.276Z",
       "integrity_sha256": "39d354855c41e62fcf9fb412394881cbbb893d000ee37d52ab72d4d6ee191d12"
+    },
+    {
+      "registry_id": "GB-CHC:200349",
+      "name": "THE ASHTON ALMSHOUSE CHARITY",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "DUNSTABLE"
+      },
+      "website": "https://www.associationofdunstablecharities.co.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.894Z",
+      "integrity_sha256": "d3a93b659718c4bb0743e1c7aec9c0df3c4728fe24b6516f5c5c862e70958984"
     },
     {
       "registry_id": "GB-CHC:200462",
@@ -1409,6 +1456,29 @@
       "integrity_sha256": "7f99a1f6d2bd1e90421985838d8f81b7ae5623ae93f28554a5e50a7272433ad3"
     },
     {
+      "registry_id": "GB-CHC:207480",
+      "name": "THE GURDJIEFF SOCIETY",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://www.gurdjieff.com",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.897Z",
+      "integrity_sha256": "e34b659fc7879e5da5df949388acaa760d99df5fe17a14650c9ddbeaa1e988d5"
+    },
+    {
       "registry_id": "GB-CHC:207482",
       "name": "LONDON SCOTTISH REGIMENT BENEVOLENT FUND",
       "status": "ACTIVE",
@@ -1453,6 +1523,29 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-24T05:32:19.360Z",
       "integrity_sha256": "66e5a735e2b8473cbda373fd1a7f7694086d9e6bef4544716b4b5ea1ed929344"
+    },
+    {
+      "registry_id": "GB-CHC:207551",
+      "name": "Isles of Scilly Charitable Trust comprising the Edward McDonald Fund and the Pilots Widows Fund",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "Garrison Lane"
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.898Z",
+      "integrity_sha256": "2a98181da2474d154ffe09bfb63cb7e09b3b75208fb4ada4c59fd232225d9936"
     },
     {
       "registry_id": "GB-CHC:207720",
@@ -1685,6 +1778,29 @@
       "integrity_sha256": "aec90fee21977697d360723024283c1694e4c7371f047dc1f94262560eb46ca4"
     },
     {
+      "registry_id": "GB-CHC:208394",
+      "name": "THE LORD AUSTIN TRUST",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "BIRMINGHAM"
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.898Z",
+      "integrity_sha256": "67f5bbcd6fe8cc75b6dd59858b9f187afd864b242ff70c05fcc8f2a710a7d6ea"
+    },
+    {
       "registry_id": "GB-CHC:208673",
       "name": "THE BRITISH SCHOOL AT ATHENS",
       "status": "ACTIVE",
@@ -1706,6 +1822,29 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-12-15T13:59:36.448Z",
       "integrity_sha256": "a66f3c45a3869c3c3919403f9dd9861ec74cc8df81dc2afb8c6585559e0f3ac1"
+    },
+    {
+      "registry_id": "GB-CHC:208734",
+      "name": "NORFOLK WILDLIFE TRUST",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "22 THORPE ROAD"
+      },
+      "website": "https://www.norfolkwildlifetrust.org.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.899Z",
+      "integrity_sha256": "d40f37f9c326bccee3d5f50c15ac7defc5436d9b6956f8363e090d36e8e6f4f9"
     },
     {
       "registry_id": "GB-CHC:208758",
@@ -1798,6 +1937,29 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-28T07:54:01.379Z",
       "integrity_sha256": "206d90481cfb5fa1cc082079c28805e7568245529518da2e49c5dfb654c19d66"
+    },
+    {
+      "registry_id": "GB-CHC:208912",
+      "name": "ORPEN MEMORIAL HALL",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "Lexden Road"
+      },
+      "website": "https://www.westbergholt-pc.gov.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.899Z",
+      "integrity_sha256": "aa51eec1756aeaf27bf5c94c2b3ed568fdbf4870653959906793e83367091947"
     },
     {
       "registry_id": "GB-CHC:209044",
@@ -2306,6 +2468,29 @@
       "integrity_sha256": "780e27542167f50ec277d8155454006a1873f101863c854db880543e3365045e"
     },
     {
+      "registry_id": "GB-CHC:211974",
+      "name": "CAMPAIGN TO PROTECT RURAL ENGLAND - DORSET BRANCH",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-08-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-08-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://www.dorset-cpre.org.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.900Z",
+      "integrity_sha256": "f497424e76ffb441d71f704335a37e7a7e31b7eca8aa900d1d7ff95729e39f49"
+    },
+    {
       "registry_id": "GB-CHC:212148",
       "name": "THE SIR JACK LYONS CHARITABLE TRUST",
       "status": "ACTIVE",
@@ -2373,6 +2558,29 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-12-09T11:31:23.468Z",
       "integrity_sha256": "2dc452ebb00a5b0267421b16fdd27cbb82ba76900352d1c1c47d30d387e12583"
+    },
+    {
+      "registry_id": "GB-CHC:212268",
+      "name": "THE GEORGE HENRY COLLINS CHARITY",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-04-05 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-04-05 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "BIRMINGHAM"
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.900Z",
+      "integrity_sha256": "a79ec671a21056bfc9646f0f2c39627ec5efae980b6105c674f54ef3f5fc327d"
     },
     {
       "registry_id": "GB-CHC:212473",
@@ -2858,6 +3066,29 @@
       "integrity_sha256": "bfb4aa177950f815aad8322830c7aac2688986527b228dc36b3e8d69a7992a3d"
     },
     {
+      "registry_id": "GB-CHC:217499",
+      "name": "TOWN LANDS",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "Needham Market"
+      },
+      "website": "https://nmbwc.onesuffolk.net",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.902Z",
+      "integrity_sha256": "9346beb635bbdc393aa36d1c619f08d9ba25dbdd33bb7e5b9143814ca38a217c"
+    },
+    {
       "registry_id": "GB-CHC:217605",
       "name": "RAVENSTONE HOSPITAL ALMSHOUSE CHARITY",
       "status": "ACTIVE",
@@ -2973,6 +3204,29 @@
       "integrity_sha256": "5431787fc481d49816f4f7804400456e11d04fe2c33ab35b0dcb8b5cbe6f5c8a"
     },
     {
+      "registry_id": "GB-CHC:218274",
+      "name": "HINCKLEY AND DISTRICT MENCAP SOCIETY",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "HINCKLEY"
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.902Z",
+      "integrity_sha256": "0c7731c37512c48e68f60caa50487bc93b1fa639f41e98ce2e60f8bdcc489225"
+    },
+    {
       "registry_id": "GB-CHC:218371",
       "name": "W F SOUTHALL TRUST",
       "status": "ACTIVE",
@@ -3017,6 +3271,52 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-18T03:39:38.451Z",
       "integrity_sha256": "c24fb70d584f77f36c3d1982bf61e312cd78813013473be7fb22f64cd2edb2a3"
+    },
+    {
+      "registry_id": "GB-CHC:218620",
+      "name": "THE JOHN SUMNER TRUST (OTHERWISE KNOWN AS SIR JOHN SUMNER'S TRUST)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-02-25 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-02-25 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "The Estate Office"
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.903Z",
+      "integrity_sha256": "2e5cb8c5335e2ab25d5df2646e23e5ed5671335681af0428620f067f6a041830"
+    },
+    {
+      "registry_id": "GB-CHC:218679",
+      "name": "CONINGSBY'S HOSPITAL",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "HEREFORD"
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.903Z",
+      "integrity_sha256": "0c8a2f5292d0931ddf37caa24d375c3a276a46fa1ed54f970682d21693106f26"
     },
     {
       "registry_id": "GB-CHC:218980",
@@ -3226,6 +3526,29 @@
       "integrity_sha256": "1415e6cd34f946073aeab2c50221ad7fbc7fd76ad6c267ae968a654d7d6ebc16"
     },
     {
+      "registry_id": "GB-CHC:220173",
+      "name": "THE HEREFORDSHIRE WILDLIFE TRUST LIMITED",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "Dinmore"
+      },
+      "website": "https://www.herefordshirewt.org",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.903Z",
+      "integrity_sha256": "6ecadd8ab45fa90296f4d2298f61b46af82f57e2a8497d0d70d73f72bd469fbc"
+    },
+    {
       "registry_id": "GB-CHC:220592",
       "name": "Friends of Eastbourne Hospital",
       "status": "ACTIVE",
@@ -3293,6 +3616,29 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-27T08:40:31.967Z",
       "integrity_sha256": "96b7350d9aa53e096a31388c81ee3e5e3cb1faeebb8e63b07710a1441624fc07"
+    },
+    {
+      "registry_id": "GB-CHC:220843",
+      "name": "CHARITY OF WILLIAM HENRY HIRST",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-04-05 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-04-05 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "8 STANFORD STREET"
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.903Z",
+      "integrity_sha256": "74ff96dc5f8d7be3b60990bbef8770b91ec6853acdf977e2210f29dbcb367415"
     },
     {
       "registry_id": "GB-CHC:221325",
@@ -4169,6 +4515,29 @@
       "integrity_sha256": "efb49172c14b6399d8b3d54bcc19883f8c368ecffe9e1ac432ede326a72d71c3"
     },
     {
+      "registry_id": "GB-CHC:228466",
+      "name": "THE GRANTHAM YORKE TRUST",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-04-05 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-04-05 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "BIRMINGHAM"
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.906Z",
+      "integrity_sha256": "d4f608cd396fc2eecc64f8adbbe5715677fa19552a4e6613210a8f0ef3ce641f"
+    },
+    {
       "registry_id": "GB-CHC:228486",
       "name": "COVENTRY CHURCH (MUNICIPAL) CHARITIES",
       "status": "ACTIVE",
@@ -4696,6 +5065,29 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-18T03:39:38.457Z",
       "integrity_sha256": "3995b9d8bb1100355bcb3dfaab9f56e6ff2b234dadfcb626c211b6d80e3f6692"
+    },
+    {
+      "registry_id": "GB-CHC:233808",
+      "name": "CONGREGATION OF THE SISTERS OF SAINT ANNE",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://www.sistersofstannewimbledon.org.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.908Z",
+      "integrity_sha256": "b8c9efcc7dbbfcd0f7828c02324d2fd2477b0fe861aec2a66a4fb657a483d39b"
     },
     {
       "registry_id": "GB-CHC:233988",
@@ -5710,6 +6102,29 @@
       "integrity_sha256": "776951125b5022bf40485c8570bc221ecb32eb889e22b44b5722041ab044629c"
     },
     {
+      "registry_id": "GB-CHC:250434",
+      "name": "DUNCAN NORMAN TRUST FUND",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-06-30 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-06-30 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.913Z",
+      "integrity_sha256": "e7052442e65b08b7780ad1157a4633233ddbb7d29fa3700418e6ec099b5f49f7"
+    },
+    {
       "registry_id": "GB-CHC:250495",
       "name": "PHILHARMONIA CHORUS LIMITED",
       "status": "ACTIVE",
@@ -6285,6 +6700,29 @@
       "integrity_sha256": "ad0a44c76c19c6b31c1e37666b5b39b0f9a8f5745e0984c041beeef0f33c01dc"
     },
     {
+      "registry_id": "GB-CHC:254250",
+      "name": "GRIMLEY CHARITY",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-04-05 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-04-05 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "BIRMINGHAM"
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.914Z",
+      "integrity_sha256": "5cd078da1b7e1bb128c1f4714e0dcfd9bf6fc6b42ddd89c53319b8838048efdb"
+    },
+    {
       "registry_id": "GB-CHC:255778",
       "name": "Waterside Community Fund",
       "status": "ACTIVE",
@@ -6398,6 +6836,29 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-25T08:41:40.026Z",
       "integrity_sha256": "0360fa0c3101513bca5ef9159652d1cdf7e33f3b82af93bcb04b4173cbd02999"
+    },
+    {
+      "registry_id": "GB-CHC:257210",
+      "name": "ENGLISH NATIONAL OPERA",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://www.eno.org",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.915Z",
+      "integrity_sha256": "87041e59a3c1e3d51658d57d2dfe37dca16315612f6e1205a845ae61215e4c79"
     },
     {
       "registry_id": "GB-CHC:257318",
@@ -6860,6 +7321,29 @@
       "integrity_sha256": "d6c6eb4a22136c3b2c4d2108a40053cfceded539e7dd2970e0c2ae9f463eeede"
     },
     {
+      "registry_id": "GB-CHC:259558",
+      "name": "STAFFORDSHIRE WILDLIFE TRUST LIMITED",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "STAFFORD"
+      },
+      "website": "https://www.staffs-wildlife.org.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.916Z",
+      "integrity_sha256": "e16eb5860ab83f7dcda9bcf5e07d8d9467ac376223f411066dab5f8bbe5d7090"
+    },
+    {
       "registry_id": "GB-CHC:259850",
       "name": "CALDEY ABBEY",
       "status": "ACTIVE",
@@ -6904,6 +7388,29 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-12-02T02:42:10.069Z",
       "integrity_sha256": "1a4825f788b68c331142f15a4ef76775244a085e223d887ba671689808119af9"
+    },
+    {
+      "registry_id": "GB-CHC:260371",
+      "name": "PENRHYN NEW HALL LIMITED",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.916Z",
+      "integrity_sha256": "e68ebfc0f42d30a0ebd6d21b2e8d976ff73a265cdad3d786e93beaa25f6daa31"
     },
     {
       "registry_id": "GB-CHC:260811",
@@ -7849,6 +8356,29 @@
       "integrity_sha256": "52c3c432cd1518d147bdf1c89c457673a67422a2ba4073ef7a6efdd84e4e272d"
     },
     {
+      "registry_id": "GB-CHC:265903",
+      "name": "HINDU SOCIETY",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://hindusociety.co.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-17T05:24:55.918Z",
+      "integrity_sha256": "d501ea95ca21f088106ddfa623c4a8559ec3692398f4aa334086b72fee354bb8"
+    },
+    {
       "registry_id": "GB-CHC:266075",
       "name": "KERMAVILLE LIMITED",
       "status": "ACTIVE",
@@ -8169,6 +8699,29 @@
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
       "last_verified_utc": "2026-12-03T07:31:28.415Z",
       "integrity_sha256": "079ba93bda74a1f1d7f715c931b2e4a909f1a350b98bb1a7e20d1dee953a7ac0"
+    },
+    {
+      "registry_id": "IATI-ET:XI-GRID-GRID_473464_6",
+      "name": "Water & Land Resource Center",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_80",
+        "IATI_DATASETS_PUBLISHED_1",
+        "IATI_DATASETS_PUBLISHED_2"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-17T05:25:02.937Z",
+      "integrity_sha256": "f4d6b478c152cf5f6e081574cb8c3a9ba327ec7b9f081cca6bd53906dd2e4576"
     },
     {
       "registry_id": "IATI-GB:GB-CHC-1043843",
@@ -8857,7 +9410,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-12-16T23:11:09.942Z",
+      "last_verified_utc": "2026-12-17T05:25:02.935Z",
       "integrity_sha256": "90faa7a2f9039127879069098a9a1619bd32a19ddbfeaad608aca89e3e6e2321"
     },
     {
@@ -11097,28 +11650,6 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-16T16:05:07.986Z",
       "integrity_sha256": "65be92b4154a00ab96502ecd7938bd5973af5004e7f86388ad61d54f1687e1dd"
-    },
-    {
-      "registry_id": "GB-CHC:200349",
-      "name": "THE ASHTON ALMSHOUSE CHARITY",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "DUNSTABLE"
-      },
-      "website": "https://www.associationofdunstablecharities.co.uk",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.986Z",
-      "integrity_sha256": "d3a93b659718c4bb0743e1c7aec9c0df3c4728fe24b6516f5c5c862e70958984"
     },
     {
       "registry_id": "GB-CHC:200351",
@@ -23023,28 +23554,6 @@
       "integrity_sha256": "c561cd8892e88b15fbe3be78121e900d6610c1b8dc0e0ae2c0ee4ff50f7b70ef"
     },
     {
-      "registry_id": "GB-CHC:207480",
-      "name": "THE GURDJIEFF SOCIETY",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": null
-      },
-      "website": "https://www.gurdjieff.com",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.989Z",
-      "integrity_sha256": "e34b659fc7879e5da5df949388acaa760d99df5fe17a14650c9ddbeaa1e988d5"
-    },
-    {
       "registry_id": "GB-CHC:207481",
       "name": "THE J G GRAVES CHARITABLE TRUST",
       "status": "ACTIVE",
@@ -23307,28 +23816,6 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-16T16:05:07.989Z",
       "integrity_sha256": "4bfdf9cb5afe2eb16d19da797137ec92538d047fcb608603ad57195185258600"
-    },
-    {
-      "registry_id": "GB-CHC:207551",
-      "name": "Isles of Scilly Charitable Trust comprising the Edward McDonald Fund and the Pilots Widows Fund",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "St. Mary's"
-      },
-      "website": null,
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.989Z",
-      "integrity_sha256": "2a98181da2474d154ffe09bfb63cb7e09b3b75208fb4ada4c59fd232225d9936"
     },
     {
       "registry_id": "GB-CHC:207555",
@@ -25047,28 +25534,6 @@
       "integrity_sha256": "98cd740a982990d5a1a6fa1c8a02cea8f7c484f2ac5ed3e8ed0a4636c49e9d44"
     },
     {
-      "registry_id": "GB-CHC:208394",
-      "name": "THE LORD AUSTIN TRUST",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "BIRMINGHAM"
-      },
-      "website": null,
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.989Z",
-      "integrity_sha256": "67f5bbcd6fe8cc75b6dd59858b9f187afd864b242ff70c05fcc8f2a710a7d6ea"
-    },
-    {
       "registry_id": "GB-CHC:208395",
       "name": "CHURCH OF ENGLAND 6 CROWN STREET ENDOWMENT FUND",
       "status": "ACTIVE",
@@ -26015,28 +26480,6 @@
       "integrity_sha256": "48c8a491861efde3b4d87620d5bfc900c51bce7976ed11b4ee39f66597718526"
     },
     {
-      "registry_id": "GB-CHC:208734",
-      "name": "NORFOLK WILDLIFE TRUST",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "22 THORPE ROAD"
-      },
-      "website": "https://www.norfolkwildlifetrust.org.uk",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.989Z",
-      "integrity_sha256": "d40f37f9c326bccee3d5f50c15ac7defc5436d9b6956f8363e090d36e8e6f4f9"
-    },
-    {
       "registry_id": "GB-CHC:208737",
       "name": "READING CENTRE FOR THE DEAF",
       "status": "ACTIVE",
@@ -26343,28 +26786,6 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-16T16:05:07.990Z",
       "integrity_sha256": "9b735b54b864af0680ceba66a0dcb7f51cd8a627ee24f3dfb9be1d581821155a"
-    },
-    {
-      "registry_id": "GB-CHC:208912",
-      "name": "ORPEN MEMORIAL HALL",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "Lexden Road"
-      },
-      "website": "https://www.westbergholt-pc.gov.uk",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.990Z",
-      "integrity_sha256": "aa51eec1756aeaf27bf5c94c2b3ed568fdbf4870653959906793e83367091947"
     },
     {
       "registry_id": "GB-CHC:208925",
@@ -32747,28 +33168,6 @@
       "integrity_sha256": "b1c95fca0f3132213dd3d213a0a6c28559108fd3afe655539cbe2cd6df9ad072"
     },
     {
-      "registry_id": "GB-CHC:211974",
-      "name": "CAMPAIGN TO PROTECT RURAL ENGLAND - DORSET BRANCH",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-08-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": null
-      },
-      "website": "https://www.dorset-cpre.org.uk",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.991Z",
-      "integrity_sha256": "f497424e76ffb441d71f704335a37e7a7e31b7eca8aa900d1d7ff95729e39f49"
-    },
-    {
       "registry_id": "GB-CHC:211980",
       "name": "ROTHERHITHE CONSOLIDATED CHARITIES",
       "status": "ACTIVE",
@@ -33251,28 +33650,6 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-16T16:05:07.991Z",
       "integrity_sha256": "4bdbaf923ca8d98893ae0af3f137f581661c9cebde6dad4c9cb01cfaf277741e"
-    },
-    {
-      "registry_id": "GB-CHC:212268",
-      "name": "THE GEORGE HENRY COLLINS CHARITY",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-04-05 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "BIRMINGHAM"
-      },
-      "website": null,
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.991Z",
-      "integrity_sha256": "a79ec671a21056bfc9646f0f2c39627ec5efae980b6105c674f54ef3f5fc327d"
     },
     {
       "registry_id": "GB-CHC:212270",
@@ -42471,28 +42848,6 @@
       "integrity_sha256": "84363672f0af69460d99c83a9bb877a26b784bc458c99183335cac62d06a04d1"
     },
     {
-      "registry_id": "GB-CHC:217499",
-      "name": "TOWN LANDS",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "Needham Market"
-      },
-      "website": "https://nmbwc.onesuffolk.net",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.992Z",
-      "integrity_sha256": "9346beb635bbdc393aa36d1c619f08d9ba25dbdd33bb7e5b9143814ca38a217c"
-    },
-    {
       "registry_id": "GB-CHC:217534",
       "name": "RICHARD'S CASTLE VILLAGE HALL",
       "status": "ACTIVE",
@@ -43307,28 +43662,6 @@
       "integrity_sha256": "42521405f20cf72b7f5a278cdb5d07310878e46584d6ac3f15baaadf6e605447"
     },
     {
-      "registry_id": "GB-CHC:218274",
-      "name": "HINCKLEY AND DISTRICT MENCAP SOCIETY",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "HINCKLEY"
-      },
-      "website": null,
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.992Z",
-      "integrity_sha256": "0c7731c37512c48e68f60caa50487bc93b1fa639f41e98ce2e60f8bdcc489225"
-    },
-    {
       "registry_id": "GB-CHC:218276",
       "name": "SEAGRAVE WAR MEMORIAL HALL",
       "status": "ACTIVE",
@@ -43747,28 +44080,6 @@
       "integrity_sha256": "1ddddfa24b8b1db0760652eef92d49841be24abc63b2ae1f23ca248e9b9bf3a4"
     },
     {
-      "registry_id": "GB-CHC:218620",
-      "name": "THE JOHN SUMNER TRUST (OTHERWISE KNOWN AS SIR JOHN SUMNER'S TRUST)",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-02-25 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "The Estate Office"
-      },
-      "website": null,
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.993Z",
-      "integrity_sha256": "2e5cb8c5335e2ab25d5df2646e23e5ed5671335681af0428620f067f6a041830"
-    },
-    {
       "registry_id": "GB-CHC:218626",
       "name": "SIR THOMAS WHITE'S CHARITY",
       "status": "ACTIVE",
@@ -43855,28 +44166,6 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-16T16:05:07.993Z",
       "integrity_sha256": "1cb2599eefe87d3c0df4ead4225f5a7be1778f73624a01c406a80ce97fece68a"
-    },
-    {
-      "registry_id": "GB-CHC:218679",
-      "name": "CONINGSBY'S HOSPITAL",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "HEREFORD"
-      },
-      "website": null,
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.993Z",
-      "integrity_sha256": "0c8a2f5292d0931ddf37caa24d375c3a276a46fa1ed54f970682d21693106f26"
     },
     {
       "registry_id": "GB-CHC:218689",
@@ -46233,28 +46522,6 @@
       "integrity_sha256": "dc8e2d941315c0f752c586b8e028b53a57e14c0d8b7d86e32f7936f634a2d278"
     },
     {
-      "registry_id": "GB-CHC:220173",
-      "name": "THE HEREFORDSHIRE WILDLIFE TRUST LIMITED",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "Dinmore"
-      },
-      "website": "https://www.herefordshirewt.org",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.993Z",
-      "integrity_sha256": "6ecadd8ab45fa90296f4d2298f61b46af82f57e2a8497d0d70d73f72bd469fbc"
-    },
-    {
       "registry_id": "GB-CHC:220176",
       "name": "DERBY AND DERBYSHIRE DISABLED SOLDIERS SETTLEMENT",
       "status": "ACTIVE",
@@ -47309,28 +47576,6 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-16T16:05:07.993Z",
       "integrity_sha256": "107c3fbb694ebbeabe50a4975f4fcf8ee0359b284fc8e9636ce7f12526d8c86c"
-    },
-    {
-      "registry_id": "GB-CHC:220843",
-      "name": "CHARITY OF WILLIAM HENRY HIRST",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-04-05 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "8 STANFORD STREET"
-      },
-      "website": null,
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.993Z",
-      "integrity_sha256": "74ff96dc5f8d7be3b60990bbef8770b91ec6853acdf977e2210f29dbcb367415"
     },
     {
       "registry_id": "GB-CHC:220847",
@@ -55251,226 +55496,6 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-16T16:05:07.995Z",
       "integrity_sha256": "c8403d194592dde467205a70935ea5edc4ef31605540854045638d8e6112c33e"
-    },
-    {
-      "registry_id": "GB-CHC:226105",
-      "name": "ENSTONE PARISH HALL",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "Enstone"
-      },
-      "website": "https://www.enstoneparish.org",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.995Z",
-      "integrity_sha256": "79932d8322c829ea18dfa94ab23874e2390228467f75b1782855c66bb050ff0a"
-    },
-    {
-      "registry_id": "GB-CHC:226116",
-      "name": "ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS  BARNSLEY AND DISTRICT BRANCH",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-12-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "Wombwell"
-      },
-      "website": "https://rspca-barnsley.org.uk",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.995Z",
-      "integrity_sha256": "b734c031d2b354c224adffd14aac540c88eb1c12074f49f8f300cd50aeb81c31"
-    },
-    {
-      "registry_id": "GB-CHC:226121",
-      "name": "Prosper Wakefield District Ltd",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-12-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "Charles Street"
-      },
-      "website": "https://prosperwakefielddistrict.org",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.995Z",
-      "integrity_sha256": "bf0ee7cb3cfde6f30ab09d8f6d510a6f1890543c4f05b317fc9561d6519522f6"
-    },
-    {
-      "registry_id": "GB-CHC:226126",
-      "name": "ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS WEST GWYNEDD BRANCH",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-12-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "Y FFOR"
-      },
-      "website": "https://www.rspca.org.uk/local/west-gwynedd-branch",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.995Z",
-      "integrity_sha256": "a26494bd52dcf6568d2987383644e49e59235a913cb68cb2f386920bcaa25601"
-    },
-    {
-      "registry_id": "GB-CHC:226134",
-      "name": "SCARBOROUGH TRINITY HOUSE SEAFARERS' TRUST",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-12-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": null
-      },
-      "website": null,
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.995Z",
-      "integrity_sha256": "5bd42d95e8e1f9c8827d3ff398e5ee2fe78760c9f37fad6c0737f0264908bd67"
-    },
-    {
-      "registry_id": "GB-CHC:226142",
-      "name": "ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS CHESTERFIELD AND NORTH DERBYSHIRE BRANCH",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-12-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "DERBYSHIRE"
-      },
-      "website": "https://www.chesterfield-rspca.org.uk",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.995Z",
-      "integrity_sha256": "314fdb2415d5316107e6fa24d5ec452d4554ac68a0af6b60cd682fa4cf8fd477"
-    },
-    {
-      "registry_id": "GB-CHC:226163",
-      "name": "THE NORTH AND EAST LANCASHIRE UNITARIAN MISSION",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-09-30 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "BOLTON"
-      },
-      "website": null,
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.995Z",
-      "integrity_sha256": "9e18cb38b1056b91db0d52ad0fa20137bdc0ddc5aff182927e9e10ef399391bd"
-    },
-    {
-      "registry_id": "GB-CHC:226171",
-      "name": "NACRO",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "16-17 Devonshire Square"
-      },
-      "website": "https://www.nacro.org.uk",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.995Z",
-      "integrity_sha256": "56862e37bafdcdd54fa8fb961c5ad1a81ad789c1f360c12610f14a26cf7c47cd"
-    },
-    {
-      "registry_id": "GB-CHC:226209",
-      "name": "WHEELHOUSE SQUARE FLATS",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "SCARBOROUGH"
-      },
-      "website": "https://wheelhouse-almshouse.org.uk",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.995Z",
-      "integrity_sha256": "274f8f8f15ec7e50e32467a378fd9cbb31d13862d2ad7e3f5a5003c909b9186d"
-    },
-    {
-      "registry_id": "GB-CHC:226222",
-      "name": "THE ROYAL ARCHAEOLOGICAL INSTITUTE",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
-        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-12-31 00:00:00.0000000"
-      ],
-      "location": {
-        "country_iso2": "GB",
-        "admin1_state_province": "ENG-WLS",
-        "admin2_county_district": null,
-        "locality_city_town": "PICCADILLY"
-      },
-      "website": "https://www.royalarchinst.org",
-      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.995Z",
-      "integrity_sha256": "b628ac3b7eaa26b62e249e037dab0084226c3501b392a552c3f167ea5684f764"
     }
   ]
 }
