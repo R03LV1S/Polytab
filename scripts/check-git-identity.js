@@ -13,7 +13,9 @@
  *   G3 (FAIL) effective push credential must belong to R03LV1S:
  *       - token embedded in remote URL -> token owner verified via GitHub API
  *       - tokenless URL               -> active `gh` account must be R03LV1S
- *   G4 (WARN) embedded token present  -> rotate + migrate to tokenless HTTPS (owner action)
+ *   G4 (PASS/INFO) embedded token present -> STANDING OWNER DECISION 2026-12-17: retained
+ *                    for multi-agent use; owner re-verified via G3 every run; do not rotate
+ *                    or replace without explicit owner sign-off
  *   G5 (WARN) gh active account drift -> fatal only once the URL is tokenless (G3b)
  *
  * Exit 0 = no FAILs (warnings allowed). Exit 1 = any FAIL -> do NOT commit/push.
@@ -100,7 +102,11 @@ async function main() {
     } else {
       add("G3", "FAIL", `cannot verify embedded token owner via gh (${errText.slice(0, 140) || "gh unavailable"}) - fail closed`);
     }
-    add("G4", "WARN", `embedded PAT present in remote URL - OWNER ACTION: rotate the token, then set remote to tokenless https://github.com/${EXPECTED_OWNER}/${EXPECTED_REPO}.git`);
+    // G4: embedded PAT is a STANDING OWNER DECISION (2026-12-17): retained because other
+    // agents/sessions on this machine need it. Accepted risk: local-disk exposure only
+    // (verified never committed to git history). Informational now - the compensating
+    // control is G3 (token owner re-verified on every run, fail closed). Do not nag.
+    add("G4", "PASS", `embedded PAT present - retained by owner decision 2026-12-17 (multi-agent use); token owner re-verified via G3 on every run`);
   } else {
     // Tokenless: the active gh account IS the push credential (via gh's git credential helper)
     const gh = spawnSync("gh", ["api", "user", "--jq", ".login"], { cwd: ROOT, encoding: "utf8", timeout: 20000 });
