@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "GLOBAL",
   "admin1_state_province": "_NATIONAL",
-  "count": 602,
+  "count": 665,
   "organizations": [
     {
       "registry_id": "HDX:00547685-9DED-4D69-9CA5-47D5278EAD7C",
@@ -3403,6 +3403,26 @@
       "source_authority": "UN OCHA Humanitarian Data Exchange (HDX) Open Data",
       "last_verified_utc": "2026-12-15T15:05:54.323Z",
       "integrity_sha256": "bbae69bb6c4d7d1c9602015e3eba2ead5290832464969f705b429619bac18d51"
+    },
+    {
+      "registry_id": "HDX:627A4DDC-0B58-4D2B-BB2C-09A77E31B9CB",
+      "name": "NuaSense",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "HDX_OCHA_OPEN_DATA_ORG"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "UN OCHA Humanitarian Data Exchange (HDX) Open Data",
+      "last_verified_utc": "2026-12-17T12:27:13.480Z",
+      "integrity_sha256": "b7bf0a40cc13486ba0456a305071ef07ee099cab6c0c120f1ecbb7aaf21b4c25"
     },
     {
       "registry_id": "HDX:6387D288-B7B6-4330-9E2B-A5427FCA53A8",
@@ -9445,6 +9465,26 @@
       "integrity_sha256": "18c5d38283bbfd43712c396f987b288a88f5a6aff337919e31e3a4299a51b713"
     },
     {
+      "registry_id": "OC:499BETLINKCOM",
+      "name": "499BET",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/499betlinkcom",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "87bc57db852c73a0df90e792f27cca24bd25309afa58ad9c0a727c30f8f1af94"
+    },
+    {
       "registry_id": "OC:AA7AUOFFICIAL1",
       "name": "aa7auofficial",
       "status": "ACTIVE",
@@ -9463,6 +9503,46 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "cecddead9fcebb52d6447e9d6adcc9e9ac5b2d3b30a93fc16e9a470161d39093"
+    },
+    {
+      "registry_id": "OC:ABYSSALREALMCOLLECTIVE",
+      "name": "AbyssalRealmCollective",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/abyssalrealmcollective",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "70e9df46f1d8c84df4978c02e9f6ebeae33f870828f14d127830ec279dcc11b3"
+    },
+    {
+      "registry_id": "OC:ADAM-MUIR",
+      "name": "adam muir",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/adam-muir",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "b446aa352398df6ec459acd042fac2b9140e2924991ce561a04223e06ee1becd"
     },
     {
       "registry_id": "OC:AEXIUM-LABS",
@@ -9525,6 +9605,66 @@
       "integrity_sha256": "06cde4d39d1dca6dfffd44a21fb3cd4b2337f20667346327d4d3048df8ba443e"
     },
     {
+      "registry_id": "OC:AI-DSM",
+      "name": "AI-DSM",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://cv.stepvda.com/",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "7f3293586325e0a4fe31b502f768f5a62bbe3ef5ea1ec29e9cb2365a1d86f000"
+    },
+    {
+      "registry_id": "OC:AKUH-OPEN-SOURCE",
+      "name": "AkuH Open Source",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/akuh-open-source",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "bf0b0668acb08663c07b92e451f5a84ca94cc3c7f09691dfb4931eec57c832ee"
+    },
+    {
+      "registry_id": "OC:ALPAI",
+      "name": "netizen4-bit2/alpai",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/alpai",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "830212bd0192d7deebcd2095801201e6b642dbd393a8a879cd0bfccc7cffffec"
+    },
+    {
       "registry_id": "OC:ANDPERCENTDOLLARPERCENTAND",
       "name": "(*&^%$#%^&*(",
       "status": "ACTIVE",
@@ -9583,6 +9723,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "6c227f6b53333aeebe00c2da9ce3ab580c37adaa2673f6d7d03a972007e6ad6d"
+    },
+    {
+      "registry_id": "OC:ASSGLOBAL-INTERNATIONAL",
+      "name": "ASSGLOBAL International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/assglobal-international",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "1543e2da19852fd71dccb5d282b0999f7ffa308d40cb2d15bf068e7bdcf6d0dd"
     },
     {
       "registry_id": "OC:ASTRA-SANTA",
@@ -9685,6 +9845,26 @@
       "integrity_sha256": "21fada4b09f1d4a3a665d5f8f6fe9bf4ec03db70fa2bb65516eab7f2110ec874"
     },
     {
+      "registry_id": "OC:AXOLETLABS",
+      "name": "Axolet",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/axoletlabs",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "6a7fc16b1bead9843d0bcce868a02780785778a23fca51a2e2a8fd3bc3567415"
+    },
+    {
       "registry_id": "OC:BEHALO",
       "name": "BeHalo",
       "status": "ACTIVE",
@@ -9703,6 +9883,46 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "68ea8baf1bc1d8c0de45f5c920048a90d63ce92077a63f6189cbd8c57dd51ef7"
+    },
+    {
+      "registry_id": "OC:BEST3VPN",
+      "name": "Best 3 VPN",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/best3vpn",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "233cebdadaa8b226277bbc2d50d3343685c5ef38136577b91818ffcb2a2d6678"
+    },
+    {
+      "registry_id": "OC:BETTERYOU",
+      "name": "YOU",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/betteryou",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "18c3c5d45339fcbe43a839aaebd57102f918a9b3d6a9291db78d3e7c1a054d7b"
     },
     {
       "registry_id": "OC:BIDSCOPEAI",
@@ -9925,6 +10145,26 @@
       "integrity_sha256": "e770a5917ae875766704515c235a59d2abcf00a8b140b7408c7de4b484a559a2"
     },
     {
+      "registry_id": "OC:CONICSOLVEJL",
+      "name": "ConicSolve.jl",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/conicsolvejl",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "1f5359057c370c19fdbcaf3b365710d6ab539e1e74eec833aea125649fa97930"
+    },
+    {
       "registry_id": "OC:CREDITARMORR",
       "name": "creditARMOR",
       "status": "ACTIVE",
@@ -9943,6 +10183,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "ec0d9b1f1d1d90ba0d170f11ac4878d5299811b4dc2100157bd56e344a60b503"
+    },
+    {
+      "registry_id": "OC:CULTURE-MEETS-COMMUNITY",
+      "name": "Culture Meets Community",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/culture-meets-community",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "c5ecab84e66683486d6ed2074b6b7a1ed06c73b777e4bfffe1ca7d36ef6f350b"
     },
     {
       "registry_id": "OC:CVECAT",
@@ -10005,6 +10265,46 @@
       "integrity_sha256": "6f620e713a467805dccc6cb547107a7b48a2b0562a126f8394cab6f6d6ef2f96"
     },
     {
+      "registry_id": "OC:DEMANDS101",
+      "name": "101 Demands | 3rd July",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/demands101",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "02c898a5129d200ce8dc9fdd407b4afe8c32aaab0dc3968d1d4b9e7b35c5a328"
+    },
+    {
+      "registry_id": "OC:DESERTSAFARIABUDHABHI",
+      "name": "Desert Sfari Abu Dhabhi",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/desertsafariabudhabhi",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "abe99290311b8d88c2860505417419e37fc8d461093fc9e378c358b49c538781"
+    },
+    {
       "registry_id": "OC:DEVANDDIV",
       "name": "Dev&Div",
       "status": "ACTIVE",
@@ -10045,6 +10345,26 @@
       "integrity_sha256": "ad5209a7ae0b6363fd5e92e0748ffc5eb7a215c777ea337a42be5090d55befbe"
     },
     {
+      "registry_id": "OC:DIGITAL-MARKTINGD",
+      "name": "digital marktingd",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/digital-marktingd",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "3ac839dce1cebc76c7ec5f6f36f9fa5f2cd95646921d8dc983de28f373e2d9a7"
+    },
+    {
       "registry_id": "OC:DISTRACT",
       "name": "Distract",
       "status": "ACTIVE",
@@ -10063,6 +10383,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "94462708e3978ee8213334063fa38388c5324434f341902e91e3936b91e138d1"
+    },
+    {
+      "registry_id": "OC:DUAACLOTHING",
+      "name": "duaaclothing",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/duaaclothing",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "f7823043ae81461187feb16c8736975b5c423a4c0630296d927c0f0c2827ed03"
     },
     {
       "registry_id": "OC:DUGEBITV79STORE1",
@@ -10103,6 +10443,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "4664c8c0370ea908bd23b2e40db3cc83a7405b9281786344c1843687e1ca2f07"
+    },
+    {
+      "registry_id": "OC:ESCHATIA-LABS",
+      "name": "EschatiaLabs",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://eschatialabs.com/",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "d5b339630a5eae790f842cf6e306d391c783c343fd7eea9f683ab55940504d96"
     },
     {
       "registry_id": "OC:ETHANIRONSIDE",
@@ -10203,6 +10563,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "dbe5ba0b853fb02854524c9d9f9e13ecaa1a69319c45d2635e4673ffd70bca0f"
+    },
+    {
+      "registry_id": "OC:FELIXLIBRA68",
+      "name": "Felixlibra68",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/felixlibra68",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "7b1d6a0179e85afea16797fb5f5bfce140a53b4e814ffce85a1483c36763eccb"
     },
     {
       "registry_id": "OC:FOLLOWING-ANALYSIS1",
@@ -10345,6 +10725,26 @@
       "integrity_sha256": "3ca9639e75dc1e5e376639daeeeafc5ae39f1206b12dfbd77ba10cd96e07d233"
     },
     {
+      "registry_id": "OC:GEOMSCALE-EUROPE",
+      "name": "geomscale-europe",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/geomscale-europe",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "f77c3ec42350b99e1df1849c19bc1668a1dff4ba3043607a0e7ac990e6c00c77"
+    },
+    {
       "registry_id": "OC:GHOSTLINE",
       "name": "Ghostline",
       "status": "ACTIVE",
@@ -10365,6 +10765,66 @@
       "integrity_sha256": "7121d8c46fd3222a16af42fa417003f1367b41756d25461b03b9950e7d990b17"
     },
     {
+      "registry_id": "OC:GOOD-DAY",
+      "name": "GOOD DAY",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/good-day",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "be9bb0e9835e10e580f126ca0bc8478c2a88e76dc4b6c9d28162729f77d76d6b"
+    },
+    {
+      "registry_id": "OC:GUARD-THE-DEPOSIT",
+      "name": "Guard the Deposit",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/guard-the-deposit",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "731a2c8d175c97d099bffd759ac15d50c644a37c53d13263dcc6e67b31837fb9"
+    },
+    {
+      "registry_id": "OC:GURVESH123",
+      "name": "Gurvesh",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/gurvesh123",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "9fe7aab0ba3e47dff10bee052e7952652d6f886ecf605bff42b0cd37f7c98a23"
+    },
+    {
       "registry_id": "OC:HAIAI123-AI",
       "name": "HaiAI123",
       "status": "ACTIVE",
@@ -10383,6 +10843,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "545b86d147952627aba73ca9cec75c07c93908573dd54f996e7a266b50c8b41c"
+    },
+    {
+      "registry_id": "OC:HASSANSYEDGHUFRAN",
+      "name": "hassansyedghufran",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/hassansyedghufran",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "71b8a0a65c208a1b62c69bdd84cce1ae723a537d56679489a6bdaf5b237b5756"
     },
     {
       "registry_id": "OC:HDBOOKSERVER",
@@ -10423,6 +10903,66 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "77ac78d4d3f3770d46fa7cce9522fc4d9cb8c059423e3a9f7a8498b0a1d6fa8b"
+    },
+    {
+      "registry_id": "OC:HOSTEDC-414473",
+      "name": "hosted 414473",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/hostedc-414473",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "be51969583773f2d18bf746fdb068cb0921741c005f070c72727e1970e012e35"
+    },
+    {
+      "registry_id": "OC:HOSTPROBE-1797423211",
+      "name": "HP hostprobe-1797423211",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/hostprobe-1797423211",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "85fe8c0823d085c2a69c624b9980fd44ca89c2904ccebd7ca8e632ad946aae93"
+    },
+    {
+      "registry_id": "OC:I06U8G",
+      "name": "I06U8G",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/i06u8g",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "943cae4db29a35d152c2acd99e3d6aee4dd83e04e080311054c81f056cf0be69"
     },
     {
       "registry_id": "OC:IBRAHIM-IDREES",
@@ -10485,6 +11025,26 @@
       "integrity_sha256": "d8df8cc02b5442018625f48b8ec84a3eee18fe75b08e83eb3ae3820f24d81392"
     },
     {
+      "registry_id": "OC:INICJATYWAWSIECI",
+      "name": "Inicjatywa W Sieci",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://inicjatywawsieci.eu/",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "834c8a7d735cca7fb7c0f41706b34d2f37bfa6ceb7592c6095c7c301493cebaa"
+    },
+    {
       "registry_id": "OC:IRONMAN66WEB",
       "name": "ironman66",
       "status": "ACTIVE",
@@ -10503,6 +11063,46 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "938f6b2b15eaea916e4d0d6050f26c878a6ee08744d397aa022d220ea8fa71bc"
+    },
+    {
+      "registry_id": "OC:ISAAC-HAIRE",
+      "name": "isaac haire",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/isaac-haire",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "6eed2f004f1faac653aa83a1c031715c896fbcff6880a7d15a33be3382dd7acc"
+    },
+    {
+      "registry_id": "OC:JANTIMA",
+      "name": "Jantima",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/jantima",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "d91cb47a4eee6cea9d9d5389558801f6e4dd49b6471bfccba5dce1026ef4e780"
     },
     {
       "registry_id": "OC:JIN88MOBILE1",
@@ -10543,6 +11143,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "ddf72a7d739a7b084eb805951e25c0dabcc6051220463f6c6b95ea4cd90dbb6d"
+    },
+    {
+      "registry_id": "OC:JULIAASTRO",
+      "name": "JuliaAstro",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/juliaastro",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "b9471be13de9b46a99f1bee42049a5d343553a114f87629d3e052b09ffa395a6"
     },
     {
       "registry_id": "OC:JUST-RIGHT-DRIVING-SCHOOLL",
@@ -10605,6 +11225,26 @@
       "integrity_sha256": "405912990b87bb50c1c4d1eb70eaaa2091a4647f5fee8734ff7800f39b06e7e5"
     },
     {
+      "registry_id": "OC:KK98ACOM",
+      "name": "Nhà cái uy tín KK98",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/kk98acom",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "97cbee4847546f7e16cd11762f461ded6d389fad56fb779ec291bfa05de830bd"
+    },
+    {
       "registry_id": "OC:KKTEST",
       "name": "kktest",
       "status": "ACTIVE",
@@ -10623,6 +11263,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "dd9314ccf61c3e7cde7decaf9c3697b6cbd3b1d373b6ba557de4554fafb6a68e"
+    },
+    {
+      "registry_id": "OC:KMAPLLC",
+      "name": "Ken Miller & Asociates",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/kmapllc",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "007dc1aaa50afbaa7a976521169bee5f6718d0c58a982982295ebf36f726881c"
     },
     {
       "registry_id": "OC:KRYPTO-CASINONSE",
@@ -10725,6 +11385,46 @@
       "integrity_sha256": "d37339e17075096bfbce50bda7cd19d9b2d7c9f8b7a341592385e0a36ecb54b8"
     },
     {
+      "registry_id": "OC:LC79FUN1",
+      "name": "Trang Chủ LC79",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/lc79fun1",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "e9d74a2f359dcd112cd96432fe3fabec1d13a22dde4ef91a62ab0a1628e8afdd"
+    },
+    {
+      "registry_id": "OC:LC79XYZ1",
+      "name": "Trang Chủ LC79",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/lc79xyz1",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "75e3353e6fb42419b38b99baa4e89180ab25c881a2fa37c9c56fbf9ac9eb8463"
+    },
+    {
       "registry_id": "OC:LEE-WIRTH1",
       "name": "Lee Wirth",
       "status": "ACTIVE",
@@ -10763,6 +11463,46 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "0f84e0c98b100c5ad5d36929ce510cae0daa432193b4e6f7536ca3fc73f29a71"
+    },
+    {
+      "registry_id": "OC:MAGAINSTUDIO",
+      "name": "MagainStudio",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/magainstudio",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "6efa53a2b3fba55f9cabb223b8ea6f23dfa8dc3d3997dbfedd209081fd8d55ae"
+    },
+    {
+      "registry_id": "OC:MAKUSHINGU",
+      "name": "Makushingu",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/makushingu",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "87db2690e10a6ed257dd0be0b97077fbad1af087ca746c98029639a62306f0ba"
     },
     {
       "registry_id": "OC:MELANIN-MINDS-YOUTH",
@@ -10865,6 +11605,26 @@
       "integrity_sha256": "05b2525e5b025eea34efdacba371857f5023868ec48074e9567390125c09ebc5"
     },
     {
+      "registry_id": "OC:NDVISIBLE-COMPOUNDS-INC",
+      "name": "NDvisible Compounds Inc",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/ndvisible-compounds-inc",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "20eed43147e33082ebf04b4e278f21d3dd532bbcbfb7a0d191fd5a91edd9970f"
+    },
+    {
       "registry_id": "OC:NECROMANCER",
       "name": "Necromancer",
       "status": "ACTIVE",
@@ -10945,6 +11705,46 @@
       "integrity_sha256": "3d562a6484eb456b9b1c6536dc16c5fe3e88cf4c29e8639b550ea8b195f8ac14"
     },
     {
+      "registry_id": "OC:NORAYNOPARTY",
+      "name": "noraynoparty",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/noraynoparty",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "a8c14c860cdb5792f0e5db5b60ede0892a63bfa8e3a92d46cece2ad5d45d086f"
+    },
+    {
+      "registry_id": "OC:OAK-AND-QUERCUS",
+      "name": "Oak & Quercus",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/oak-and-quercus",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "ed87948367eef6478b33df4da5e683f12832684fd6cc8587efec93fcdcbdf800"
+    },
+    {
       "registry_id": "OC:OKEPLAY777QQ",
       "name": "okeplay777",
       "status": "ACTIVE",
@@ -11023,6 +11823,66 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "c1b163b630f141877b79d7b663dcee58e586fa9e54077a1511c62473dba68a4a"
+    },
+    {
+      "registry_id": "OC:OSCATTACH-414823",
+      "name": "oscattach 414823",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/oscattach-414823",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "478af6beda36390381072cb9de5cdbe416b83f5c73cc52f663e7540e8e852bcf"
+    },
+    {
+      "registry_id": "OC:OSCATTACH2-414824",
+      "name": "oscattach2 414824",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/oscattach2-414824",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "49a25620ce735c742376083656c64771e3a2fff67ccdcdb6a8783c0e85044686"
+    },
+    {
+      "registry_id": "OC:OSCPROBE-9917",
+      "name": "OSC Probe 9917",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/oscprobe-9917",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "a8e36f5630ab6dbfc917d66e9ecb03747d66ee3f90b589671a85cca61734a410"
     },
     {
       "registry_id": "OC:OXIUM",
@@ -11165,6 +12025,26 @@
       "integrity_sha256": "6f787aa87e8a7f3b14fffe54f169289699a3b86b5fd45957dacc821b3a1f0b3f"
     },
     {
+      "registry_id": "OC:PRIYAAHUJA",
+      "name": "Marketing",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/priyaahuja",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "dae53c6e7179195132ff16974d657893d55b28e6fd74ca956d441ba7174f065d"
+    },
+    {
       "registry_id": "OC:PRO-CREATORS",
       "name": "Pro Creators",
       "status": "ACTIVE",
@@ -11243,6 +12123,46 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "62225fb8ed45a825054513bbeaafa8d073ea8138f419de20e62ec9e92f29f194"
+    },
+    {
+      "registry_id": "OC:RECLAIM-ANDROID",
+      "name": "Reclaim",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/reclaim-android",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "3b8a87312da6dff2ea7fb80659e79e5621e604c4199b1e7932779ee0aab7649a"
+    },
+    {
+      "registry_id": "OC:RIGIDDDDDDDD",
+      "name": "rigidd",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/rigidddddddd",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "bcbaebd2f70769e602a4ba06311d4dd4f788bf4351c736489017c8aacc8eb1c4"
     },
     {
       "registry_id": "OC:ROMMANAGE",
@@ -11345,6 +12265,66 @@
       "integrity_sha256": "aefe0d5543beebca787e305d23042838f5ec16f5314867ba7f2947db34ec6663"
     },
     {
+      "registry_id": "OC:SAIDEEMEADOWS",
+      "name": "saideemeadows",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/saideemeadows",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "87296a61e7d2e2efe232bee2ad1ca3382347946b1ee7d28017685da1ad0beead"
+    },
+    {
+      "registry_id": "OC:SAPEOPLESMUTUALAID",
+      "name": "San Antonio People's Mutual Aid Network",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/sapeoplesmutualaid",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "ea4b058f1a446a77e9a67260fbccd5d0a2ac45f30e79570c1f942ab68e1c6124"
+    },
+    {
+      "registry_id": "OC:SCRIPTURE",
+      "name": "scripture",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/scripture",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "0b5312757cf4fa7c67a2da6331ad50e2e2213c6c693b31a951e9e3e075358391"
+    },
+    {
       "registry_id": "OC:SDIT-KOLKATA",
       "name": "SDIT Kolkata",
       "status": "ACTIVE",
@@ -11383,6 +12363,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "d987182a42017470226be54e725f38045edb95bdcd937d5fcf403943f021ea8e"
+    },
+    {
+      "registry_id": "OC:SENSEPC",
+      "name": "SensePC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/sensepc",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "69186bb545375ff8bcaa7445d2a78120c18e69a6ad2d33597c2b7b878c4675e5"
     },
     {
       "registry_id": "OC:SHURONGO",
@@ -11443,6 +12443,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "1711d901cd4c0b868642cefe5c1f509c2aa3adef141f80a532b8d99aeb78bb67"
+    },
+    {
+      "registry_id": "OC:SIK-PROMOD",
+      "name": "SIK Promod",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/sik-promod",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "f78606a06e408395c79a8eaac31e26e13093f9956a8c844eca32a66561c21ece"
     },
     {
       "registry_id": "OC:SILVER-TRUNK",
@@ -11523,6 +12543,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "4b8367a562671eaace9bc424caa4491cb53d9335422a2834c9457beb09c77c6c"
+    },
+    {
+      "registry_id": "OC:SPEAKERPLANSEU",
+      "name": "speakerplans.eu",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/speakerplanseu",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "732b8d3f3a804188a0075391d9d2f72dbb2a6c8567d7167e282bc49dbf80ad8e"
     },
     {
       "registry_id": "OC:SPINTHEWHEELZ",
@@ -11665,6 +12705,26 @@
       "integrity_sha256": "f3cc61b3c714e31f768fc65169a6981445f6951a57a4072fc799d989cc84fca2"
     },
     {
+      "registry_id": "OC:THE-JIMS",
+      "name": "the jims",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/the-jims",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "c131999cd1215fc57d1746ded2329bfa4e7d05796ad65e7cf0f5dd63e604fbbf"
+    },
+    {
       "registry_id": "OC:THEORYLIVE",
       "name": "Theory Live",
       "status": "ACTIVE",
@@ -11685,6 +12745,66 @@
       "integrity_sha256": "fde17ed7fdac8ce34fc4481c8bb242403c7859043d52afc85775f1fbcd3f93b0"
     },
     {
+      "registry_id": "OC:TIFFINAI",
+      "name": "TiffinAi",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/tiffinai",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "04b49fd7e7f218104b9632fa182bc16f10140071e1d92ebba63547c76c689fca"
+    },
+    {
+      "registry_id": "OC:TISSERIN",
+      "name": "Tisserin Collective",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/tisserin",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "1e5f29a0d0afd677276fc62e7b0843877cc33d18c8b6abaf05ae1d1299ed7ca5"
+    },
+    {
+      "registry_id": "OC:TOKYCSS",
+      "name": "TokyCSS",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/tokycss",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "33544b24cdf4714f9e1dbad15a9ccb12700aae791510a945273e1d2fed0f46e0"
+    },
+    {
       "registry_id": "OC:TOMASINETOLEDOC",
       "name": "tomasinetoledo",
       "status": "ACTIVE",
@@ -11703,6 +12823,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "71f72b64ab23d45389801fc06f21e4db1f06e09a4e3efc8f9f0a8942fd736a5d"
+    },
+    {
+      "registry_id": "OC:TTHEME",
+      "name": "ttheme",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/ttheme",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "89af7f439acc678d0623474655c4c6d0d0c34ed9cf2332994a10f9f569516272"
     },
     {
       "registry_id": "OC:UNIVERSALREPOSITORY",
@@ -11805,6 +12945,26 @@
       "integrity_sha256": "8dc3326a7264ac312868fb46d34ecf10a2eb37a9e938bf7b32e41f6d9db3a35d"
     },
     {
+      "registry_id": "OC:VERSATILEXPERIENCE",
+      "name": "Versatilesh",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/versatilexperience",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "dcb38671a79cb9d7a4c2006ec5208bc49aa79a59974f2b046e85ec392f699b4c"
+    },
+    {
       "registry_id": "OC:VETTEDTHISS",
       "name": "https://vettedthis.com/",
       "status": "ACTIVE",
@@ -11843,6 +13003,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "b48008f79c80c2fed313ed9565adb4c433c37c59c484d016912b511b7beacd43"
+    },
+    {
+      "registry_id": "OC:VM88LTD",
+      "name": "Nhà cái uy tín VM88",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/vm88ltd",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "62770de80955f895e1ea1516801d20a97eb9023bf4219d2cb042e81d433501a2"
     },
     {
       "registry_id": "OC:VOTETRACE-NIGERIA",
@@ -11885,6 +13065,26 @@
       "integrity_sha256": "dec4266ce374481787bb022d2c75dec3ebb75c4f072892d43b0b92fcda381ead"
     },
     {
+      "registry_id": "OC:VYRN-LANGUAGE",
+      "name": "Vyrn Language",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/vyrn-language",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "dd1ee17148c9034090670765491a62016b01b3cce182e1539d5ff1154c2a69f0"
+    },
+    {
       "registry_id": "OC:WAENHANCERX",
       "name": "Wa Enhancer X",
       "status": "ACTIVE",
@@ -11903,6 +13103,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "debd46bd459d9d1d850682b461b6c9efdee58d9666ecdae0165883644e06fd5a"
+    },
+    {
+      "registry_id": "OC:WB_CHESS_MEETUP",
+      "name": "West Bend Scholastic Chess Meet-up",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/wb_chess_meetup",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "3863af532e67295d828d38d2070883f8041058dfa441633cf1d0962e3a10cf19"
     },
     {
       "registry_id": "OC:WDWDAS",
@@ -11965,6 +13185,26 @@
       "integrity_sha256": "99b073e8b5b7d0917471924afa12152e0f481e4908c9f92efcd34bbc549db057"
     },
     {
+      "registry_id": "OC:WINWINWINAUCOM",
+      "name": "WinWinWin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/winwinwinaucom",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "6daa2ee1832ca99401ebd23537420ed7468d9ab36e0f23d11bee7ed8cbd0073c"
+    },
+    {
       "registry_id": "OC:XENIAGAY",
       "name": "xenia.gay",
       "status": "ACTIVE",
@@ -12023,6 +13263,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "5eb47b18d1cfc7d75a17f3113b382287eea0ff8d65f0bf74993488734e5e0675"
+    },
+    {
+      "registry_id": "OC:YOUR-PROJECT-NAME",
+      "name": "Jonny",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GLOBAL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/your-project-name",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "a08e5497a282e00a97d65c6b693851ee7b75baaeb63038fcaf8e83ade28ea797"
     },
     {
       "registry_id": "OC:ZELLAHQ1",

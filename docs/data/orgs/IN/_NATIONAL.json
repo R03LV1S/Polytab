@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "IN",
   "admin1_state_province": "_NATIONAL",
-  "count": 51,
+  "count": 55,
   "organizations": [
     {
       "registry_id": "IATI:CIKS",
@@ -825,6 +825,26 @@
       "integrity_sha256": "a69c7bb5ff595381fea6b1a28dd746a51a63745cbef3b11ddc0a7a9f12c5b06b"
     },
     {
+      "registry_id": "OC:CALL-CENTER-SOLUTION",
+      "name": "call center solution",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "IN",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/call-center-solution",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "3c6d1e000aa827f7ab968fc36629d36e6ee0b6e6238eaf2772efc0f5d5e71313"
+    },
+    {
       "registry_id": "OC:ELAN-JW-MARRIOTT",
       "name": "Elan JW Marriott",
       "status": "ACTIVE",
@@ -863,6 +883,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "466f863b28187a772192bacebb97b7042d6fa27ad87dcb2a40896fcde4c7ef28"
+    },
+    {
+      "registry_id": "OC:FAVLICC",
+      "name": "favlicc",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "IN",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/favlicc",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "4a92287cd986994b0d505cfb03ba2d12c995065c6d675270405548d074be836c"
     },
     {
       "registry_id": "OC:GB-JACOB-AND-CO",
@@ -965,6 +1005,26 @@
       "integrity_sha256": "8bdaf64103cdfb3040fb9d634f286bfa352388dba2df3693b3bcdc604e3386f2"
     },
     {
+      "registry_id": "OC:OSHOLIVE",
+      "name": "OshoLive",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "IN",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://osholive.com/",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "4a5ae7bdbb82c3b2529eec9fd936abbb2389b0f5d8775f79aee8644077d93189"
+    },
+    {
       "registry_id": "OC:PROJECT-SARAL",
       "name": "Project Saral",
       "status": "ACTIVE",
@@ -1023,6 +1083,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "c59636d24574a4992fa1fc8899114aadd25686360e145edcddabd36345f0de55"
+    },
+    {
+      "registry_id": "OC:SOUTHGOACOMMUNITIES",
+      "name": "South Goa Communities",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "IN",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/southgoacommunities",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "f528dd9f8a2fb8ee98b37b416c1e3f0d7d318e0ad26278d6d03256fa50a84368"
     }
   ]
 }

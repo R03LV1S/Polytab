@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "US",
   "admin1_state_province": "_NATIONAL",
-  "count": 264,
+  "count": 270,
   "organizations": [
     {
       "registry_id": "IATI:061660068",
@@ -4065,6 +4065,46 @@
       "integrity_sha256": "65d9cbd52d5b690c4d49dc42e26dee76e264e1152ed445c18943982b5ccbe6f4"
     },
     {
+      "registry_id": "OC:BUZZWORTHYINC",
+      "name": "Buzzworthyinc",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://buzzworthytv.site/",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "b0b3a34d62e3060166503bb015966af9682c989b4fe88a118faf130a5af2ffdc"
+    },
+    {
+      "registry_id": "OC:CU-TRANSPLANTS",
+      "name": "CU TransPlants",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/cu-transplants",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "0a35c23d9867a54456fc58aa18db593e7936dba25e8601bd73ad4858cacdb297"
+    },
+    {
       "registry_id": "OC:DOROTAALEKSANDRA",
       "name": "DorotaAleksandra",
       "status": "ACTIVE",
@@ -4125,6 +4165,26 @@
       "integrity_sha256": "87c87c8a79c40785fd015f411ebe560c427160de64b9fddac35e50af8a02f1f5"
     },
     {
+      "registry_id": "OC:HOMETOWNCHIROPRACTIC",
+      "name": "Hometown Chiropractic",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/hometownchiropractic",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "6fee8299ba4aa606177369fc59cfc1b4a604380381df3d178510f7176646a3af"
+    },
+    {
       "registry_id": "OC:HOPEPARTYGNV",
       "name": "Hope Party",
       "status": "ACTIVE",
@@ -4183,6 +4243,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "246d2c788f8b380489b383843299a884314adfa70fdd9d7e5ecf3d2aae8866f0"
+    },
+    {
+      "registry_id": "OC:MHOBAIDUR",
+      "name": "M.H.Obaidur",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/mhobaidur",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "4e92cd0c968821590a5aa6cabb044832582fb15757104c5bff9b4621afb7260e"
     },
     {
       "registry_id": "OC:PARKWAYESTIMATING",
@@ -4283,6 +4363,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "a2270a5b091a01d4126c8cb6199067fdcb9690b6e1e572688ae41622c6b0c232"
+    },
+    {
+      "registry_id": "OC:TREAHA-A-AAAKN",
+      "name": "Treaha a aaakn",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/treaha-a-aaakn",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "7b73660d81a209f75d9d31c9fbe61983dc6719d31c22ac22c7385c648fa42e1c"
     },
     {
       "registry_id": "US-GRANTS:334259",
@@ -4503,6 +4603,26 @@
       "source_authority": "Grants.gov (US federal, free public API)",
       "last_verified_utc": "2026-12-15T15:05:54.325Z",
       "integrity_sha256": "70e868df261dd6f97205936b0a43121cea52fed720034b59244397c3440b0b6e"
+    },
+    {
+      "registry_id": "US-GRANTS:357034",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "f0e25b4642b0172320df29deebee384076d2a36e45d9b3a5d24c436a52d3266a"
     },
     {
       "registry_id": "US-GRANTS:358912",

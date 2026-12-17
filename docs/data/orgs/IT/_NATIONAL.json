@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "IT",
   "admin1_state_province": "_NATIONAL",
-  "count": 11,
+  "count": 12,
   "organizations": [
     {
       "registry_id": "IATI:IT-CF-00677540288",
@@ -203,6 +203,26 @@
       "source_authority": "IATI Registry (Open Data, keyless)",
       "last_verified_utc": "2026-12-15T15:07:23.933Z",
       "integrity_sha256": "4b94c2993c528f0d17321e35ff8b84f0e059719d54290f50362f34684f2046c7"
+    },
+    {
+      "registry_id": "OC:SPROUTBOAT",
+      "name": "Sproutboat",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "IT",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://sproutboat.com/",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "ca20f273a14f3ef2ddd961ce97f721e4667a6256b08da1edb5eb3d741d902e86"
     },
     {
       "registry_id": "OC:SSTIM-OPEN-SENSORY-STIMULATION",

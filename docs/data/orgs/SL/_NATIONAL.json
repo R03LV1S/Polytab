@@ -2,8 +2,28 @@
   "schema_version": "3.0.0",
   "country_iso2": "SL",
   "admin1_state_province": "_NATIONAL",
-  "count": 4,
+  "count": 5,
   "organizations": [
+    {
+      "registry_id": "IATI:SL-NRA-1000052362",
+      "name": "We Are Purposeful",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-17T12:27:13.485Z",
+      "integrity_sha256": "4511129a2976c60d78202fafa143daf9472d6e603e156f1364a4cab123034b11"
+    },
     {
       "registry_id": "IATI:SL-NRA-1001562-8",
       "name": "Medical Research Centre (MRC), Sierra Leone",

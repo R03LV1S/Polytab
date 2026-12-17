@@ -1,0 +1,28 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "IS",
+  "admin1_state_province": "_NATIONAL",
+  "count": 1,
+  "organizations": [
+    {
+      "registry_id": "OC:NORTHGUILD",
+      "name": "NorthGuild",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "IS",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/northguild",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "d581e9de7567587ab67021944c507ee764da24a4f602423205448f7620d9339b"
+    }
+  ]
+}

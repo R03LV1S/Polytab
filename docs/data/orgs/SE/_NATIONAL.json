@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "SE",
   "admin1_state_province": "_NATIONAL",
-  "count": 102,
+  "count": 107,
   "organizations": [
     {
       "registry_id": "IATI:SE-0",
@@ -403,6 +403,26 @@
       "source_authority": "IATI Registry (Open Data, keyless)",
       "last_verified_utc": "2026-12-15T15:07:23.938Z",
       "integrity_sha256": "624d919989eb92534730d424ccc6d684b10250c10a2e88a17e78d32c514362d0"
+    },
+    {
+      "registry_id": "IATI:SE-ON-802006-2660",
+      "name": "Stockholm International Peace Research Institute",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-17T12:27:13.485Z",
+      "integrity_sha256": "15386da832845b32e8aa264f304c93c635017769355f139f6bbf7ea31959ed6a"
     },
     {
       "registry_id": "IATI:SE-ON-802007-2446",
@@ -1325,6 +1345,26 @@
       "integrity_sha256": "d717d93a660e7cf3850c37ce2fd3619978162953250d412b69091dd11a8d8462"
     },
     {
+      "registry_id": "IATI:SE-ON-802453-6503",
+      "name": "Listeners without Borders",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-17T12:27:13.484Z",
+      "integrity_sha256": "2a22d3802e982be3a22be21a03c38a4a0a1eca76297b245bb4b3476d87258d58"
+    },
+    {
       "registry_id": "IATI:SE-ON-802457-8950",
       "name": "Asov Stockholm",
       "status": "ACTIVE",
@@ -1443,6 +1483,26 @@
       "source_authority": "IATI Registry (Open Data, keyless)",
       "last_verified_utc": "2026-12-15T15:07:23.937Z",
       "integrity_sha256": "2c370abfa2ad033c43d52d68a30baca7f43924023e3befbd31e030397435e0ae"
+    },
+    {
+      "registry_id": "IATI:SE-ON-802479-5828",
+      "name": "Insamlingsstiftelsen War Child",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-17T12:27:13.486Z",
+      "integrity_sha256": "59da425c70cc4396eb490de3007ff19396b88deb3a64b1168eca98ff348f2e3d"
     },
     {
       "registry_id": "IATI:SE-ON-802481-2953",
@@ -1785,6 +1845,26 @@
       "integrity_sha256": "5ec5e55c9cc3e70d43b2bd062f2051e9edbc1b358cb1c4f1c4a3530b0dc694db"
     },
     {
+      "registry_id": "IATI:SE-ON-845000-2921",
+      "name": "ABF Skåne",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-17T12:27:13.481Z",
+      "integrity_sha256": "e509892c2909348c9da99b0b77054b9be75086acc636200edb2e1ebb31406e16"
+    },
+    {
       "registry_id": "IATI:SE-ON-845000-4240",
       "name": "Föreningen Svalorna Indien Bangladesh",
       "status": "ACTIVE",
@@ -1923,6 +2003,26 @@
       "source_authority": "IATI Registry (Open Data, keyless)",
       "last_verified_utc": "2026-12-15T15:07:23.934Z",
       "integrity_sha256": "7e936dc9885467d5e63a88e073945b5cba062c5a2c76e009a331e3ceb77104c4"
+    },
+    {
+      "registry_id": "IATI:SE-ON-875002-7800",
+      "name": "Insamlingsstiftelsen Ankaret (Ankarstiftelsen)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-17T12:27:13.485Z",
+      "integrity_sha256": "9bcd34b94e752e3e2ec691cabb18e55e440637e54208b86efaa4cff5e7cda574"
     },
     {
       "registry_id": "IATI:SE-ON-875003-0846",

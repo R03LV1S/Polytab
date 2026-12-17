@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "ID",
   "admin1_state_province": "_NATIONAL",
-  "count": 20,
+  "count": 21,
   "organizations": [
     {
       "registry_id": "IATI:ID-DJP-013236401062000",
@@ -403,6 +403,26 @@
       "source_authority": "IATI Registry (Open Data, keyless)",
       "last_verified_utc": "2026-12-15T15:07:23.938Z",
       "integrity_sha256": "5482f120cd873acfefc2aef1ad2116527cc40eea017d63d06d4ac079eccc297b"
+    },
+    {
+      "registry_id": "OC:AETHER-DEVELOPMENT",
+      "name": "AETHER Open Development",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "ID",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/aether-development",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "ca35c4cede4ac58926ad4f1c3b99c2035cd1799d0a6a7a36aae86f66f2d74962"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "AU",
   "admin1_state_province": "_NATIONAL",
-  "count": 12,
+  "count": 13,
   "organizations": [
     {
       "registry_id": "IATI:AU-5",
@@ -243,6 +243,26 @@
       "source_authority": "IATI Registry (Open Data, keyless)",
       "last_verified_utc": "2026-12-15T15:07:23.938Z",
       "integrity_sha256": "1b460c6d8489c2ac2acd35f7d84d3c458d7dea523ad4274b819c02a965c4ee86"
+    },
+    {
+      "registry_id": "OC:SILVERCORPORATE",
+      "name": "Silver Corporate Cabs",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "AU",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/silvercorporate",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "d59104b12a0eaaa5c40fcc9136b999d4a7bd15a8e1eb0f4b73c82cacd5190939"
     }
   ]
 }

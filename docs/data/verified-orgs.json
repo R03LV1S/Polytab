@@ -2,18 +2,14 @@
   "schema_version": "3.0.0",
   "sharded": true,
   "manifest_path": "docs/data/orgs/manifest.json",
-  "merkle_root_sha256": "6e6afb85884600207a7cc886402bdd6feba8937d4e376f70b296e691714f38bd",
-  "generated_at_utc": "2026-12-17T11:54:33.928Z",
+  "merkle_root_sha256": "ddd9027bf70c409f8d48f535f589a6a580c56cbb478fa43941bd31f0ae7859af",
+  "generated_at_utc": "2026-12-17T12:28:29.247Z",
   "cost_policy": "ZERO_COST_KEYLESS_PUBLIC_REGISTRIES_ONLY",
-  "total_verified_orgs": 32155,
-  "total_shards": 276,
+  "total_verified_orgs": 32250,
+  "total_shards": 278,
   "summary_metrics": {
-    "source": "migrate-us-state-shards (one-shot remediation 2026-12-17)",
-    "quarantined_files": 23,
-    "quarantined_an_orgs": 2,
-    "transformed_us_ein_orgs": 16320,
-    "states": 51,
-    "note": "v1 flat schema absorbed into GLOBAL on 2026-12-15; converted to canonical 3.0.0 with location from flat state/city fields; BMF extras preserved"
+    "source": "AN re-quarantine resync (ISO gate)",
+    "note": "NIMD IATI:SV-NIT-9498-180400-101-7 withheld; quarantined to scratch"
   },
   "organizations": [
     {

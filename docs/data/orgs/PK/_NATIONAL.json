@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "PK",
   "admin1_state_province": "_NATIONAL",
-  "count": 18,
+  "count": 19,
   "organizations": [
     {
       "registry_id": "IATI:21-PK-WWF",
@@ -343,6 +343,26 @@
       "source_authority": "IATI Registry (Open Data, keyless)",
       "last_verified_utc": "2026-12-15T15:07:23.935Z",
       "integrity_sha256": "0e8af1ee2a4cc7373ecc0d221cc91eb4ff1b2b3e82ba2e2255e83c54bac1584a"
+    },
+    {
+      "registry_id": "OC:BHOLA-URDU-TTS",
+      "name": "BHOLA — Free Urdu TTS and Audiobooks",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "PK",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/bhola-urdu-tts",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "9890d0d77b15a54cb48def48dbf4f9203825694bb144c7b488352a89068c5bc5"
     },
     {
       "registry_id": "OC:GEOSEASGLOBAL",

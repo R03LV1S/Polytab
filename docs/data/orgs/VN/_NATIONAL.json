@@ -2,8 +2,28 @@
   "schema_version": "3.0.0",
   "country_iso2": "VN",
   "admin1_state_province": "_NATIONAL",
-  "count": 3,
+  "count": 5,
   "organizations": [
+    {
+      "registry_id": "IATI:VN-MOST-A-1684",
+      "name": "Research Institute for Disaster and Environments (RIDES)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "VN",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-17T12:27:13.485Z",
+      "integrity_sha256": "1604dfb5f001e03ba4dd943e1904f3c35f6b961d23dad21eaff1976455bfc4ff"
+    },
     {
       "registry_id": "IATI:VN-MOST-A399",
       "name": "Center for Development and Integration",
@@ -63,6 +83,26 @@
       "source_authority": "Open Collective (public transparent collectives, free)",
       "last_verified_utc": "2026-12-15T15:07:23.939Z",
       "integrity_sha256": "f3532cd80e3bad5479b767f7ff229fdef358de57a52a7ceac052371ad7e2f170"
+    },
+    {
+      "registry_id": "OC:SLOT-MACHINE-HISTORY",
+      "name": "Slot Machine History and Mechanics",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "VN",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/slot-machine-history",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-17T12:27:13.487Z",
+      "integrity_sha256": "454a4ba232c580dd18204a273e6d09dc6ef9002f20eec62588d398e9f57970a6"
     }
   ]
 }
