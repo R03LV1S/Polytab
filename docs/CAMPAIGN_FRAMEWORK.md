@@ -68,4 +68,12 @@ Polytab supports two campaign funding modes:
 - New **Endorsement (trust)** records, badges, steward assignment, and endorsed-member/vouch flows require additive data contracts and UI surfaces (and, where needed, edge/worker support) without breaking claim-first settlement.
 - Campaign/project records should evolve to include: `campaignType` (`fixed`|`open_ended`), open-ended/active semantics, target optionality as applicable, and fields/refs for steward and endorsed members.
 
+### Owner directive (2026-12-17): accountability-fund scope
+
+The $5,000 threshold → countdown → YES/NO distribution mechanic applies to **every category EXCEPT charities** (charity/creator campaigns remain open-ended direct funding, no threshold mechanic). The mechanic is live today in the legislative/policy-vote domain (`scripts/generate-vote-template.js`).
+
+⚠ Discrepancy flagged to owner: owner phrased the countdown as "30-day"; the implemented + README mechanic is **60-day**. Implementation unchanged pending owner confirmation.
+
+⚠ Structural risk flagged (from owner's own gaming example): YES needs ≥60% while NO captures the pot at YES<60% — low turnout or a coordinated NO bloc (e.g., a fire department wanting the "essential services" pot) redirects funds. Symmetric-threshold fix proposed; owner decision pending (see AGENT_HANDOFF.md gap register #1 + docs/RFC-5PCT-CAP.md decision record).
+
 *Status: framework established per product direction; implementation proceeds incrementally with schema/UI/docs updates and verification gates.* 

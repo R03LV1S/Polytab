@@ -23,7 +23,7 @@ Every contribution is a transparent vote on Base that goes directly to verified 
 
 - **Zero Platform Fees**: 100% of funding goes to the causes. Polytab takes 0%.
 - **No Mystery Custody**: Contributions go to verified organization wallets or transparent on-chain escrow pools.
-- **Fair Participation**: A 5% single-wallet voting cap prevents wealthy donors or special interests from buying out community votes.
+- **Fair Participation**: Every contribution settles on-chain as a public transaction — wallet-level concentration is visible and auditable by anyone. PolyTab counters gaming through transparency and verified identity, not artificial caps.
 - **Evidence-Backed**: Every decision, proof, and charity record is verified against official government registries.
 
 ---

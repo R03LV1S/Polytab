@@ -82,5 +82,16 @@ Owner/lead: PolyTab SME session. Mandate: "proceed with your recommendations/pla
 - [x] Post-mortem documented in AGENT_HANDOFF.md (3 lessons codified)
 - [x] Second clone retired: X:\PolyTabRepo-rewritten (no unpushed commits, zero dirty - verified) -> X:\scratch\polytab_second_clone_retired_20261217_082310 (314MB, README/restore/manifest)
 - [x] Origin verified: head f98b43e, feed.xml present, global.xml georss = 0
-- [ ] FOLLOW-UPS (documented, not done): wire --promote (tested behavior change); gate remaining 7 workflows (their domains need invariants first); verifier XML-scan should FAIL-not-crash on missing files; taxonomy stratum decision; NIMD re-add decision
-- FINAL GATE (pre-push, both pushes): guard exit 0 | verifier PASS (0/0) | 50/50 tests
+- [x] Verifier hardening DONE (was follow-up): missing feeds/feed.json now FAIL with actionable message (negative-tested: hidden feed.xml -> S7 FAIL exit 1 no crash)
+- FINAL GATE (pre-push, all pushes): guard exit 0 | verifier PASS (0/0) | 50/50 tests
+
+## Phase E — taxonomy stratum fix (Decision 4 implemented, 2026-12-17)
+- [x] Marker verification: 22,893 org-promoted items identified by promote script's exact boilerplate (plainSummary prefix) - cross-checked vs 9,273 hand-authored seed causes (parentCategory=Charities, real content): 0 false negatives either direction
+- [x] Bulk reclass (deterministic, no guessing): 22,893 -> 'Verified Organizations' (civic-tech 17,254 / accessibility 3,148 / classrooms 1,611 / environmental 712 / campus-grounds 128 / athletics 40)
+- [x] Forward-fix: promote script assigns 'Verified Organizations' directly; detectCategory keyword-guessing retired for promotions
+- [x] Shelves rebuilt: verified-organizations.json (22,893) NEW; civic-tech 24,428 -> 7,174 genuine seed causes; site nav data-driven (initial.json) - no page edits needed
+- [x] PRE-EXISTING GAP surfaced+fixed: 75002 (second creator cause) was committed to the SHELF file (c33b353) but never existed in feed.json (source of truth) - rebuild correctly dropped it; recovered normalized from git, inserted (feed.json 32,751 items)
+- [x] Gates: verifier PASS (0/0) | 50/50 tests | feeds regenerated 0 geotagged | pushed 5ad3a25
+- [x] Deploy verified (1b61086 Pages run: success; via GitHub API): deployed manifest 32,250/278, initial shelf 0 non-null coords, feed.xml 32,750 items/0 georss
+- [x] Workflow audit finding: deploy-workers.yml FAILS (not no-ops) on pushes touching workers/ because CLOUDFLARE_* secrets absent - guard not airtight; NOTHING deployed (governance intact); follow-up: harden guard
+- REMAINING FOLLOW-UPS: wire --promote (tested behavior change); gate remaining 7 workflows (domains need invariants first); harden deploy-workers guard; NIMD re-add decision (NL-based per nimd.nl); Pages deploy of 5ad3a25 auto-runs on push

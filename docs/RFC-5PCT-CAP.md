@@ -1,9 +1,17 @@
 # RFC: The 5% Single-Wallet Voting Cap — Enforcement Architecture
 
-**Status:** PROPOSED — decision-needed from owner. No implementation yet (by design).
+**Status:** ~~PROPOSED~~ **WITHDRAWN by owner decision (2026-12-17) — the 5% cap will NOT be built.** Decision record below; analysis preserved for the record.
 **Date:** 2026-12-17
 **Author:** PolyTab SME session (brainstorm/plan/red-team cycle)
 **Trigger:** README core principle — "Fair Participation: A 5% single-wallet voting cap prevents wealthy donors or special interests from buying out community votes." Audit (2026-12-17, grep across scripts/ + workers/): **the cap is implemented nowhere.**
+
+## Decision record (2026-12-17, owner)
+
+1. **The cap was never owner intent.** Owner: "to no one, i never mentioned this" — it existed only as a README bullet. The bullet was REPLACED with a transparency-based Fair Participation statement (same commit).
+2. **Positioning (owner):** "polytab isnt facebook this is closer to polymarket+kickstarter" — public, transparent ledgers are the control surface; artificial caps are off-brand.
+3. **Attribution concern dissolved (owner):** "we can clearly see the payments being made via transaction IDs, why does it matter who gives to what?" — correct: claim-first settlement into org-specific verified wallets + public Base transactions make contributions attributable without memo infrastructure. Option B's hard problem was overstated.
+4. **The REAL gamification vector (owner's own example, escalated):** the YES/NO accountability mechanic is ASYMMETRIC — YES needs ≥60%, so NO captures the pot at YES<60%, and LOW TURNOUT favors NO. The owner's fire-department scenario exploits this hole, not donation concentration. Fix options (product economics, owner decision pending): (a) symmetric supermajority — both outcomes need ≥60%, unclaimed pools carry over (RECOMMENDED: simplest, no refund/escrow complexity); (b) flip the asymmetry — NO needs ≥60% to capture; (c) quorum gate — minimum turnout before either outcome settles. Tracked in AGENT_HANDOFF.md gap register #1.
+5. **Nothing implemented:** no code, no fake caps, no fabricated numbers. Honest-zero gates any future build on real contribution data existing.
 
 ---
 

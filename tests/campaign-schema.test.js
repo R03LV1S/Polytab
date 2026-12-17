@@ -27,7 +27,8 @@ const path = require("path");
 const feed = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "docs", "feed.json"), "utf8"));
 const items = feed.items || [];
 
-const LEGACY_NO_CAMPAIGN_TYPE = new Set(["81001", "83001"]);
+// Legacy allowlist RETIRED 2026-12-17: items 81001 + 83001 (the only untyped items) were
+// deleted by owner directive ("Delete"). Zero exceptions remain - every item must carry a type.
 
 let passed = 0, failed = 0;
 function test(name, fn) {
@@ -35,17 +36,14 @@ function test(name, fn) {
   catch (e) { failed++; console.log("FAIL - " + name + "\n      " + e.message); }
 }
 
-test("campaignType present on every item except documented legacy allowlist", () => {
+test("campaignType present on EVERY item (no exceptions)", () => {
   const missing = items.filter((it) => {
     const m = it._polytab || {};
-    return !m.campaignType && !LEGACY_NO_CAMPAIGN_TYPE.has(String(it.id));
+    return !m.campaignType;
   });
   assert.strictEqual(missing.length, 0,
     "items missing campaignType: " + missing.slice(0, 5).map((it) => it.id).join(",") +
     (missing.length > 5 ? " ..." : ""));
-  for (const id of LEGACY_NO_CAMPAIGN_TYPE) {
-    assert.ok(items.some((it) => String(it.id) === id), `allowlist id ${id} should exist in feed (remove from allowlist if retired)`);
-  }
 });
 
 test("campaignType values are framework-defined (fixed | open_ended)", () => {

@@ -4,6 +4,11 @@ AMBIGUOUS LINES NEEDING OWNER REVIEW: 88
 
 # Like-vs-Endorsement Migration Inventory (generated 2026-12-17)
 
+> **RESOLUTION (2026-12-17, owner delegated "You decide"): user-meaning migration is ALREADY COMPLETE — no live copy changes made.**
+> Deep inspection of the flagged lines proved the classifier over-flagged: the "COPY-LIKE" lines (L2139/2142/2143 index.html, L48 project.html) ALREADY render "Like"/"Liked"/"Like this project"/"community likes & shares"; L2342 already reads "record a verified Like (legacy ledger label: endorsement)"; project.html uses `likeBtn`; claim.html already teaches the distinction ("Trust endorsements (reputation): separate from social Likes").
+> Remaining "Endorse" strings classified: **trust-concept copy** (correct per framework §1 — keep), **ledger service names** ("Endorsement service not configured" — names the actual worker), **internal identifiers** (`endorseBtn`, `verifiedEndorsements` state, API paths — keep per §7 compatibility), **FAQ educational copy** (intentionally names both concepts), **GitHub issue templates** (the counting ledger — Phase 2 below).
+> **Phase 2 (deferred, bounded build):** rename GitHub-issue templates (title `[Endorse]`, label `endorsement`, body) to Like-terminology WITH dual-label counting support in the snapshot builder first (old+new labels counted together during transition) so counts stay accurate and compatible per framework §7. Not started; no urgency (counts correct as-is).
+
 CAMPAIGN_FRAMEWORK §1: Likes = lightweight social support (copy must say Like/Likes, never endorsement wording).
 Endorsements = higher-trust signal from lived experience (keeps the name). §7: migration must preserve counting correctness and API compatibility - identifiers/endpoints are NOT renamed.
 
