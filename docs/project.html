@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Project — Polytab</title>
-  <meta name="theme-color" content="#000000" />
+  <meta name="theme-color" content="#05070d" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: https:; connect-src 'self' https://api.coinbase.com https://api.github.com https://mainnet.base.org https://*.workers.dev https://polytab.store https://challenges.cloudflare.com; object-src 'none'; base-uri 'self';" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
@@ -12,14 +12,45 @@
   <link rel="apple-touch-icon" href="./favicon.jpg" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    body { background:#050505; color:#e4e4e7; }
-    .card { background: rgba(24,24,27,.6); border:1px solid #27272a; border-radius: 1rem; }
+    /* Polytab "Obsidian" design layer (2026-12-17) - visual only, mirrors index.html */
+    :root {
+      --pt-bg: #05070d;
+      --pt-surface-hi: rgba(21, 26, 41, 0.62);
+      --pt-surface-lo: rgba(10, 13, 22, 0.82);
+      --pt-border: rgba(148, 163, 184, 0.10);
+      --pt-border-hi: rgba(167, 139, 250, 0.30);
+      --pt-dim: #94a3b8;
+    }
+    html { color-scheme: dark; }
+    body {
+      background-color: var(--pt-bg);
+      background-image:
+        radial-gradient(1100px 520px at 12% -10%, rgba(124, 58, 237, 0.13), transparent 60%),
+        radial-gradient(900px 420px at 88% -15%, rgba(56, 189, 248, 0.06), transparent 55%);
+      background-repeat: no-repeat;
+      color:#e4e4e7;
+    }
+    @media (pointer: fine) { body { background-attachment: fixed; } }
+    * { scrollbar-width: thin; scrollbar-color: rgba(148, 163, 184, 0.25) transparent; }
+    *::-webkit-scrollbar { width: 10px; height: 10px; }
+    *::-webkit-scrollbar-track { background: transparent; }
+    *::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.22); border-radius: 8px; border: 2px solid transparent; background-clip: content-box; }
+    *::-webkit-scrollbar-thumb:hover { background-color: rgba(167, 139, 250, 0.40); }
+    ::selection { background: rgba(139, 92, 246, 0.35); }
+    *:focus-visible { outline: 3px solid #a78bfa !important; outline-offset: 2px !important; }
+    .card {
+      background: linear-gradient(180deg, var(--pt-surface-hi), var(--pt-surface-lo));
+      border:1px solid var(--pt-border);
+      border-radius: 1rem;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.04), 0 10px 30px -18px rgba(0,0,0,0.65);
+    }
     .muted { color:#a1a1aa; }
     .label { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color:#71717a; font-weight:600; }
+    input:focus, select:focus, textarea:focus { border-color: rgba(167,139,250,0.55) !important; box-shadow: 0 0 0 3px rgba(139,92,246,0.14); }
   </style>
 </head>
 <body class="min-h-screen">
-  <header class="border-b border-zinc-800/80 bg-black/90 backdrop-blur sticky top-0 z-30">
+  <header class="border-b border-white/5 bg-[#05070d]/85 backdrop-blur-xl sticky top-0 z-30">
     <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
       <a href="./index.html" class="flex items-center gap-3">
         <img src="./logo.svg" alt="Polytab" class="w-12 h-12 rounded-xl shadow-lg shadow-purple-700/40" onerror="this.src='./logo.jpg'" />
@@ -29,7 +60,7 @@
         </div>
       </a>
       <nav class="flex items-center gap-2 text-xs">
-        <a href="./index.html" class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-zinc-200 hover:text-white">← Back to Browse Projects</a>
+        <a href="./index.html" class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-zinc-200 hover:text-white hover:bg-white/10">← Back to Browse Projects</a>
       </nav>
     </div>
   </header>
@@ -44,8 +75,8 @@
           <div class="flex flex-col items-end gap-1.5 shrink-0" id="statusCol">
             <span id="statusBadge" class="text-[11px] font-mono px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Active</span>
             <div class="flex items-center gap-0">
-              <span id="likeCount" class="inline-flex items-center justify-center min-w-[2.25rem] px-2.5 py-1.5 rounded-l-lg rounded-r-none border-r-0 text-[11px] font-semibold bg-pink-500/15 text-pink-300 border border-pink-500/30 font-mono" title="0 verified endorsements" aria-label="0 verified endorsements">0</span>
-              <button id="likeBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-l-none rounded-r-lg text-[11px] font-semibold bg-pink-500/15 text-pink-300 border border-pink-500/30 hover:bg-pink-500/20 transition" aria-label="Like this project" title="Like/support this project. Opens endorsement/share options.">♥ Like</button>
+              <span id="likeCount" class="inline-flex items-center justify-center min-w-[2.25rem] px-2.5 py-1.5 rounded-l-lg rounded-r-none border-r-0 text-[11px] font-semibold bg-rose-500/10 text-rose-300 border border-rose-500/25 font-mono" title="0 verified endorsements" aria-label="0 verified endorsements">0</span>
+              <button id="likeBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-l-none rounded-r-lg text-[11px] font-semibold bg-rose-500/10 text-rose-300 border border-rose-500/25 hover:bg-rose-500/20 transition" aria-label="Like this project" title="Like/support this project. Opens endorsement/share options.">♥ Like</button>
             </div>
             <button id="shareBtn" type="button" class="inline-flex w-full items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg text-[11px] font-semibold bg-sky-200/10 text-sky-100 border border-sky-200/30 hover:bg-sky-200/20 hover:text-white transition" aria-label="Share this project">Share</button>
           </div>
@@ -59,7 +90,7 @@
           <div class="bg-black/40 border border-zinc-800 rounded-xl p-3">
             <div class="label">Raised / Target</div>
             <div id="fundingText" class="text-lg font-bold text-white mt-1"></div>
-            <div class="w-full h-2 bg-zinc-900 rounded-full overflow-hidden mt-2 border border-zinc-800"><div id="progressBar" class="h-full bg-indigo-500" style="width:0%"></div></div>
+            <div class="w-full h-2 bg-black/50 rounded-full overflow-hidden mt-2 border border-white/5"><div id="progressBar" class="h-full bg-gradient-to-r from-violet-600 to-violet-400" style="width:0%"></div></div>
           </div>
           <div class="bg-black/40 border border-zinc-800 rounded-xl p-3">
             <div class="label">Micro-Votes</div>
@@ -85,7 +116,7 @@
 
         <div id="linksRow" class="flex flex-wrap items-center gap-2 text-xs"></div>
         <div class="flex flex-wrap gap-2">
-          <a id="buyAction" href="#" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-purple-700 hover:bg-purple-600 text-white text-xs font-bold transition">Buy Action / View & Verify</a>
+          <a id="buyAction" href="#" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-500 hover:to-purple-500 text-white text-xs font-bold shadow-lg shadow-violet-600/25 transition">Buy Action / View & Verify</a>
         </div>
         <div id="creatorWalletPanel" class="hidden mt-3 p-4 rounded-xl border border-emerald-500/30 bg-emerald-500/5 space-y-3">
           <div class="text-sm font-bold text-emerald-200">Attach Base payout wallet</div>
@@ -782,7 +813,7 @@
                 ? ("$" + Number(item.fundedUSD || 0).toFixed(2) + " raised / $" + t.toFixed(2) + " visual goal (open-ended)")
                 : ("$" + Number(item.fundedUSD || 0).toFixed(2) + " raised · " + thresholdTimerLabel(item)))
               : ("$" + item.fundedUSD.toFixed(2) + " / $" + Number(item.targetUSD).toFixed(2) + " (" + p + "%)"));
-            if (pbar) { pbar.style.width = Math.min(p,100) + "%"; pbar.className = "h-full " + ((isOpenEnded || (item.targetUSD && item.fundedUSD >= item.targetUSD)) ? "bg-emerald-500" : "bg-indigo-500"); }
+            if (pbar) { pbar.style.width = Math.min(p,100) + "%"; pbar.className = "h-full " + ((isOpenEnded || (item.targetUSD && item.fundedUSD >= item.targetUSD)) ? "bg-gradient-to-r from-emerald-500 to-emerald-400" : "bg-gradient-to-r from-violet-600 to-violet-400"); }
           };
           renderFunding(visualTarget);
           if (adaptive && isDistinctCampaignWallet(item.wallet)) {
@@ -968,7 +999,7 @@
             if (!likeBtn) return;
             const liked = isLikedNow();
             likeBtn.className = "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-l-none rounded-r-lg text-xs font-semibold transition " +
-              (liked ? "bg-pink-500 text-white border border-pink-400 shadow-sm" : "bg-pink-500/15 text-pink-300 border border-pink-500/30 hover:bg-pink-500/20");
+              (liked ? "bg-rose-500 text-white border border-rose-400 shadow-sm shadow-rose-500/30" : "bg-rose-500/10 text-rose-300 border border-rose-500/25 hover:bg-rose-500/20");
             likeBtn.textContent = liked ? "♥ Liked" : "♥ Like";
           };
           const refreshProjectCounts = () => {
@@ -1031,7 +1062,7 @@
           if (isVoting) {
             buy.href = "./index.html#" + encodeURIComponent(item.id);
             buy.textContent = "Click Here to Vote";
-            buy.className = "inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-purple-700 hover:bg-purple-600 text-white text-xs font-bold transition";
+            buy.className = "inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-500 hover:to-purple-500 text-white text-xs font-bold shadow-lg shadow-violet-600/25 transition";
             buy.title = "Select Position A or B in the action dialog before contributing.";
           } else if (isLocked) {
             const creator = isCreatorCauseItem(item);
@@ -1064,7 +1095,7 @@
           } else {
             buy.href = "./index.html#" + encodeURIComponent(item.id);
             buy.textContent = "Fund this intervention (min $" + item.votePriceUSD.toFixed(2) + " / unit)";
-            buy.className = "inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-purple-700 hover:bg-purple-600 text-white text-xs font-bold transition";
+            buy.className = "inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-500 hover:to-purple-500 text-white text-xs font-bold shadow-lg shadow-violet-600/25 transition";
             buy.title = "Direct intervention funding (single intent). 100% to selected/verified beneficiary when unlocked.";
           }
 

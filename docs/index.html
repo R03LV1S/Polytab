@@ -11,7 +11,7 @@
   <link rel="alternate" type="application/rss+xml" title="Polytab Plain-Language Action Feed" href="./feeds/audio.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="manifest" href="./manifest.json" />
-  <meta name="theme-color" content="#000000" />
+  <meta name="theme-color" content="#05070d" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="icon" type="image/jpeg" href="./favicon.jpg" />
   <link rel="apple-touch-icon" href="./favicon.jpg" />
@@ -83,16 +83,99 @@
       background-size: 1rem 1rem;
       padding-right: 2.25rem !important;
     }
+    /* ==================================================================
+       Polytab Design System - "Obsidian" refresh (2026-12-17)
+       Purely visual layer: tokens, layered surfaces, refined controls.
+       No data, copy, or behavior changes. Accessibility hooks (hc-card,
+       hc-btn, hc-accent, visual-heavy) and high-contrast/lite/print modes
+       above remain authoritative. `body`-prefixed selectors intentionally
+       outrank Tailwind utilities regardless of CDN injection order.
+       ================================================================== */
+    :root {
+      --pt-bg: #05070d;
+      --pt-surface-hi: rgba(21, 26, 41, 0.62);
+      --pt-surface-lo: rgba(10, 13, 22, 0.82);
+      --pt-border: rgba(148, 163, 184, 0.10);
+      --pt-border-hi: rgba(167, 139, 250, 0.30);
+      --pt-accent: #8b5cf6;
+      --pt-accent-2: #a78bfa;
+      --pt-dim: #94a3b8;
+    }
+    html { color-scheme: dark; }
+    body {
+      background-color: var(--pt-bg);
+      background-image:
+        radial-gradient(1100px 520px at 12% -10%, rgba(124, 58, 237, 0.13), transparent 60%),
+        radial-gradient(900px 420px at 88% -15%, rgba(56, 189, 248, 0.06), transparent 55%),
+        radial-gradient(1200px 700px at 50% 115%, rgba(124, 58, 237, 0.05), transparent 60%);
+      background-repeat: no-repeat;
+    }
+    @media (pointer: fine) { body { background-attachment: fixed; } }
+    body.high-contrast { background-image: none !important; }
+    /* Refined scrollbars */
+    * { scrollbar-width: thin; scrollbar-color: rgba(148, 163, 184, 0.25) transparent; }
+    *::-webkit-scrollbar { width: 10px; height: 10px; }
+    *::-webkit-scrollbar-track { background: transparent; }
+    *::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.22); border-radius: 8px; border: 2px solid transparent; background-clip: content-box; }
+    *::-webkit-scrollbar-thumb:hover { background-color: rgba(167, 139, 250, 0.40); }
+    ::selection { background: rgba(139, 92, 246, 0.35); }
+    /* Unified layered surfaces for every .hc-card container */
+    body .hc-card {
+      background: linear-gradient(180deg, var(--pt-surface-hi), var(--pt-surface-lo));
+      border-color: var(--pt-border);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 10px 30px -18px rgba(0, 0, 0, 0.65);
+    }
+    body article.hc-card { transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease; }
+    body article.hc-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--pt-border-hi);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 18px 44px -22px rgba(124, 58, 237, 0.35), 0 12px 32px -20px rgba(0, 0, 0, 0.75);
+    }
+    /* Tabular numerals for live stats */
+    #statTotalProjects, #statTotalEscrow, #statTotalVotes { font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+    /* Nav pills - state via .nav-tab-active (toggled in JS) */
+    body .nav-tab-btn { color: var(--pt-dim); }
+    body .nav-tab-btn:hover { color: #fff; background: rgba(148, 163, 184, 0.08); }
+    body .nav-tab-btn.nav-tab-active,
+    body .nav-tab-btn.nav-tab-active:hover {
+      background: linear-gradient(135deg, #7c3aed, #8b5cf6);
+      color: #fff;
+      box-shadow: 0 4px 16px -6px rgba(124, 58, 237, 0.55);
+    }
+    body.high-contrast .nav-tab-btn.nav-tab-active { background: #facc15 !important; color: #000 !important; box-shadow: none !important; }
+    /* Hero glow */
+    .pt-hero { position: relative; overflow: hidden; }
+    .pt-hero::before {
+      content: "";
+      position: absolute; inset: 0;
+      background: radial-gradient(640px 220px at 18% 0%, rgba(139, 92, 246, 0.12), transparent 70%);
+      pointer-events: none;
+    }
+    body.high-contrast .pt-hero::before { display: none; }
+    /* Pagination controls (id-hooked; JS sets utilities, this refines) */
+    #proposalsPagination button, #proposalsPagination a {
+      border-radius: 0.65rem;
+      border: 1px solid var(--pt-border);
+      background: rgba(148, 163, 184, 0.05);
+      color: var(--pt-dim);
+      transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    #proposalsPagination button:hover, #proposalsPagination a:hover { color: #fff; border-color: var(--pt-border-hi); }
+    /* Input focus: violet (yellow stays reserved for money/brand accents) */
+    body input:focus, body select:focus, body textarea:focus {
+      border-color: rgba(167, 139, 250, 0.55) !important;
+      box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.14);
+    }
   </style>
 </head>
 
-<body class="bg-black text-slate-100 min-h-screen flex flex-col font-sans antialiased selection:bg-purple-600 selection:text-white">
+<body class="text-slate-100 min-h-screen flex flex-col font-sans antialiased selection:bg-purple-600 selection:text-white">
 
-  <a href="#main-workspace" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-purple-700 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:font-bold">
+  <a href="#main-workspace" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-violet-600 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:font-bold">
     Skip to Main Content
   </a>
 
-  <div class="bg-zinc-900 border-b border-zinc-800 text-xs">
+  <div class="bg-[#070a12]/80 backdrop-blur border-b border-white/5 text-xs">
     <div class="max-w-[105.6rem] mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center space-x-2 overflow-hidden max-w-xl" aria-live="polite">
         <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 shrink-0">
@@ -105,15 +188,15 @@
       </div>
       <div class="flex flex-wrap items-center gap-2" role="toolbar" aria-label="Accessibility and bandwidth controls">
         <button id="toggleSimpleBtn" type="button" aria-pressed="false"
-          class="px-2.5 py-1 rounded bg-zinc-800 hover:bg-zinc-600 text-zinc-200 border border-zinc-700 transition font-medium">
+          class="px-2.5 py-1 rounded bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition font-medium">
           See Bounty Details
         </button>
         <button id="toggleContrastBtn" type="button" aria-pressed="false"
-          class="px-2.5 py-1 rounded bg-zinc-800 hover:bg-zinc-600 text-zinc-200 border border-zinc-700 transition font-medium">
+          class="px-2.5 py-1 rounded bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition font-medium">
           High Contrast
         </button>
         <button id="toggleLiteBtn" type="button" aria-pressed="false"
-          class="px-2.5 py-1 rounded bg-zinc-800 hover:bg-zinc-600 text-zinc-200 border border-zinc-700 transition font-medium"
+          class="px-2.5 py-1 rounded bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition font-medium"
           title="Strips maps and graphics for 2G connections and screen readers">
           2G Text-Only Mode
         </button>
@@ -122,14 +205,14 @@
           RSS 2.0
         </a>
         <a href="./feed.json" target="_blank" rel="noopener"
-          class="px-2.5 py-1 rounded bg-purple-500/10 hover:bg-purple-600/20 text-yellow-400 border border-yellow-500/30 font-mono transition">
+          class="px-2.5 py-1 rounded bg-violet-500/10 hover:bg-violet-500/20 text-violet-300 border border-violet-500/25 font-mono transition">
           JSON Feed
         </a>
       </div>
     </div>
   </div>
 
-  <header class="border-b border-zinc-800/80 bg-black/90 backdrop-blur sticky top-0 z-30">
+  <header class="border-b border-white/5 bg-[#05070d]/85 backdrop-blur-xl sticky top-0 z-30">
     <div class="max-w-[105.6rem] mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
       <div class="flex items-center space-x-3">
         <a href="#" class="flex items-center space-x-3 group">
@@ -142,23 +225,23 @@
           </div>
         </a>
       </div>
-      <nav class="flex items-center space-x-1 bg-zinc-900 p-1 rounded-xl border border-zinc-800" aria-label="Main Views">
-        <button type="button" data-tab="shelf" class="nav-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-purple-700 text-white transition">
+      <nav class="flex items-center space-x-1 bg-white/5 p-1 rounded-xl border border-white/10" aria-label="Main Views">
+        <button type="button" data-tab="shelf" class="nav-tab-btn nav-tab-active px-3.5 py-1.5 rounded-lg text-xs font-semibold transition">
           Browse Projects
         </button>
-        <button type="button" data-tab="map" class="nav-tab-btn visual-heavy px-3.5 py-1.5 rounded-lg text-xs font-semibold text-zinc-300 hover:text-white transition">
+        <button type="button" data-tab="map" class="nav-tab-btn visual-heavy px-3.5 py-1.5 rounded-lg text-xs font-semibold transition">
           View Map
         </button>
-        <button type="button" data-tab="create" class="nav-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-zinc-300 hover:text-white transition">
+        <button type="button" data-tab="create" class="nav-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold transition">
           Start a Project
         </button>
-        <button type="button" data-tab="markets" class="nav-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-zinc-300 hover:text-white transition">
+        <button type="button" data-tab="markets" class="nav-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold transition">
           View Predictions
         </button>
-        <button type="button" data-tab="global" class="nav-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-zinc-300 hover:text-white transition">
+        <button type="button" data-tab="global" class="nav-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold transition">
           Ways to Join
         </button>
-        <button type="button" data-tab="governance" class="nav-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-zinc-300 hover:text-white transition">
+        <button type="button" data-tab="governance" class="nav-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold transition">
           How It Works
         </button>
       </nav>
@@ -168,25 +251,25 @@
           Link Handle
         </button>
         <button id="connectWalletBtn" type="button"
-          class="text-xs bg-purple-700 hover:bg-purple-600 text-white px-4 py-2 rounded-xl font-semibold shadow-lg shadow-purple-700/20 transition hc-btn">
+          class="text-xs bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-500 hover:to-purple-500 text-white px-4 py-2 rounded-xl font-semibold shadow-lg shadow-purple-700/20 transition hc-btn">
           Connect Wallet
         </button>
       </div>
     </div>
   </header>
 
-  <section class="border-b border-zinc-800/80 bg-gradient-to-b from-slate-900/60 to-slate-950 py-2.5">
+  <section class="pt-hero border-b border-white/5 bg-gradient-to-b from-[#0b0f1d]/80 to-transparent py-4">
     <div class="max-w-[105.6rem] mx-auto px-4">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-3 items-center">
         <div class="lg:col-span-8 xl:col-span-9 space-y-1">
-          <div class="inline-flex flex-wrap items-center gap-x-2 gap-y-0.5 px-2 py-0.5 rounded-full bg-purple-500/10 border border-yellow-500/20 text-yellow-300 text-[10px] font-medium">
+          <div class="inline-flex flex-wrap items-center gap-x-2 gap-y-0.5 px-2 py-0.5 rounded-full bg-violet-500/10 border border-violet-400/25 text-violet-200 text-[10px] font-medium">
             <span>100% Held for the Cause</span>
             <span>&bull;</span>
             <span>Base &amp; Polygon EVM Micro-Transactions</span>
             <span>&bull;</span>
             <span>$0.00 Platform Fees</span>
           </div>
-          <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight text-white leading-tight">
+          <h1 class="text-2xl sm:text-[1.75rem] font-extrabold tracking-tight text-white leading-tight">
             Take back your voting power. <span class="text-yellow-400 hc-accent">Hold elected stewards accountable.</span>
           </h1>
           <p class="text-zinc-300 text-xs sm:text-sm leading-snug">
@@ -194,17 +277,17 @@
           </p>
         </div>
         <div class="lg:col-span-4 xl:col-span-3 grid grid-cols-3 gap-1.5">
-          <div class="bg-zinc-900/70 border border-zinc-800 p-2 rounded-lg hc-card text-center">
+          <div class="p-2.5 rounded-lg hc-card text-center">
             <span class="text-[9px] text-zinc-400 uppercase font-semibold tracking-wider block">Active Bounties</span>
             <span id="statTotalProjects" class="text-lg font-black text-white mt-0.5 block leading-none">0</span>
             <span class="text-[9px] text-emerald-400 font-mono leading-tight block mt-1">Active · Live</span>
           </div>
-          <div class="bg-zinc-900/70 border border-zinc-800 p-2 rounded-lg hc-card text-center">
+          <div class="p-2.5 rounded-lg hc-card text-center">
             <span class="text-[9px] text-zinc-400 uppercase font-semibold tracking-wider block">Support Status</span>
             <span id="statTotalEscrow" class="text-lg font-black text-yellow-400 hc-accent mt-0.5 block leading-none">$0.00</span>
             <span class="text-[9px] text-zinc-400 font-mono leading-tight block mt-1">Total funding</span>
           </div>
-          <div class="bg-zinc-900/70 border border-zinc-800 p-2 rounded-lg hc-card text-center">
+          <div class="p-2.5 rounded-lg hc-card text-center">
             <span class="text-[9px] text-zinc-400 uppercase font-semibold tracking-wider block">Micro-Votes</span>
             <span id="statTotalVotes" class="text-lg font-black text-white mt-0.5 block leading-none">0</span>
             <span id="statGasEstimate" class="text-[9px] text-yellow-300 font-mono leading-tight block mt-1">Gas &lt; $0.002</span>
@@ -365,7 +448,7 @@
             <textarea id="newSummary" rows="3" required maxlength="600" placeholder="What needs doing, and what proof shows it worked?"
               class="w-full bg-black border border-zinc-700 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none focus:border-yellow-500"></textarea>
           </div>
-          <button type="submit" class="w-full py-3 px-4 bg-purple-700 hover:bg-purple-600 text-white font-bold rounded-xl shadow-lg shadow-purple-700/25 transition text-sm hc-btn">
+          <button type="submit" class="w-full py-3 px-4 bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-500 hover:to-purple-500 text-white font-bold rounded-xl shadow-lg shadow-purple-700/25 transition text-sm hc-btn">
             Submit Project via GitHub →
           </button>
         </form>
@@ -459,7 +542,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
             </div>
           </div>
           <a href="mailto:relayer@polytab.store?subject=VOTE%200.50%20ON%20%231&body=Sign%20and%20execute%20via%20DKIM%20Paymaster"
-            class="w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-600 text-white font-semibold rounded-xl text-xs text-center transition hc-btn">
+            class="w-full py-2.5 px-4 bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-500 hover:to-purple-500 text-white font-semibold rounded-xl text-xs text-center transition hc-btn">
             Launch Pre-Filled ZK-Email Ballot
           </a>
         </div>
@@ -572,7 +655,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
             <code id="modalWallet" class="text-[11px] text-yellow-300 font-mono break-all block mt-0.5">0x...</code>
           </div>
           <button id="sendEvmVoteBtn" type="button"
-            class="w-full py-2.5 px-3 bg-purple-700 hover:bg-purple-600 text-white font-bold rounded-xl text-xs transition hc-btn">
+            class="w-full py-2.5 px-3 bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-500 hover:to-purple-500 text-white font-bold rounded-xl text-xs transition hc-btn">
             1. Send Support via Browser Wallet
           </button>
           <button id="printFlyerBtn" type="button"
@@ -648,7 +731,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
     </div>
   </section>
 
-  <footer class="border-t border-zinc-800/80 bg-black py-6 mt-12 text-xs text-zinc-400">
+  <footer class="border-t border-white/5 bg-[#04060b]/80 py-6 mt-12 text-xs text-zinc-400">
     <div class="w-full px-4 sm:px-6 lg:px-8 flex flex-col gap-4 items-center text-center">
       <p class="text-[11px] leading-relaxed text-zinc-500 w-full text-center">
         Disclaimer: Polytab is static open-source interface software hosted on GitHub Pages and Cloudflare Edge. Polytab is a non-custodial directory/routing tool &mdash; not a charity, fundraiser, broker, payment processor, bank, or insurer. In normal flows contributions/support/tips route directly to the listed wallet; Polytab does not take custody, control, or disbursement authority over funds except limited, explicitly disclosed stewardship custody-for-delivery described in Terms. Unverified pages are locked and unpromoted; verification (registry + domain for orgs; social verification + proof for creator causes) unlocks direct-to-wallet settlement. Contributions are not tax-deductible unless a verified nonprofit explicitly states so. Micro-transactions settle on Base/Polygon and are generally non-refundable; see Terms.
@@ -1672,7 +1755,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
             fundingNote.textContent = "100% of this amount goes to " + o.organization + " (bounty #" + o.beneficiaryBountyId + "). No protocol fee and no payout to you.";
             const recordBtn = document.createElement("button");
             recordBtn.type = "button";
-            recordBtn.className = "w-full py-2 bg-purple-700 hover:bg-purple-600 text-white font-semibold rounded-xl text-[11px] transition hc-btn";
+            recordBtn.className = "w-full py-2 bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-500 hover:to-purple-500 text-white font-semibold rounded-xl text-[11px] transition hc-btn";
             recordBtn.textContent = "Record Funding via GitHub Issue";
             recordBtn.addEventListener("click", () => {
               const params = new URLSearchParams({ title: "[Outcome Funding]: " + m.id + " Outcome " + o.key, labels: "outcome-funding,pending-rpc-check", body: ["### Futarchy Outcome Funding Submission", "- **Market:** " + m.id + " — " + m.title, "- **Outcome:** " + o.key + " — " + o.label + " (" + o.organization + ", bounty #" + o.beneficiaryBountyId + ")", "- **Payout Wallet (Beneficiary, Base):** `" + o.escrowWallet + "`", "- **Amount (USD):** " + m.stakePriceUSD, "- **TX Hash:** `0x...`", "", "100% of this amount funds the chosen project. No protocol fee, no redistribution, no payout."].join("\n") });
@@ -1803,8 +1886,8 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
         bar.replaceChildren();
         const isSelected = (value) => state.selectedCategory === value;
         const btnClass = (selected) => selected
-          ? "px-3 py-1.5 rounded-xl text-xs font-bold bg-purple-700 text-white transition hc-btn"
-          : "px-3 py-1.5 rounded-xl text-xs font-medium bg-black hover:bg-zinc-800 text-zinc-300 border border-zinc-800 transition";
+          ? "px-3 py-1.5 rounded-xl text-xs font-bold bg-gradient-to-r from-violet-600 to-purple-600 text-white shadow-md shadow-violet-600/25 transition hc-btn"
+          : "px-3 py-1.5 rounded-xl text-xs font-medium bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition";
         const mkBtn = (value, label, onClick) => {
           const btn = document.createElement("button");
           btn.type = "button";
@@ -2170,7 +2253,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
               : `$${Number(item.fundedUSD||0).toFixed(2)} raised · ${thresholdTimerLabel(item)}`)
             : `$${item.fundedUSD.toFixed(2)} / $${item.targetUSD.toFixed(2)} (${pct}%)`;
           const card = document.createElement("article");
-          card.className = "bg-zinc-900/60 border border-zinc-800 hover:border-zinc-700 rounded-2xl p-5 flex flex-col justify-between space-y-4 transition shadow-lg hc-card";
+          card.className = "rounded-2xl p-5 flex flex-col justify-between space-y-4 hc-card";
           const topDiv = document.createElement("div");
           topDiv.className = "space-y-2.5";
           const badgeRow = document.createElement("div");
@@ -2184,7 +2267,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
           const isVote = pcat === PARENT_VOTING;
           catBadge.className = (isSpec || isVote)
             ? "text-[11px] font-mono font-semibold px-2.5 py-0.5 rounded-md bg-cyan-500/10 text-cyan-300 border border-cyan-500/30 hc-accent"
-            : (isAccess ? "text-[11px] font-mono font-semibold px-2.5 py-0.5 rounded-md bg-amber-500/10 text-amber-300 border border-amber-500/30 hc-accent" : "text-[11px] font-mono font-semibold px-2.5 py-0.5 rounded-md bg-purple-500/10 text-yellow-300 border border-yellow-500/20");
+            : (isAccess ? "text-[11px] font-mono font-semibold px-2.5 py-0.5 rounded-md bg-amber-500/10 text-amber-300 border border-amber-500/30 hc-accent" : "text-[11px] font-mono font-semibold px-2.5 py-0.5 rounded-md bg-violet-500/10 text-violet-300 border border-violet-500/25");
           catBadge.textContent = pcat + " · " + item.category;
           const statusBadge = document.createElement("span");
           statusBadge.className = item.status === "Active" ? "text-[11px] font-mono px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20" : "text-[11px] font-mono px-2 py-0.5 rounded bg-zinc-800 text-zinc-300 border border-zinc-700";
@@ -2198,14 +2281,14 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
           const updateBtnStyle = () => {
             const liked = isLikedNow();
             endorseBtn.className = "inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-l-none rounded-r-lg text-[11px] font-semibold transition " +
-              (liked ? "bg-pink-500 text-white border border-pink-400 shadow-sm" : "bg-pink-500/15 text-pink-300 border border-pink-500/30 hover:bg-pink-500/20");
+              (liked ? "bg-rose-500 text-white border border-rose-400 shadow-sm shadow-rose-500/30" : "bg-rose-500/10 text-rose-300 border border-rose-500/25 hover:bg-rose-500/20");
             endorseBtn.textContent = liked ? "♥ Liked" : "♥ Like";
           };
           updateBtnStyle();
           endorseBtn.setAttribute("aria-label", "Like this project");
           endorseBtn.title = "Like this campaign. 1 count per person across Like and Share.";
           const likeCountBox = document.createElement("span");
-          likeCountBox.className = "inline-flex items-center justify-center min-w-[2.25rem] px-2.5 py-1.5 rounded-l-lg rounded-r-none border-r-0 text-[11px] font-semibold bg-pink-500/15 text-pink-300 border border-pink-500/30 font-mono";
+          likeCountBox.className = "inline-flex items-center justify-center min-w-[2.25rem] px-2.5 py-1.5 rounded-l-lg rounded-r-none border-r-0 text-[11px] font-semibold bg-rose-500/10 text-rose-300 border border-rose-500/25 font-mono";
           const refreshCounts = () => {
             const vCountForLike = verifiedEndorsementCount(item.id);
             likeCountBox.textContent = formatLikeCount(vCountForLike == null ? 0 : vCountForLike);
@@ -2237,7 +2320,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
           likeRow.appendChild(endorseBtn);
           const shareBtn = document.createElement("button");
           shareBtn.type = "button";
-          shareBtn.className = "inline-flex w-full items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg text-[11px] font-semibold bg-sky-200/10 text-sky-100 border border-sky-200/30 hover:bg-sky-200/20 hover:text-white transition";
+          shareBtn.className = "inline-flex w-full items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg text-[11px] font-semibold bg-white/5 text-slate-300 border border-white/10 hover:bg-white/10 hover:text-white transition";
           shareBtn.textContent = "Share";
           shareBtn.setAttribute("aria-label", "Share this project");
           shareBtn.addEventListener("click", (ev) => {
@@ -2261,10 +2344,10 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
           badgeRow.appendChild(leftCol);
           badgeRow.appendChild(statusCol);
           const titleH3 = document.createElement("h3");
-          titleH3.className = "text-base font-bold text-[#7851A9] leading-snug text-center w-full";
+          titleH3.className = "text-base font-bold leading-snug w-full";
           const titleLink = document.createElement("a");
           titleLink.href = "./project.html?id=" + encodeURIComponent(String(item.id));
-          titleLink.className = "underline underline-offset-4 decoration-[#7851A9]/60 hover:text-[#9370DB] hover:decoration-[#9370DB] transition";
+          titleLink.className = "text-[#c4b5fd] hover:text-[#ddd6fe] underline-offset-4 hover:underline transition";
           titleLink.textContent = item.title;
           titleH3.appendChild(titleLink);
           const descP = document.createElement("p");
@@ -2280,7 +2363,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
             a.href = siteUrl;
             a.target = "_blank";
             a.rel = "noopener noreferrer";
-            a.className = "inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-zinc-800/80 border border-zinc-700 text-yellow-300 hover:text-yellow-200 hover:border-yellow-500/40 transition";
+            a.className = "inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-white/5 border border-white/10 text-slate-300 hover:text-violet-300 hover:border-violet-500/30 transition";
             a.textContent = "Website ↗";
             a.setAttribute("aria-label", "Open charity website for " + item.title);
             linksRow.appendChild(a);
@@ -2309,7 +2392,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
             a.href = url;
             a.target = "_blank";
             a.rel = "noopener noreferrer";
-            a.className = "inline-flex items-center justify-center w-7 h-7 rounded-md bg-zinc-800 border border-zinc-700 text-zinc-300 hover:text-white hover:border-purple-500/50 transition";
+            a.className = "inline-flex items-center justify-center w-7 h-7 rounded-md bg-white/5 border border-white/10 text-slate-300 hover:text-white hover:border-violet-500/40 transition";
             a.innerHTML = svg;
             a.title = label;
             a.setAttribute("aria-label", "Open " + label + " profile for " + item.title);
@@ -2331,7 +2414,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
           statsRow.appendChild(raisedSpan);
           statsRow.appendChild(votesSpan);
           const progressOuter = document.createElement("div");
-          progressOuter.className = "w-full h-2.5 bg-black rounded-full overflow-hidden border border-zinc-800";
+          progressOuter.className = "w-full h-2.5 bg-black/50 rounded-full overflow-hidden border border-white/5";
           progressOuter.setAttribute("role", "progressbar");
           progressOuter.setAttribute("aria-valuenow", String(item.fundedUSD));
           progressOuter.setAttribute("aria-valuemin", "0");
@@ -2343,7 +2426,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
               : `${item.title}: $${Number(item.fundedUSD||0).toFixed(2)} raised, ${thresholdTimerLabel(item)}`)
             : `${item.title} funding progress: ${pct}%`);
           const progressInner = document.createElement("div");
-          progressInner.className = "h-full transition-all " + ((isOpenEnded || item.fundedUSD >= item.targetUSD) ? "bg-emerald-500" : "bg-indigo-500");
+          progressInner.className = "h-full transition-all " + ((isOpenEnded || item.fundedUSD >= item.targetUSD) ? "bg-gradient-to-r from-emerald-500 to-emerald-400" : "bg-gradient-to-r from-violet-600 to-violet-400");
           progressInner.style.width = `${Math.min(pct, 100)}%`;
           progressOuter.appendChild(progressInner);
           const walletRow = document.createElement("div");
@@ -2365,13 +2448,13 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
           const actionBtn = document.createElement("button");
           actionBtn.type = "button";
           if (isVotingItem(item)) {
-            actionBtn.className = "w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-600 text-white font-bold rounded-xl text-xs shadow-md shadow-purple-700/20 transition hc-btn";
+            actionBtn.className = "w-full py-2.5 px-4 bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-500 hover:to-purple-500 text-white font-bold rounded-xl text-xs shadow-lg shadow-violet-600/25 transition hc-btn";
             actionBtn.textContent = `Cast Vote ($${item.votePriceUSD.toFixed(2)}) \u2192`;
           } else if (orgClaimBadgeFor(item) === "unclaimed") {
             actionBtn.className = "w-full py-2.5 px-4 bg-amber-500/10 hover:bg-amber-500/15 text-amber-200 font-bold rounded-xl text-xs border border-amber-500/40 transition hc-btn";
             actionBtn.textContent = "Locked — Org Verification Pending \u2192";
           } else {
-            actionBtn.className = "w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-600 text-white font-bold rounded-xl text-xs shadow-md shadow-purple-700/20 transition hc-btn";
+            actionBtn.className = "w-full py-2.5 px-4 bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-500 hover:to-purple-500 text-white font-bold rounded-xl text-xs shadow-lg shadow-violet-600/25 transition hc-btn";
             actionBtn.textContent = `Support / Contribute (min $${item.votePriceUSD.toFixed(2)}) \u2192`;
           }
           actionBtn.addEventListener("click", () => openActionModal(item));
@@ -2400,7 +2483,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
           ghLink.href = endorsementIssueUrl(item);
           ghLink.target = "_blank";
           ghLink.rel = "noopener noreferrer";
-          ghLink.className = "text-[10px] text-yellow-300 hover:text-yellow-200 underline underline-offset-2";
+          ghLink.className = "text-[10px] text-violet-300/90 hover:text-violet-200 underline underline-offset-2";
           ghLink.textContent = "Like on GitHub (verified)";
           ghLink.title = "Creates a prefilled GitHub issue to record a verified Like (legacy ledger label: endorsement) for this campaign's canonical ID. Counted as a unique GitHub user (deduped). $0, auditable.";
           ghLink.addEventListener("click", (ev) => ev.stopPropagation());
@@ -2446,7 +2529,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
             b.textContent = label;
             b.disabled = !!disabled;
             b.className = active
-              ? "px-3 py-1.5 rounded-lg text-xs font-bold bg-purple-700 text-white hc-btn"
+              ? "px-3 py-1.5 rounded-lg text-xs font-bold bg-gradient-to-r from-violet-600 to-purple-600 text-white hc-btn"
               : "px-3 py-1.5 rounded-lg text-xs font-medium bg-black hover:bg-zinc-800 text-zinc-300 border border-zinc-800 transition disabled:opacity-40 disabled:cursor-not-allowed";
             b.setAttribute("aria-label", typeof label === "string" ? label : "Page");
             if (!disabled) b.addEventListener("click", () => { state.page = target; renderProposalsGrid(); const f = document.getElementById("proposalsFrame"); if (f) f.scrollIntoView({behavior:"smooth", block:"start"}); });
@@ -2876,8 +2959,8 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
       tabButtons.forEach((btn) => {
         btn.addEventListener("click", () => {
           const target = btn.getAttribute("data-tab");
-          tabButtons.forEach((b) => { b.className = "nav-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-zinc-300 hover:text-white transition"; });
-          btn.className = "nav-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-purple-700 text-white transition hc-btn";
+          tabButtons.forEach((b) => b.classList.remove("nav-tab-active"));
+          btn.classList.add("nav-tab-active");
           tabPanels.forEach((panel) => panel.classList.add("hidden"));
           const activePanel = document.getElementById(`tab-${target}`);
           if (activePanel) activePanel.classList.remove("hidden");
@@ -3069,7 +3152,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
       document.getElementById("toggleSimpleBtn").addEventListener("click", (e) => {
         state.plainLanguageMode = !state.plainLanguageMode;
         e.currentTarget.setAttribute("aria-pressed", String(state.plainLanguageMode));
-        e.currentTarget.classList.toggle("bg-pink-300/20", state.plainLanguageMode);
+        e.currentTarget.classList.toggle("bg-rose-300/20", state.plainLanguageMode);
         e.currentTarget.classList.toggle("border-pink-300/60", state.plainLanguageMode);
         e.currentTarget.classList.toggle("text-pink-100", state.plainLanguageMode);
         e.currentTarget.classList.toggle("shadow-[0_0_14px_rgba(249,168,212,0.55)]", state.plainLanguageMode);

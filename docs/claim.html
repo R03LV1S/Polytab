@@ -5,38 +5,68 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Claim Your Page — Polytab</title>
   <meta name="description" content="How organizations and creators claim a Polytab page and unlock direct support. Org claims require registry + domain verification; Creator Causes require TikTok ownership verification + Base payout wallet. Polytab does not hold funds in normal direct-to-wallet flows (see Terms for limited stewardship disclosure)." />
-  <meta name="theme-color" content="#000000" />
+  <meta name="theme-color" content="#05070d" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="icon" type="image/jpeg" href="./favicon.jpg" />
   <link rel="apple-touch-icon" href="./favicon.jpg" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    body { background:#050505; color:#e4e4e7; }
-    .card { background: rgba(24,24,27,.6); border:1px solid #27272a; border-radius: 1rem; }
-    .prose h2 { color:#fff; font-size:1.125rem; font-weight:700; margin-top:1.75rem; margin-bottom:.5rem; }
+    /* Polytab "Obsidian" design layer (2026-12-17) - visual only, mirrors index.html */
+    :root {
+      --pt-bg: #05070d;
+      --pt-surface-hi: rgba(21, 26, 41, 0.62);
+      --pt-surface-lo: rgba(10, 13, 22, 0.82);
+      --pt-border: rgba(148, 163, 184, 0.10);
+      --pt-border-hi: rgba(167, 139, 250, 0.30);
+    }
+    html { color-scheme: dark; }
+    body {
+      background-color: var(--pt-bg);
+      background-image:
+        radial-gradient(1100px 520px at 12% -10%, rgba(124, 58, 237, 0.13), transparent 60%),
+        radial-gradient(900px 420px at 88% -15%, rgba(56, 189, 248, 0.06), transparent 55%);
+      background-repeat: no-repeat;
+      color:#e4e4e7;
+    }
+    @media (pointer: fine) { body { background-attachment: fixed; } }
+    * { scrollbar-width: thin; scrollbar-color: rgba(148, 163, 184, 0.25) transparent; }
+    *::-webkit-scrollbar { width: 10px; height: 10px; }
+    *::-webkit-scrollbar-track { background: transparent; }
+    *::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.22); border-radius: 8px; border: 2px solid transparent; background-clip: content-box; }
+    *::-webkit-scrollbar-thumb:hover { background-color: rgba(167, 139, 250, 0.40); }
+    ::selection { background: rgba(139, 92, 246, 0.35); }
+    *:focus-visible { outline: 3px solid #a78bfa !important; outline-offset: 2px !important; }
+    .card {
+      background: linear-gradient(180deg, var(--pt-surface-hi), var(--pt-surface-lo));
+      border:1px solid var(--pt-border);
+      border-radius: 1rem;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.04), 0 10px 30px -18px rgba(0,0,0,0.65);
+    }
+    .prose h2 { color:#fff; font-size:1.125rem; font-weight:700; margin-top:1.75rem; margin-bottom:.5rem; letter-spacing:-0.01em; }
     .prose h3 { color:#fff; font-size:1rem; font-weight:600; margin-top:1rem; margin-bottom:.25rem; }
     .prose p, .prose li { color:#d4d4d8; line-height:1.7; font-size:.925rem; }
     .prose ul { list-style: disc; padding-left:1.25rem; margin:.5rem 0; }
     .prose ol { list-style: decimal; padding-left:1.25rem; margin:.5rem 0; }
-    .prose a { color:#facc15; text-decoration: underline; text-underline-offset: 2px; }
+    .prose a { color:#c4b5fd; text-decoration: underline; text-underline-offset: 2px; }
+    .prose a:hover { color:#ddd6fe; }
     .prose strong { color:#fff; }
-    .prose hr { border-color:#27272a; margin:1.5rem 0; }
+    .prose hr { border-color:var(--pt-border); margin:1.5rem 0; }
     .prose code { color:#fde68a; background:rgba(39,39,42,.6); border:1px solid #3f3f46; border-radius:.375rem; padding:.05rem .35rem; font-size:.85em; }
     .howto-step { display:flex; gap:.75rem; align-items:flex-start; }
-    .howto-num { flex:0 0 auto; width:1.75rem; height:1.75rem; border-radius:9999px; background:#92400e; color:#fef3c7; font-weight:700; font-size:.8rem; display:flex; align-items:center; justify-content:center; margin-top:.1rem; }
+    .howto-num { flex:0 0 auto; width:1.75rem; height:1.75rem; border-radius:9999px; background:linear-gradient(135deg,#7c3aed,#8b5cf6); color:#fff; font-weight:700; font-size:.8rem; display:flex; align-items:center; justify-content:center; margin-top:.1rem; box-shadow:0 4px 12px -4px rgba(124,58,237,0.5); }
     .callout { background: rgba(254,240,138,.06); border:1px solid rgba(250,204,21,.35); border-radius:.75rem; padding:.75rem 1rem; }
   </style>
 </head>
 <body class="min-h-screen">
-  <header class="border-b border-zinc-800/80 bg-black/90 backdrop-blur sticky top-0 z-30">
+  <header class="border-b border-white/5 bg-[#05070d]/85 backdrop-blur-xl sticky top-0 z-30">
     <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
       <a href="./index.html" class="flex items-center gap-2">
         <img src="./logo.svg" alt="Polytab" class="w-8 h-8 rounded-lg" onerror="this.src='./logo.jpg'" />
         <span class="text-lg font-black tracking-tight text-white">POLY<span class="text-yellow-400">TAB</span></span>
       </a>
       <nav class="flex items-center gap-2 text-xs">
-        <a href="./index.html" class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-zinc-200 hover:text-white">&larr; Back to Browse Projects</a>
+        <a href="./index.html" class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-zinc-200 hover:text-white hover:bg-white/10">&larr; Back to Browse Projects</a>
       </nav>
     </div>
   </header>
@@ -133,7 +163,7 @@
     </article>
   </main>
 
-  <footer class="border-t border-zinc-800/80 mt-8 text-xs text-zinc-400">
+  <footer class="border-t border-white/5 mt-8 text-xs text-zinc-400">
     <div class="max-w-4xl mx-auto px-4 py-6 flex flex-col gap-4 items-center text-center">
       <p class="text-[11px] leading-relaxed text-zinc-500 w-full text-center">
         Disclaimer: Polytab is static open-source interface software hosted on GitHub Pages and Cloudflare Edge. Polytab is a non-custodial directory/routing tool &mdash; not a charity, fundraiser, broker, payment processor, bank, or insurer. In normal flows contributions/support/tips route directly to the listed wallet; Polytab does not take custody, control, or disbursement authority over funds except limited, explicitly disclosed stewardship custody-for-delivery described in Terms. Unverified pages are locked and unpromoted; verification (registry + domain for orgs; social verification + proof for creator causes) unlocks direct-to-wallet settlement. Contributions are not tax-deductible unless a verified nonprofit explicitly states so. Micro-transactions settle on Base/Polygon and are generally non-refundable; see Terms.
