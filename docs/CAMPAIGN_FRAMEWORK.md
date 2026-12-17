@@ -72,7 +72,7 @@ Polytab supports two campaign funding modes:
 
 The $5,000 threshold → countdown → YES/NO distribution mechanic applies to **every category EXCEPT charities** (charity/creator campaigns remain open-ended direct funding, no threshold mechanic). The mechanic is live today in the legislative/policy-vote domain (`scripts/generate-vote-template.js`).
 
-⚠ Discrepancy flagged to owner: owner phrased the countdown as "30-day"; the implemented + README mechanic is **60-day**. Implementation unchanged pending owner confirmation.
+✅ Resolved (owner, 2026-12-17): the countdown is **60-day** — "all campaigns expire after 60-day countdown (minus charities)". Implementation already matches; no change needed.
 
 ⚠ Structural risk flagged (from owner's own gaming example): YES needs ≥60% while NO captures the pot at YES<60% — low turnout or a coordinated NO bloc (e.g., a fire department wanting the "essential services" pot) redirects funds. Symmetric-threshold fix proposed; owner decision pending (see AGENT_HANDOFF.md gap register #1 + docs/RFC-5PCT-CAP.md decision record).
 

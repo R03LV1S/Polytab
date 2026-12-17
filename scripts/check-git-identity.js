@@ -58,9 +58,13 @@ async function main() {
     add("G1", "FAIL", `repo-local git identity does NOT map to R03LV1S: ${localName || "(no name)"} <${localEmail || "(no email)"}> - commits would be mis-attributed`);
   }
 
-  // G2: remote owner path
+  // G2: remote owner path.
+  // Regex accepts BOTH url shapes: tokenless (https://github.com/Owner/Repo.git - the
+  // canonical form since 2026-12-17) and token-embedded (https://tok@github.com/...).
+  // The old @-required regex failed closed on the tokenless form - caught live the day
+  // the token was stripped, exactly as designed.
   const url = git("remote", "get-url", "origin").out;
-  const m = url.match(/@github\.com[:/]([^/]+)\/([^/.]+?)(?:\.git)?$/i);
+  const m = url.match(/github\.com[:/]([^/]+)\/([^/.]+?)(?:\.git)?\/?$/i);
   if (!m) {
     add("G2", "FAIL", `cannot parse owner/repo from remote URL`);
   } else if (m[1].toLowerCase() === EXPECTED_OWNER.toLowerCase() && m[2].toLowerCase() === EXPECTED_REPO.toLowerCase()) {
