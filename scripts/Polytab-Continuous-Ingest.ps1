@@ -200,7 +200,13 @@ while ($true) {
     $env:GH_TOKEN=$null; $env:GITHUB_TOKEN=$null
     gh auth switch -u R03LV1S 2>&1 | Out-Null
 
-    if (-not (Sync-RepoSafe)) {
+    # Identity/credential pre-flight (INV-IDENTITY-01): fail closed BEFORE any ingest/commit/push.
+    & node scripts/check-git-identity.js 2>&1 | ForEach-Object { Write-Host $_ }
+    $guardOk = ($LASTEXITCODE -eq 0)
+
+    if (-not $guardOk) {
+      Log "Identity guard FAILED; skipping cycle (no ingest, no commit, no push). Diagnose: node scripts/check-git-identity.js"
+    } elseif (-not (Sync-RepoSafe)) {
       # Do not ingest/commit/push from a conflicted or out-of-sync state
     } elseif (-not (Test-GitCleanState)) {
       Log "Repository not in clean state; skipping cycle."

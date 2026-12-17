@@ -18,6 +18,12 @@ Welcome to Polytab. This repository is governed by the Verified Charity Ingestio
    - Run temporary test scripts and inspections locally in `scratch/` or `X:\scratch\` using Node.js, PowerShell, or CMD. Zero cloud LLM inference for data transforms.
 3. **Lean Communication**: Keep responses concise, structured, machine-readable, and focused strictly on concrete code, commands, schemas, and test results.
 
+## Identity & Credential Governance (INV-IDENTITY-01)
+1. **Repo-local identity pin**: this repo's git identity is pinned repo-local (`Mr. X <272563763+R03LV1S@users.noreply.github.com>`). The machine's global git identity is intentionally EMPTY — never set a global identity that sibling project repos (GRA, Monolith) would inherit or inherit from.
+2. **Pre-flight guard, fail closed**: run `node scripts/check-git-identity.js` before ANY commit or push in this repo. It verifies (G1) repo-local identity maps to R03LV1S, (G2) remote owner path is `R03LV1S/Polytab`, (G3) the effective push credential belongs to R03LV1S (embedded-remote-token owner verified via API, or the active `gh` account once the URL is tokenless), (G4/G5) rotation + account-drift warnings. Exit 1 = do NOT commit/push. The versioned orchestrator runs it automatically at cycle start and skips the cycle on failure.
+3. **Active-account drift is expected; never assume**: this machine hosts PolyTab (R03LV1S), GRA (GlobalRestitutionAlliance), and Monolith (MonolithBeta); sessions switch the global `gh auth` active account under each other. Every project's scripts pin their own auth per-invocation; this guard verifies at point-of-use. Agents finishing work in OTHER repos must leave PolyTab's state no worse than they found it.
+4. **No embedded tokens in remotes (transition state)**: remote URLs must not contain `ghp_`/`gho_` tokens. The current embedded PAT is pending owner rotation (AGENT_HANDOFF.md → Security action items). The guard WARNs while embedded; after rotation it enforces a tokenless remote + active-account verification (fail closed).
+
 ## Data & Architecture Invariants (INV-DATA-01 through INV-DATA-04)
 1. **Honest-Zero Always (INV-DATA-01)**: `fundedUSD = 0`, `votesCount = 0` in every feed, market, and queue item until real on-chain votes exist. Never estimate, seed, or fabricate numbers. Odds and volume remain `0` or `null`.
 2. **Zero Coordinates Ever (INV-DATA-02)**: Never record or output `lat`, `lng`, or `georss:point` near private individuals or residences. Radar/queue items keep `lat: null`, `lng: null` and store public place-name strings only.

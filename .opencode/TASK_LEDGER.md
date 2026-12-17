@@ -63,3 +63,11 @@ Owner/lead: PolyTab SME session. Mandate: "proceed with your recommendations/pla
 - [x] EXTRA: 95 new orgs ingested from live APIs during stub-honesty verification run (32,250 total); worktree stale-lock diagnosed+removed; 75002 normalized (was missing 9 honest-zero fields)
 - [x] SECURITY ESCALATION: GitHub PAT embedded in .git/config remote URL (local-only exposure, not in history) — owner must rotate; gh active account is GRA (PolyTab pushes need R03LV1S)
 - FINAL GATE: verify-integrity PASS (0/0, 551ms) | 50/50 tests | origin/main coord fix verified live
+
+## INV-IDENTITY-01 addendum (owner directive: "before anything is committed the account should always be checked first")
+- [x] scripts/check-git-identity.js: 5-check fail-closed guard (G1 repo-local identity -> G2 remote owner path -> G3 effective push-credential owner [embedded-token owner verified via GH_TOKEN gh API call, since node-fetch to api.github.com is network-unreachable from this machine] -> G4 embedded-token WARN -> G5 gh active-account drift WARN). --json available.
+- [x] Wired into versioned orchestrator at cycle start: guard FAIL = cycle skipped (no ingest/commit/push).
+- [x] AGENTS.md: new § INV-IDENTITY-01 (repo-local pin, pre-flight guard mandatory before ANY commit/push, account-drift rule, no-embedded-tokens transition).
+- [x] Observed drift evidence: gh active account flipped R03LV1S <-> GlobalRestitutionAlliance within one hour on 2026-12-17 (multi-session machine) - guard verifies at point-of-use, never assumes.
+- [x] Guard live-run: PASS (0 fails, 1 warn = PAT rotation reminder). Embedded token owner verified = R03LV1S. Repo-local identity already pinned (Mr. X <272563763+R03LV1S@...>); global git identity empty (no fallback contamination vector).
+- [ ] OWNER: rotate embedded PAT + move remote tokenless (guard escalates G3 to hard-FAIL on revoked token, enforces active-account check once tokenless)
