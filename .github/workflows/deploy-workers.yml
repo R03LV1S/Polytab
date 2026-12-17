@@ -34,33 +34,51 @@ jobs:
         with:
           node-version: 20
 
-      - name: Secrets not configured — skipping (no-op)
+      - name: Secrets not configured - skipping (no-op)
         if: env.CLOUDFLARE_API_TOKEN == ''
         run: echo "CLOUDFLARE_API_TOKEN is not set. Add it (Workers Scripts:Edit) plus CLOUDFLARE_ACCOUNT_ID to enable automatic worker deploys."
 
-      - name: Deploy event-radar
+      # Task 5 hardening (2026-12-17): auth preflight. Observed failure mode: secrets EXIST
+      # but the token lacks Workers Scripts:Edit -> every deploy step fails (auth error 10000)
+      # -> red runs that look like broken CI but are really a permissions problem. This step
+      # verifies wrangler can actually authenticate; on failure it emits a prominent warning
+      # annotation and deploys are SKIPPED (job stays green-with-signal, nothing deploys).
+      - name: Cloudflare auth preflight
         if: env.CLOUDFLARE_API_TOKEN != ''
+        id: cf_preflight
+        working-directory: workers
+        run: |
+          if npx --yes wrangler@3 whoami > /dev/null 2>&1; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+            echo "Cloudflare auth OK - deploys enabled."
+          else
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            echo "::warning title=Cloudflare auth preflight FAILED::CLOUDFLARE_API_TOKEN is set but wrangler cannot authenticate (known failure 2026-12-17: Authentication error code 10000 - token lacks Workers Scripts:Edit or targets the wrong account). Worker deploys SKIPPED - nothing deployed. OWNER ACTION: fix the token permissions (Workers Scripts:Edit + correct account) or remove the secret to restore clean no-op behavior."
+          fi
+
+      - name: Deploy event-radar
+        if: env.CLOUDFLARE_API_TOKEN != '' && steps.cf_preflight.outputs.ok == 'true'
         working-directory: workers
         run: npx --yes wrangler@3 deploy --config wrangler.event-radar.toml
 
       - name: Deploy org-discovery
-        if: env.CLOUDFLARE_API_TOKEN != ''
+        if: env.CLOUDFLARE_API_TOKEN != '' && steps.cf_preflight.outputs.ok == 'true'
         working-directory: workers
         run: npx --yes wrangler@3 deploy --config wrangler.org-discovery.toml
 
       - name: Deploy market-oracle
-        if: env.CLOUDFLARE_API_TOKEN != ''
+        if: env.CLOUDFLARE_API_TOKEN != '' && steps.cf_preflight.outputs.ok == 'true'
         working-directory: workers
         run: npx --yes wrangler@3 deploy --config wrangler.market-oracle.toml
 
       - name: Deploy endorsement-ledger (requires D1 + secrets configured)
-        if: env.CLOUDFLARE_API_TOKEN != ''
+        if: env.CLOUDFLARE_API_TOKEN != '' && steps.cf_preflight.outputs.ok == 'true'
         id: deploy_ledger
         continue-on-error: true
         working-directory: workers
         run: npx --yes wrangler@3 deploy --config wrangler.endorsement-ledger.toml
 
       - name: Report endorsement-ledger deploy status
-        if: env.CLOUDFLARE_API_TOKEN != '' && steps.deploy_ledger.outcome == 'failure'
+        if: env.CLOUDFLARE_API_TOKEN != '' && steps.cf_preflight.outputs.ok == 'true' && steps.deploy_ledger.outcome == 'failure'
         run: |
           echo "::warning title=Endorsement Ledger Deploy Failed::Wrangler failed to deploy endorsement-ledger. Ensure your Cloudflare API Token has 'Workers Scripts:Edit' and 'D1:Edit' permissions, and that D1 database 'polytab-endorsement-ledger' and PEPPER_SECRET secret are bound."
