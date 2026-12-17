@@ -122,12 +122,16 @@ function runAll(opts = {}) {
     info.merkleManifestRecomputed = recomputed;
     info.merkleIndex = index.merkle_root_sha256;
     if (index.merkle_root_sha256 && index.merkle_root_sha256 !== recomputed) fails.push({ id: "S4", msg: `index merkle root != recomputed from manifest shard digests` });
-    // per-shard digest verification (sample all)
+    // per-shard digest verification (sample all).
+    // Line-ending normalization: the manifest hashes the canonical LF content written by
+    // commitShardedDataset; a Windows autocrlf checkout materializes CRLF in the working
+    // tree, which must NOT count as drift (fixed repo-wide via .gitattributes eol=lf on
+    // 2026-12-17; this normalization is defense-in-depth for pre-existing clones).
     let digestBad = 0;
     for (const s of shards) {
       const entry = manifest.shards.find((m) => m.shard === s.rel);
       if (!entry) continue;
-      const actual = sha256(fs.readFileSync(s.file, "utf8"));
+      const actual = sha256(fs.readFileSync(s.file, "utf8").replace(/\r\n/g, "\n"));
       if (actual !== entry.sha256) digestBad++;
     }
     if (digestBad) fails.push({ id: "S4", msg: `${digestBad} shard file(s) whose content hash != manifest entry sha256` });

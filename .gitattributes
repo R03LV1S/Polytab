@@ -1,0 +1,6 @@
+# 2026-12-17 (integrity remediation): byte-stable data files.
+# Shard sha256 digests are recorded in docs/data/orgs/manifest.json and verified by
+# scripts/verify-integrity.js (S4). Windows autocrlf checkout conversion (CRLF) would
+# break hash verification, so all text files are forced to LF in the working tree.
+# Binaries are auto-detected and pass through untouched.
+* text=auto eol=lf
