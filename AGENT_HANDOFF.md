@@ -115,6 +115,39 @@ curl -s -o /dev/null -w "%{http_code}\n" https://r03lv1s.github.io/Polytab/data/
 - `X:\scratch\polytab_root_clutter_20261217_065750\` — root scratch_*/enhance_*/apply_* files (restore.ps1 inside)
 
 **Known honest gaps (pending owner review — do not commit blindly):**
-- Uncommitted prior-session work left dirty: `scripts/enrich-charity-links.js`, `workers/endorsement-ledger*`, `docs/index.html`, `docs/project.html`, `docs/data/shelves/community-and-creator-causes.json`.
-- Feed items (32,750 causes) and verified orgs (32,155) are different entities — never conflate these numbers in docs.
-- `scripts/ingest-commonwealth-charities.js`: only its 5 Phase-1 API fetchers (HDX, IATI, ProPublica, OpenCollective, Grants.gov) are real; the 27 keyless registry stubs and 2 MCP stubs return empty by design — docs/comments must not overclaim.
+- ~~Uncommitted prior-session work left dirty: `scripts/enrich-charity-links.js`, `workers/endorsement-ledger*`, `docs/index.html`, `docs/project.html`, `docs/data/shelves/community-and-creator-causes.json`.~~ RESOLVED 2026-12-17 (later): creator trio + enrich committed after review; `workers/*` HELD (see D1 governance conflict below).
+- Feed items (32,750 causes) and verified orgs (32,155) are different entities — never conflate these numbers in docs. (Org count is now 32,250 after the 95-record ingest.)
+- `scripts/ingest-commonwealth-charities.js`: only its 5 Phase-1 API fetchers (HDX, IATI, ProPublica, OpenCollective, Grants.gov) are real; the 27 keyless registry stubs and 2 MCP stubs return empty by design — docs/comments must not overclaim. The script now prints its own wiring state per phase; believe the script, not older docs.
+
+## Phase C backlog — brainstorm/red-team/approve/implement results (2026-12-17, later)
+
+### Completed this session
+- **EMERGENCY privacy fix pushed to LIVE origin (2d98d58)**: origin/main was still publishing 276 fabricated coordinate pairs (756 shelf values + 552 feed values → `georss:point` in the public geoRSS mirror + site map). Nulled at source in an isolated worktree, feeds regenerated (0 geotagged), pushed to origin/main. Verified: origin `global.xml` = 0 georss points. Pages rebuilds on next deploy. Scope was coordinates ONLY.
+- **Killed the stale ungated publisher**: PID 59680 (Desktop `Polytab-Continuous-Ingest.ps1`, running since Dec 16 05:44 with the PRE-gate script) was pushing origin every ~6h from the second clone `X:\PolyTabRepo-rewritten`. Stopped. The clone itself still exists — see "Two lineages".
+- **95 new orgs ingested** from the 5 wired live API sources (drift since 12-15): store = **32,250 orgs / 278 shards**, verifier PASS. New valid country dirs: IS, UM.
+- **ISO gate** in commonwealth ingest: live HDX/IATI still emit deprecated `AN` (Netherlands Antilles) — invalid-code records are now withheld at commit instead of recreating `orgs/AN/`. First offender (NIMD, `IATI:SV-NIT-9498-180400-101-7`) quarantined at `X:\scratch\polytab_an_recreation_20261217_072828` (owner note: NIMD is NL-based per nimd.nl; re-add manually as NL if desired).
+- **Stub honesty**: ingest prints per-phase wiring state (Phase 1: 5 wired / 4 key-required / 1 skipped; Phase 2: 0/27; Phase 3: 0/3); "7.9M+ nonprofits" / "1.8M+" overclaims removed from source descriptions.
+- **stage/ quarantined** (80 shadow files from a Nov 10-13 UI-patcher session; no live references; canonical copies exist) → `X:\scratch\polytab_stage_quarantine_20261217_072546`.
+- **Creator-profiles feature committed** (c33b353): creator edit panel (project.html) + `/api/creator-profiles.json` overlay wiring (index.html, degrades gracefully without the worker) + second creator cause 75002 normalized to full honest-zero shape (it was missing 9 fields incl. fundedUSD/votesCount).
+- **Enrich rework committed** (d3ce66e): ProPublica-based website/social enrichment (free, no key).
+
+### TWO LINEAGES — reconcile before ANY further push from X:\PolyTab
+- **origin/main (LIVE)**: fed by second clone `X:\PolyTabRepo-rewritten` (loop killed; clone + ungated scripts remain, relaunchable) + 10 scheduled GitHub Actions workflows (`polytab-bot`/`github-actions[bot]`; free-tier/$0-compliant but ungated). As of this session: ~24,176 orgs, STILL HAS the us-state-charities-v1 leak + manifest drift + a smaller org set (no Nov-23 US-state BMF expansion).
+- **X:\PolyTab main (this clone)**: repaired + gated (32,250 orgs, verifier PASS, integrity-gated orchestrator), but diverged from origin's pipeline activity (merge-base c1e857b, Nov 22; origin had 295+ commits of its own).
+- **Reconciliation options (OWNER DECISION)**: (a) merge/rebase local onto origin, resolve docs/data conflicts taking the verified-gated state, re-run verify-integrity + migration on the merged tree, then push; (b) adopt local as canonical (force-push — destroys origin's automated history; requires killing the second clone for good + Actions decisions); (c) port verifier/migration/gates into the live clone and reconcile there. Recommended: (a) or (c) with owner sign-off. **Never force-push without explicit owner approval.**
+- **Until reconciled: do NOT push X:\PolyTab main, and do NOT run scripts/Polytab-Continuous-Ingest.ps1 against origin** (it pushes).
+
+### Security action items (OWNER)
+- **Rotate the GitHub PAT embedded in `X:\PolyTab\.git\config`'s remote URL** (`ghp_…`). Verified NOT in git history — local-disk exposure only. After rotation: set remote to token-less `https://github.com/R03LV1S/Polytab.git` and re-auth via `gh` (note: `gh auth` active account is currently GlobalRestitutionAlliance; PolyTab pushes need R03LV1S).
+- **Decide the canonical repo** and retire or gate the second clone (`X:\PolyTabRepo-rewritten`).
+
+### Governance conflict — workers D1 (pending diff HELD uncommitted)
+- AGENTS.md says "no D1/R2/paid workers" ($0 free tier only), yet the COMMITTED `wrangler.endorsement-ledger.toml` already uses `[[d1_databases]]` (binding DB), and the pending diff adds `creator_profiles` migration SQL + ledger JS endpoints. Held until owner decides: (i) amend AGENTS.md to allow D1 free tier, or (ii) redesign without D1. Pages code degrades gracefully without the worker endpoint, so shipping pages first is safe.
+
+### Taxonomy skew — diagnosis (deliberately NO bulk changes)
+- civic-tech = 24,428 items (75%) because `promote-verified-orgs-to-shelf.js` promotes every verified org as a shelf "cause": `detectCategory()` defaults all unmatched to 'Civic Tech' (L34) with boilerplate plainSummary (L121). Shelves are DERIVED from feed.json categories (`build-shelf-shards.js`); feed.json `_polytab.category` is the source of truth.
+- Creator-causes: 2 real self-serve TikTok claims (75001/75002) — the pipeline works; `requires501c:false` per owner rule. Nothing seeded/fabricated.
+- Owner options: (a) accept skew (org-promotion is by design); (b) separate stratum — give org-promoted items their own category/shelf (e.g., "Verified Organizations") and re-shard; (c) smarter classification — NOT recommended (keyword guesses over 24K items = fabrication-adjacent without ground truth).
+
+### Scheduling reality
+- No scheduled task exists on this machine for the orchestrator. The "6-hour cycle" only ever materialized via the (now-killed) Desktop loop process + GitHub Actions. The versioned orchestrator documents scheduling as owner opt-in. Recommendation: keep manual/on-demand until lineages reconcile; then decide task registration WITH the integrity gate (already built in).

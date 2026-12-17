@@ -47,7 +47,19 @@ Owner/lead: PolyTab SME session. Mandate: "proceed with your recommendations/pla
 - FINAL STATE: 50/50 tests green; verify-integrity PASS (0/0, ~560ms); 32,155 orgs / 276 shards / all layers coherent; dirty set = 7 pending-review prior-session files only
 
 ## Pending owner review (NOT committed)
-- scripts/enrich-charity-links.js (+323/-...), workers/endorsement-ledger* (+131), docs/index.html (+41), docs/project.html (+142), docs/data/shelves/community-and-creator-causes.json (+77) — prior-session in-flight work, provenance unverified this session
-- Scheduled-task registration for continuous ingest (deliberately not auto-registered)
-- stage/ dir (80 shadow-copy files) — merge-or-quarantine decision pending; now gitignored
-- Phase-2/3 stub sources in ingest-commonwealth-charities.js (27 keyless + 2 MCP placeholders)
+- ~~scripts/enrich-charity-links.js, docs/index.html, docs/project.html, community shelf~~ RESOLVED: committed d3ce66e + c33b353 after review
+- workers/endorsement-ledger* (+ migration SQL) — HELD: AGENTS.md "no D1" vs committed wrangler D1 binding = governance conflict; owner decision required
+- Scheduled-task registration (deliberately not registered; manual/on-demand documented)
+- ~~stage/ dir~~ RESOLVED: quarantined -> X:\scratch\polytab_stage_quarantine_20261217_072546
+- ~~Phase-2/3 stub sources~~ RESOLVED (honesty): wiring state printed per phase; overclaims removed; wiring real fetchers remains future work
+
+## Phase C batch (2026-12-17, later) — brainstorm/analyze/red-team/approve/implement
+- [x] Item 1 (7 pending files): reviewed -> committed creator trio (c33b353) + enrich (d3ce66e); workers/* HELD (D1 governance conflict, escalated)
+- [x] Item 2 (push): RED-TEAMMED -> full push HELD (two diverged lineages: origin live-but-ungated+drifted vs local repaired-but-stale). SURGICAL EXCEPTION: emergency coord fix pushed to origin/main (2d98d58, verified 0 georss). Reconciliation plan documented in AGENT_HANDOFF.md; owner decision required (merge vs canonical-swap vs port-to-live-clone). NEVER force-push without owner approval.
+- [x] Item 3 (taxonomy): diagnosed (promote script detectCategory default 'Civic Tech' L34 + boilerplate L121; shelves derived from feed.json). NO bulk changes (red team: bulk reclassification of 24K items = fabrication-adjacent). Owner options documented (accept / separate stratum / smart-classify-not-recommended).
+- [x] Item 4 (stage/): no live references verified -> whole dir quarantined (80 files, restore.ps1 + manifest).
+- [x] Item 5 (scheduling): killed stale ungated loop PID 59680 (Desktop PS1, running since Dec 16, publishing origin from second clone X:\PolyTabRepo-rewritten). Claim dropped; orchestrator documents owner opt-in scheduling. Second clone + 10 ungated Actions workflows flagged for owner decision.
+- [x] Item 6 (stubs): wiring state now printed per phase (5 wired / 0-27 / 0-3); "7.9M+"/"1.8M+" overclaims removed; ISO gate added (live sources emit deprecated AN); NIMD/AN record quarantined w/ owner note.
+- [x] EXTRA: 95 new orgs ingested from live APIs during stub-honesty verification run (32,250 total); worktree stale-lock diagnosed+removed; 75002 normalized (was missing 9 honest-zero fields)
+- [x] SECURITY ESCALATION: GitHub PAT embedded in .git/config remote URL (local-only exposure, not in history) — owner must rotate; gh active account is GRA (PolyTab pushes need R03LV1S)
+- FINAL GATE: verify-integrity PASS (0/0, 551ms) | 50/50 tests | origin/main coord fix verified live
