@@ -6,9 +6,12 @@
 #   `wrangler secret put TURNSTILE_SECRET_KEY --config wrangler.like-guard.toml`
 #   or the Cloudflare API. NEVER commit it. Widget sitekey is public and is
 #   embedded in the site pages as POLYTAB_TURNSTILE_SITEKEY.)
-# Strict mode: uncomment REQUIRE_TURNSTILE = "1" to require a valid Turnstile
-#   token on every like (403 otherwise; needs the secret above). Unset/other =
-#   soft mode: token verified when present, tokenless passes under cooldown.
+# Strict mode: REQUIRE_TURNSTILE = "1" requires a valid Turnstile token on every
+#   like (403 otherwise; needs the secret above). Unset/other = soft mode: token
+#   verified when present, tokenless passes under cooldown.
+# STRICT ENABLED 2026-12-17 (owner: "ok proceed" on Turnstile rung) after soft-mode
+#   live verification (tokenless 200 / garbage-token 403). Rollback: set back to
+#   "0" (or remove the line) and push - one-line revert to soft mode.
 
 name = "polytab-like-guard"
 main = "like-guard.js"
@@ -17,3 +20,4 @@ compatibility_date = "2026-11-01"
 [vars]
 ALLOWED_ORIGINS = "https://polytab.store,https://r03lv1s.github.io,http://localhost:3000"
 COOLDOWN_SECONDS = "86400"
+REQUIRE_TURNSTILE = "1"
