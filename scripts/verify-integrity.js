@@ -144,6 +144,7 @@ function runAll(opts = {}) {
 
   // S6 honest-zero (feed.json + shelves)
   const feed = fs.existsSync(FEED_FILE) ? readJson(FEED_FILE) : null;
+  if (!feed) fails.push({ id: "S7", msg: "docs/feed.json MISSING - the published shelf document must exist" });
   const shelfFiles = fs.existsSync(SHELVES_DIR) ? fs.readdirSync(SHELVES_DIR).filter((f) => f.endsWith(".json")).map((f) => path.join(SHELVES_DIR, f)) : [];
   const shelves = shelfFiles.map((f) => ({ f, data: readJson(f) }));
   let zeroViolations = 0; const zeroSamples = [];
@@ -174,7 +175,13 @@ function runAll(opts = {}) {
   };
   if (feed) scanCoords(feed.items, "feed.json");
   for (const s of shelves) scanCoords(s.data.items, path.basename(s.f));
+  // Hardened 2026-12-17 (post-mortem): missing published feeds are a FAIL, not a crash.
+  const missingFeeds = XML_FEEDS.filter((f) => !fs.existsSync(f));
+  if (missingFeeds.length) {
+    fails.push({ id: "S7", msg: `published XML feed(s) MISSING (regenerate: node scripts/generate-feeds.js): ${missingFeeds.map((f) => path.basename(f)).join(", ")}` });
+  }
   for (const xf of XML_FEEDS) {
+    if (!fs.existsSync(xf)) continue;
     const raw = fs.readFileSync(xf, "utf8");
     const gp = (raw.match(/georss:point/g) || []).length;
     if (gp) { coordViolations += gp; if (coordSamples.length < 8) coordSamples.push(`${path.basename(xf)}: ${gp} georss:point`); }

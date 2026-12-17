@@ -71,3 +71,16 @@ Owner/lead: PolyTab SME session. Mandate: "proceed with your recommendations/pla
 - [x] Observed drift evidence: gh active account flipped R03LV1S <-> GlobalRestitutionAlliance within one hour on 2026-12-17 (multi-session machine) - guard verifies at point-of-use, never assumes.
 - [x] Guard live-run: PASS (0 fails, 1 warn = PAT rotation reminder). Embedded token owner verified = R03LV1S. Repo-local identity already pinned (Mr. X <272563763+R03LV1S@...>); global git identity empty (no fallback contamination vector).
 - [x] OWNER DECISION (2026-12-17): PAT rotation DECLINED - embedded PAT retained (other agents/sessions on this machine need it). Risk accepted: local-disk exposure only (verified never in git history). G4 downgraded to informational PASS (standing decision, no nagging); G3 remains the permanent compensating control (token owner re-verified every run; revocation/replacement = fail closed, all publishes blocked until re-auth). DO NOT rotate/replace without explicit owner sign-off - codified in AGENTS.md INV-IDENTITY-01 #4 + AGENT_HANDOFF.md.
+
+## Phase D — lineage reconciliation (owner: "proceed with your recommendations")
+- [x] Decision 2 (workers/D1): lead decision under owner delegation - AGENTS.md amended to bless D1/R2 within $0 free-tier limits; held workers/* committed (825b46f); worker remains UNDEPLOYED (separate future decision)
+- [x] Format-collision fix: build-verified-orgs.js -> propublica-master-list.json; enrich repointed; integrity gate added to 3 data workflows (1b26db1)
+- [x] Merge 1 (237ca8b): origin/main (295 commits) merged; 6 conflicts resolved to verified state; orgs+index forced to pre-merge verified state
+- [x] CRLF bug found by gate on merged tree: autocrlf checkout broke S4 on all 278 shards -> .gitattributes eol=lf + verifier LF-normalized hashing (1259a40)
+- [x] Merge 2 (83058d5): absorbed workflow commit a7151e1 (timestamp churn) - RESOLUTION SCRIPT BUG: quoting error misclassified all 7 conflicts, git-rm'd feeds without restoring; orgs/index correctly restored; BROKEN STATE PUSHED (feed.xml + 2 feeds missing on origin ~20 min); verifier crashed; push chain did not gate on verifier - PROCESS FAILURE OWNED
+- [x] Restoration (f98b43e): feeds regenerated from verified feed.json (32,750 items, 0 geotagged); verifier PASS; 50/50 tests; gated push
+- [x] Post-mortem documented in AGENT_HANDOFF.md (3 lessons codified)
+- [x] Second clone retired: X:\PolyTabRepo-rewritten (no unpushed commits, zero dirty - verified) -> X:\scratch\polytab_second_clone_retired_20261217_082310 (314MB, README/restore/manifest)
+- [x] Origin verified: head f98b43e, feed.xml present, global.xml georss = 0
+- [ ] FOLLOW-UPS (documented, not done): wire --promote (tested behavior change); gate remaining 7 workflows (their domains need invariants first); verifier XML-scan should FAIL-not-crash on missing files; taxonomy stratum decision; NIMD re-add decision
+- FINAL GATE (pre-push, both pushes): guard exit 0 | verifier PASS (0/0) | 50/50 tests
