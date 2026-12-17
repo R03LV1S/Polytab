@@ -47,16 +47,27 @@ test("itemDescription: mirrors feed.json metrics exactly (no fabricated numbers)
   }
 });
 
-test("generate: writes all three feeds with expected item counts", () => {
-  gen.main();
-  const geoCount = shelf.items.filter((i) => { const m = i._polytab || {}; return m.lat != null && m.lng != null && Number.isFinite(Number(m.lat)) && Number.isFinite(Number(m.lng)); }).length;
-  for (const name of ["feed.xml", "feeds/global.xml", "feeds/audio.xml"]) {
-    const xml = readUtf8NoBom(name);
-    assert.ok(xml.startsWith('<?xml version="1.0" encoding="UTF-8"?>'), name + " declaration");
-    assert.ok(xml.trim().endsWith("</rss>"), name + " closing tag");
-    const items = (xml.match(/<item>/g) || []).length;
-    const expected = name === "feeds/global.xml" ? geoCount : shelf.items.length;
-    assert.strictEqual(items, expected, name + " item count");
+test("generate: writes all three feeds with expected item counts (temp dir — no workspace side effects)", () => {
+  // Regression 2026-12-17: gen.main() used to rewrite docs/feed.xml + docs/feeds/*.xml
+  // on every test run (lastBuildDate churn dirtying the repo). Tests must not mutate
+  // the workspace they verify; main() now accepts an output-dir override.
+  const os = require("os");
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "polytab-feeds-test-"));
+  try {
+    gen.main(tmp);
+    const geoCount = shelf.items.filter((i) => { const m = i._polytab || {}; return m.lat != null && m.lng != null && Number.isFinite(Number(m.lat)) && Number.isFinite(Number(m.lng)); }).length;
+    for (const name of ["feed.xml", "feeds/global.xml", "feeds/audio.xml"]) {
+      const buf = fs.readFileSync(path.join(tmp, name));
+      assert.ok(!(buf[0] === 0xEF && buf[1] === 0xBB && buf[2] === 0xBF), name + " must not start with a UTF-8 BOM");
+      const xml = buf.toString("utf8");
+      assert.ok(xml.startsWith('<?xml version="1.0" encoding="UTF-8"?>'), name + " declaration");
+      assert.ok(xml.trim().endsWith("</rss>"), name + " closing tag");
+      const items = (xml.match(/<item>/g) || []).length;
+      const expected = name === "feeds/global.xml" ? geoCount : shelf.items.length;
+      assert.strictEqual(items, expected, name + " item count");
+    }
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
   }
 });
 

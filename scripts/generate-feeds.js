@@ -122,7 +122,7 @@ function itemBlock(item, opts) {
   return lines.join("\n");
 }
 
-function main() {
+function main(outDir) {
   const shelf = JSON.parse(fs.readFileSync(SHELF_PATH, "utf8"));
   const items = Array.isArray(shelf.items) ? shelf.items : [];
   if (items.length === 0) throw new Error("feed.json has no items — refusing to publish an empty shelf feed");
@@ -141,7 +141,13 @@ function main() {
     }
   }
 
-  fs.mkdirSync(OUT_DIR, { recursive: true });
+  // Optional output-dir override (tests use a temp dir so running the suite never
+  // dirties the published feeds in docs/). Default behavior is unchanged.
+  const feedsOutDir = outDir ? path.join(outDir, "feeds") : OUT_DIR;
+  const feedOut = outDir ? path.join(outDir, "feed.xml") : OUT_FEED;
+  const globalOut = outDir ? path.join(feedsOutDir, "global.xml") : OUT_GLOBAL;
+  const audioOut = outDir ? path.join(feedsOutDir, "audio.xml") : OUT_AUDIO;
+  fs.mkdirSync(feedsOutDir, { recursive: true });
 
   // 1) Main RSS feed (Projects)
   const feed = channelHeader({
@@ -154,7 +160,7 @@ function main() {
   });
   items.forEach((item) => feed.push(itemBlock(item, { geo: false })));
   feed.push("  </channel>", "</rss>", "");
-  fs.writeFileSync(OUT_FEED, feed.join("\n"), "utf8");
+  fs.writeFileSync(feedOut, feed.join("\n"), "utf8");
 
   // 2) geoRSS mirror — only items with coordinates, rounded to ~1 km
   const geoItems = items.filter((item) => {
@@ -173,7 +179,7 @@ function main() {
   });
   geoItems.forEach((item) => geo.push(itemBlock(item, { geo: true })));
   geo.push("  </channel>", "</rss>", "");
-  fs.writeFileSync(OUT_GLOBAL, geo.join("\n"), "utf8");
+  fs.writeFileSync(globalOut, geo.join("\n"), "utf8");
 
   // 3) Plain-language text feed for screen readers (no placeholder audio)
   const audio = channelHeader({
@@ -187,10 +193,11 @@ function main() {
   });
   items.forEach((item) => audio.push(itemBlock(item, { geo: false })));
   audio.push("  </channel>", "</rss>", "");
-  fs.writeFileSync(OUT_AUDIO, audio.join("\n"), "utf8");
+  fs.writeFileSync(audioOut, audio.join("\n"), "utf8");
 
   console.log("feeds: " + items.length + " shelf items, " + geoItems.length + " geotagged");
-  console.log("wrote docs/feed.xml, docs/feeds/global.xml, docs/feeds/audio.xml");
+  const base = outDir ? outDir.replace(/\\/g, "/") : "docs";
+  console.log("wrote " + base + "/feed.xml, " + base + "/feeds/global.xml, " + base + "/feeds/audio.xml");
   console.log("metrics mirrored from feed.json as-is (honest-zero at launch).");
 }
 
