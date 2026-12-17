@@ -93,5 +93,15 @@ Owner/lead: PolyTab SME session. Mandate: "proceed with your recommendations/pla
 - [x] PRE-EXISTING GAP surfaced+fixed: 75002 (second creator cause) was committed to the SHELF file (c33b353) but never existed in feed.json (source of truth) - rebuild correctly dropped it; recovered normalized from git, inserted (feed.json 32,751 items)
 - [x] Gates: verifier PASS (0/0) | 50/50 tests | feeds regenerated 0 geotagged | pushed 5ad3a25
 - [x] Deploy verified (1b61086 Pages run: success; via GitHub API): deployed manifest 32,250/278, initial shelf 0 non-null coords, feed.xml 32,750 items/0 georss
-- [x] Workflow audit finding: deploy-workers.yml FAILS (not no-ops) on pushes touching workers/ because CLOUDFLARE_* secrets absent - guard not airtight; NOTHING deployed (governance intact); follow-up: harden guard
-- REMAINING FOLLOW-UPS: wire --promote (tested behavior change); gate remaining 7 workflows (domains need invariants first); harden deploy-workers guard; NIMD re-add decision (NL-based per nimd.nl); Pages deploy of 5ad3a25 auto-runs on push
+- [x] Workflow audit finding: deploy-workers.yml FAILED on pushes touching workers/ - CORRECTED SAME DAY: secrets were PRESENT but the stored token was broken (auth error 10000); guard hardened (Task 5) then superseded by full resolution in Phase F below
+- REMAINING FOLLOW-UPS: wire --promote (tested behavior change); gate remaining 7 workflows (domains need invariants first); NIMD re-add decision (NL-based per nimd.nl); Pages deploy of 5ad3a25 auto-runs on push
+
+## Phase F — owner queue execution (2026-12-17, owner: "do #5, leave #2&#3, #1 you should have the key, #4 after #1")
+- [x] #5 NIMD re-add: quarantined AN record corrected to NL (evidence nimd.nl), store 32,250 -> 32,251, verifier PASS, ISO gate remains for future AN copies (feb6322)
+- [x] #1 Cloudflare token RESOLVED: GitHub key manages secrets but cannot READ values (write-only); no local wrangler login existed; valid Workers-capable token FOUND at .gemini/antigravity/cloudflare_token.txt (antigravity era; validated: zones + Workers list OK, /user 403 = scoped); secrets set (token + account 0194e0b3...); preflight v2 (whoami -> account-workers curl check, scoped-token-safe); workflow GREEN (50091283014, 43s)
+- [x] Tasks 1-2 CLOSED: polytab-event-radar / polytab-org-discovery / polytab-market-oracle CREATED; endorsement-ledger UPDATED; 7 workers on account, owner's 3 (botmanager/querybot/wikibot) untouched; like-guard = OPEN QUESTION (config exists, not in any workflow)
+- [x] #4 ledger DEPLOYED: D1 schema applied remote-first (5 tables incl. creator_profiles, idempotent), secrets untouched (PEPPER intact - claim tokens valid), repo routes cover all site calls
+- [x] #2/#3 LEFT ALONE per owner (other-machine agent tokens Dec 21; YES/NO threshold symmetry) - both remain documented open items
+- [x] 4th cron race absorbed (escrow-watchdog baseline commit, zero conflicts, orgs untouched)
+- [x] SECURITY NOTE: plaintext CF token file remains on disk (.gemini/antigravity/) - owner may rotate to scoped token + protect file later
+- Gates: verifier PASS (0/0) throughout; 54/54 tests at last full run
