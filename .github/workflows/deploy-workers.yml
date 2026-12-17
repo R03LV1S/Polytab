@@ -38,22 +38,22 @@ jobs:
         if: env.CLOUDFLARE_API_TOKEN == ''
         run: echo "CLOUDFLARE_API_TOKEN is not set. Add it (Workers Scripts:Edit) plus CLOUDFLARE_ACCOUNT_ID to enable automatic worker deploys."
 
-      # Task 5 hardening (2026-12-17): auth preflight. Observed failure mode: secrets EXIST
-      # but the token lacks Workers Scripts:Edit -> every deploy step fails (auth error 10000)
-      # -> red runs that look like broken CI but are really a permissions problem. This step
-      # verifies wrangler can actually authenticate; on failure it emits a prominent warning
-      # annotation and deploys are SKIPPED (job stays green-with-signal, nothing deploys).
+      # Task 5 hardening (2026-12-17): auth preflight, v2.
+      # v1 used `wrangler whoami` - WRONG for scoped tokens: whoami calls /user, which
+      # scoped deploy tokens often lack (the live token gets 403 on /user yet CAN deploy).
+      # v2 tests the deploy's actual permission class: Workers read on the target account.
+      # On failure: prominent warning annotation + deploys SKIPPED (nothing deploys).
       - name: Cloudflare auth preflight
         if: env.CLOUDFLARE_API_TOKEN != ''
         id: cf_preflight
-        working-directory: workers
         run: |
-          if npx --yes wrangler@3 whoami > /dev/null 2>&1; then
+          code=$(curl -s -o /dev/null -w "%{http_code}" -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/scripts?per_page=1")
+          if [ "$code" = "200" ]; then
             echo "ok=true" >> "$GITHUB_OUTPUT"
-            echo "Cloudflare auth OK - deploys enabled."
+            echo "Cloudflare token valid for Workers on the account - deploys enabled."
           else
             echo "ok=false" >> "$GITHUB_OUTPUT"
-            echo "::warning title=Cloudflare auth preflight FAILED::CLOUDFLARE_API_TOKEN is set but wrangler cannot authenticate (known failure 2026-12-17: Authentication error code 10000 - token lacks Workers Scripts:Edit or targets the wrong account). Worker deploys SKIPPED - nothing deployed. OWNER ACTION: fix the token permissions (Workers Scripts:Edit + correct account) or remove the secret to restore clean no-op behavior."
+            echo "::warning title=Cloudflare preflight FAILED (HTTP $code)::CLOUDFLARE_API_TOKEN cannot read Workers for CLOUDFLARE_ACCOUNT_ID (HTTP $code). Deploys SKIPPED - nothing deployed. OWNER ACTION: set a token with Workers Scripts:Edit for this account and/or fix CLOUDFLARE_ACCOUNT_ID."
           fi
 
       - name: Deploy event-radar
