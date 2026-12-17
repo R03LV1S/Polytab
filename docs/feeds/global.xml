@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:georss="http://www.georss.org/georss">
+  <channel>
+    <title>Polytab — Global Civic Action Map (geoRSS)</title>
+    <link>https://polytab.store/#map</link>
+    <description>geoRSS mirror of the Polytab Projects. 0 of 32750 actions publish organization coordinates, rounded to two decimal places (~1 km, neighborhood-level) to prevent PII/doxing. Organizations without a public location are listed in feed.xml only.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 17 Dec 2026 13:19:58 GMT</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://polytab.store/feeds/global.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>
