@@ -7,6 +7,8 @@
  *   GET  /api/endorsements.json       -> live counts snapshot (by project/provider/total)
  *   GET  /api/creator-claims.json     -> verified creator wallet claims by project_id
  *   POST /api/creator-claim           -> verify claim_token + wallet signature proof, record verified creator wallet
+ *   GET  /api/creator-profiles.json   -> verified creator profile/content overlays by project_id
+ *   POST /api/creator-profile         -> verify claim_token + verified owner, upsert editable creator profile overlay
  *   GET  /auth/start?provider=&project_id= -> begins OAuth (PKCE+state), redirects to provider
  *   GET  /auth/callback?code=&state=   -> verifies identity, records blinded endorsement, issues claim_token, redirects back
  *
@@ -438,7 +440,13 @@ async function handleCreatorClaim(request, env) {
   } catch (e) {
     return json({ error: "db_error" }, 500, headers);
   }
-  return json({ ok: true, project_id: projectId, wallet: wallet.toLowerCase(), provider, status: "verified" }, 200, headers);
+  const editToken = await signClaimToken(env, {
+    jti: crypto.randomUUID(), pid: projectId, prv: provider, buh: blinded,
+    lbl: payload.lbl ? String(payload.lbl).slice(0, 200) : "",
+    url: payload.url ? String(payload.url).slice(0, 500) : "",
+    iat: now, exp: now + 10 * 60 * 1000
+  });
+  return json({ ok: true, project_id: projectId, wallet: wallet.toLowerCase(), provider, status: "verified", edit_token: editToken }, 200, headers);
 }
 
 async function handleStart(request, env, url) {
@@ -643,6 +651,107 @@ async function handleCallback(request, env, url) {
   return Response.redirect(dest.toString(), 302);
 }
 
+function sanitizeText(v, max) {
+  return String(v == null ? "" : v).replace(/[\u0000-\u001f\u007f]/g, " ").trim().slice(0, max);
+}
+function sanitizeUrl(v, max = 500) {
+  const s = sanitizeText(v, max);
+  if (!s) return "";
+  try { const u = new URL(s); return (u.protocol === "https:" || u.protocol === "http:") ? u.toString().slice(0, max) : ""; } catch (_) { return ""; }
+}
+const CREATOR_ALLOWED_CATEGORIES = new Set(["Community & Creator Causes"]);
+
+async function handleCreatorProfiles(request, env) {
+  const headers = { ...corsHeaders(request, env), "Cache-Control": "public, max-age=15", "Vary": "Origin" };
+  try {
+    const { results } = await env.DB.prepare(
+      "SELECT project_id, title, summary, plain_summary, about, category, location, website, socials_json, proof_links, labels_json, updated_at FROM creator_profiles"
+    ).all();
+    const profiles = {};
+    for (const r of (results || [])) {
+      const pid = String(r.project_id || "").trim();
+      if (!isValidProjectId(pid)) continue;
+      let socials = {};
+      let labels = [];
+      try { socials = r.socials_json ? JSON.parse(r.socials_json) : {}; } catch (_) {}
+      try { labels = r.labels_json ? JSON.parse(r.labels_json) : []; } catch (_) {}
+      profiles[pid] = {
+        title: sanitizeText(r.title, 140),
+        summary: sanitizeText(r.summary, 1200),
+        plainSummary: sanitizeText(r.plain_summary, 2400),
+        about: sanitizeText(r.about, 1200),
+        category: sanitizeText(r.category, 80),
+        location: sanitizeText(r.location, 140),
+        website: sanitizeUrl(r.website, 500),
+        socials: (socials && typeof socials === "object" && !Array.isArray(socials)) ? socials : {},
+        proofLinks: sanitizeText(r.proof_links, 1200),
+        labels: Array.isArray(labels) ? labels.map(x => sanitizeText(x, 40)).filter(Boolean).slice(0, 12) : [],
+        updated_at: Number(r.updated_at || 0)
+      };
+    }
+    return json({ profiles, generated_at: new Date().toISOString() }, 200, headers);
+  } catch (_) {
+    return json({ profiles: {}, generated_at: new Date().toISOString(), error: "unavailable" }, 200, headers);
+  }
+}
+
+async function handleCreatorProfile(request, env) {
+  const headers = { ...corsHeaders(request, env), "Cache-Control": "no-store" };
+  if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405, headers);
+  let body = {};
+  try { body = await request.json(); } catch (_) { return json({ error: "invalid_json" }, 400, headers); }
+  const projectId = String(body.project_id || "").trim();
+  const claimToken = String(body.claim_token || "").trim();
+  if (!isValidProjectId(projectId)) return json({ error: "invalid_project_id" }, 400, headers);
+  if (!claimToken) return json({ error: "missing_claim_token" }, 400, headers);
+  if (!env.PEPPER_SECRET || String(env.PEPPER_SECRET).length < 32) return json({ error: "server_not_configured" }, 500, headers);
+
+  const payload = await verifyClaimToken(env, claimToken);
+  if (!payload) return json({ error: "invalid_or_expired_claim_token" }, 401, headers);
+  if (String(payload.pid || "") !== projectId) return json({ error: "claim_token_project_mismatch" }, 401, headers);
+  const blinded = String(payload.buh || "");
+  if (!blinded) return json({ error: "invalid_claim_token" }, 401, headers);
+
+  try {
+    const existingClaim = await env.DB.prepare("SELECT blinded_user_hash FROM creator_claims WHERE project_id = ? AND status='verified'").bind(projectId).first();
+    if (!existingClaim || String(existingClaim.blinded_user_hash || "") !== blinded) {
+      return json({ error: "not_verified_owner", detail: "Verify TikTok and attach wallet for this project before editing." }, 403, headers);
+    }
+  } catch (_) {
+    return json({ error: "db_error" }, 500, headers);
+  }
+
+  const title = sanitizeText(body.title, 140);
+  const summary = sanitizeText(body.summary, 1200);
+  const plainSummary = sanitizeText(body.plainSummary || body.plain_summary, 2400);
+  const about = sanitizeText(body.about, 1200);
+  const category = sanitizeText(body.category, 80);
+  const location = sanitizeText(body.location, 140);
+  const website = sanitizeUrl(body.website, 500);
+  const proofLinks = sanitizeText(body.proofLinks || body.proof_links, 1200);
+  const labels = Array.isArray(body.labels) ? body.labels.map(x => sanitizeText(x, 40)).filter(Boolean).slice(0, 12) : [];
+  const socialsIn = (body.socials && typeof body.socials === "object" && !Array.isArray(body.socials)) ? body.socials : {};
+  const socials = {};
+  for (const k of ["tiktok","x","twitter","instagram","youtube","facebook","linkedin","github","bluesky"]) {
+    const v = sanitizeUrl(socialsIn[k], 500);
+    if (v) socials[k] = v;
+  }
+  if (category && !CREATOR_ALLOWED_CATEGORIES.has(category)) return json({ error: "invalid_category" }, 400, headers);
+  if (!title || !summary) return json({ error: "missing_required_fields" }, 400, headers);
+
+  const now = Date.now();
+  try {
+    await env.DB.prepare(
+      `INSERT INTO creator_profiles (project_id, provider, blinded_user_hash, title, summary, plain_summary, about, category, location, website, socials_json, proof_links, labels_json, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+       ON CONFLICT(project_id) DO UPDATE SET provider=excluded.provider, blinded_user_hash=excluded.blinded_user_hash, title=excluded.title, summary=excluded.summary, plain_summary=excluded.plain_summary, about=excluded.about, category=excluded.category, location=excluded.location, website=excluded.website, socials_json=excluded.socials_json, proof_links=excluded.proof_links, labels_json=excluded.labels_json, updated_at=excluded.updated_at`
+    ).bind(projectId, String(payload.prv || ""), blinded, title, summary, plainSummary, about, category || "Community & Creator Causes", location, website, JSON.stringify(socials), proofLinks, JSON.stringify(labels), now).run();
+  } catch (_) {
+    return json({ error: "db_error" }, 500, headers);
+  }
+  return json({ ok: true, project_id: projectId, updated_at: now }, 200, headers);
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -658,6 +767,8 @@ export default {
       if (url.pathname === "/api/endorsements" || url.pathname === "/api/endorsements.json") return await handleCounts(request, env);
       if (url.pathname === "/api/creator-claims.json") return await handleCreatorClaims(request, env);
       if (url.pathname === "/api/creator-claim") return await handleCreatorClaim(request, env);
+      if (url.pathname === "/api/creator-profiles.json") return await handleCreatorProfiles(request, env);
+      if (url.pathname === "/api/creator-profile") return await handleCreatorProfile(request, env);
       if (url.pathname === "/auth/start") return await handleStart(request, env, url);
       if (url.pathname === "/auth/callback") return await handleCallback(request, env, url);
       if (url.pathname === "/admin/delete-endorsements") return await handleAdminDelete(request, env, url);

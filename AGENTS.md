@@ -5,7 +5,7 @@ Welcome to Polytab. This repository is governed by the Verified Charity Ingestio
 ## Active Engineering Roles (Executed Directly by Primary Agent)
 - **registry-ingest-engineer**: Continuous verified charity ingestion from official public sources (US IRS, ProPublica, State Registries). Honest-zero data integrity enforcement.
 - **event-radar-architect**: Event Radar and Market Oracle pipeline, maintaining frozen 15-field block schemas, strict non-monetary futarchy escrow models, and geo-privacy bounds.
-- **worker-edge-governor**: Cloudflare Workers deployment and boundary enforcement ($0 free tier only: no D1/R2/paid workers; no billable overages).
+- **worker-edge-governor**: Cloudflare Workers deployment and boundary enforcement ($0 free tier only: no paid workers, no billable overages. D1/R2 usage permitted strictly within Cloudflare's documented $0 free-tier limits — owner-sanctioned 2026-12-17; see AGENT_HANDOFF.md governance note. Deployment remains a separate explicit decision requiring wrangler auth.)
 - **data-integrity-adversary**: Zero-leakage testing, zero-coordinate validation, unanchored/hallucinated record detection, end-to-end feed schema gatekeeper.
 
 ## Quota, Cost & Token Preservation Invariants (INV-QUOTA-01 & INV-QUOTA-02)
