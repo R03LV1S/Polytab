@@ -7,7 +7,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { spawn } from 'node:child_process';
+import { createRequire } from 'node:module';
 import { loadShardedMasterMap, commitShardedDataset } from './lib/shard-store.js';
+
+// ISO-3166-1 validation (shared with scripts/verify-integrity.js, S5).
+// Live sources (HDX/IATI) still emit deprecated codes like AN (Netherlands Antilles);
+// those records are WITHHELD at the gate instead of recreating invalid shard dirs.
+const { ISO_CODES } = createRequire(import.meta.url)('./verify-integrity.js');
 
 // ============================================================================
 // CONFIGURATION
@@ -73,6 +79,7 @@ const ELIGIBLE_TYPES = new Set(['21', '22', '23', '24', '60', '70', '80']); // I
 
 async function runApiPhase() {
   console.log('[INFO] Starting Phase 1: Free global API sources...');
+  console.log('[INFO] Phase 1 wiring: 5 WIRED (hdx, iati, propublica, opencollective, grants_gov) | 4 key-required (skip cleanly without a key) | 1 metadata-only (skipped by design).');
   console.log('[INFO] Phase 1: Free APIs (keys may be required where noted). $0 cloud cost.');
 
   const allApiRecords = [];
@@ -577,6 +584,8 @@ async function main() {
   console.log('[INFO] INV-QUOTA-02: $0 cost, no paid APIs, public registries only.');
   console.log('[INFO] Keyless constraint applies HERE per INV-QUOTA-02.');
   console.log('[INFO] ALL 27 sources run each cycle (not stopping on first success).');
+  console.log('[INFO] Phase 2 wiring: 0 of 27 WIRED - every source is a stub returning empty by design.');
+  console.log('[INFO]           No records are possible from Phase 2 until real fetchers land. Do not claim coverage beyond this.');
   console.log('');
 
   let phase2ValidRecords = 0;
@@ -640,7 +649,7 @@ async function main() {
     }
   }
 
-  console.log('[INFO] Phase 2 complete: ' + phase2ValidRecords + ' valid records from ' + phase2TotalNormalized + ' normalized across all 27 sources');
+  console.log('[INFO] Phase 2 complete: ' + phase2ValidRecords + ' valid records from ' + phase2TotalNormalized + ' normalized across all 27 sources (0/27 wired - all stubs)');
 
   // ============================================================
   // PHASE 3: MCP SUBPROCESS SOURCES (MANDATORY, KEYLESS)
@@ -653,15 +662,18 @@ async function main() {
   console.log('============================================================');
   console.log('[INFO] MCP sources run as subprocesses/HTTP MCP endpoints (keyless only).');
   console.log('[INFO] INV-QUOTA-02: $0 cost, zero API key required.');
+  console.log('[INFO] Phase 3 wiring: 0 of 3 WIRED - giveradar_mcp is a dummy subprocess returning empty; the other two are unwired placeholders.');
+  console.log('[INFO]           No records are possible from Phase 3 until the MCP servers are actually wired. Do not claim coverage beyond this.');
   console.log('');
 
   const mcpSources = [
     {
       name: 'giveradar_mcp',
-      description: 'GiveRadar MCP - 7.9M+ nonprofits across 100+ countries (keyless)',
+      description: 'GiveRadar MCP - NOT WIRED: dummy subprocess returns empty; endpoint (https://api.giveradar.com/mcp/charities) and any record counts are UNVERIFIED claims, not current capability',
       fetch: async () => {
-        // GiveRadar MCP server: keyless, streamable HTTP / subprocess
-        // https://api.giveradar.com/mcp/charities
+        // STUB: spawns a dummy node process that prints {records: []}.
+        // The real GiveRadar MCP endpoint has NOT been verified to exist or be keyless.
+        // Wire it only after verifying the endpoint; until then this yields nothing by design.
         return new Promise((resolve) => {
           const child = spawn('node -e "console.log(JSON.stringify({records: []}))"', [], { shell: true, stdio: ['pipe', 'pipe', 'pipe'] });
           let stdout = '';
@@ -676,7 +688,7 @@ async function main() {
     },
     {
       name: 'propublica_nonprofit_explorer_mcp',
-      description: 'ProPublica Nonprofit Explorer MCP - 1.8M+ US nonprofits (keyless)',
+      description: 'ProPublica Nonprofit Explorer MCP - NOT WIRED: placeholder; the underlying ProPublica API is free/keyless (already fetched directly in Phase 1)',
       fetch: async () => {
         // MCP server: cyanheads/nonprofit-explorer-mcp-server (free, no key)
         // Wraps ProPublica Nonprofit Explorer API (free, no key required).
@@ -687,7 +699,7 @@ async function main() {
     },
     {
       name: 'grants_gov_mcp',
-      description: 'Grants.gov MCP - US federal funding opportunities (keyless)',
+      description: 'Grants.gov MCP - NOT WIRED: placeholder; the underlying Grants.gov API is free/keyless (already fetched directly in Phase 1)',
       fetch: async () => {
         // MCP server: cyanheads/grantsgov-mcp-server (free, no key)
         console.log('[INFO] Phase 3 MCP: grants_gov_mcp (placeholder - wire MCP server)');
@@ -718,7 +730,7 @@ async function main() {
       console.log('[WARN] Phase 3 ' + mcp.name + ' failed: ' + err.message);
     }
   }
-  console.log('[INFO] Phase 3 complete: ' + phase3ValidRecords + ' valid records across ' + mcpSources.length + ' MCP sources');
+  console.log('[INFO] Phase 3 complete: ' + phase3ValidRecords + ' valid records across ' + mcpSources.length + ' MCP sources (0/3 wired - all stubs)');
 
   // ============================================================
   // COMMIT RESULTS
@@ -732,9 +744,30 @@ async function main() {
     } else {
       const masterMap = loadShardedMasterMap(DATA_DIR, INDEX_FILE);
       let added = 0;
+      let withheld = 0;
+      const withheldSamples = [];
       for (const rec of allNewRecords) {
         if (!rec?.registry_id) continue;
+        // ISO gate: live sources (HDX/IATI) still emit deprecated codes (e.g. AN).
+        // Withhold invalid codes instead of recreating invalid shard dirs (verify-integrity S5).
+        const cc = String(rec.country_iso2 || '').toUpperCase();
+        if (cc && cc !== 'GLOBAL' && !ISO_CODES.has(cc)) {
+          withheld++;
+          if (withheldSamples.length < 5) withheldSamples.push(`${rec.registry_id} (country=${cc})`);
+          continue;
+        }
         if (!masterMap.has(rec.registry_id)) { masterMap.set(rec.registry_id, rec); added++; }
+      }
+      if (withheld) {
+        console.log(`[WARN] ISO gate: ${withheld} record(s) withheld - invalid ISO-3166-1 country code: ${withheldSamples.join(', ')}${withheld > 5 ? ' ...' : ''}`);
+      }
+      if (added === 0) {
+        // Everything fetched already exists in the sharded store - skip the commit
+        // entirely so re-runs never churn manifest/index timestamps.
+        console.log('[INFO] 0 new records after dedup against sharded store; skipping commit (no churn).');
+        console.log('');
+        console.log('[INFO] Commonwealth ingestion complete.');
+        return;
       }
       const summaryMetrics = {
         source: 'commonwealth-charities-ingest',
