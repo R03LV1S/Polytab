@@ -62,7 +62,7 @@ Requirements / notes:
 
 ## Task 2 - Enable automatic worker deploys
 
-**Status (2026-12-17): BLOCKED on owner (same secrets) + prerequisite Task 4.** The claimed "no-ops until secrets exist" guard is NOT airtight: on 2026-12-17 the workflow ran on a push touching `workers/**` and FAILED (conclusion: failure) because the secrets are absent - nothing deployed, but the guard should skip cleanly, not fail.
+**Status (2026-12-17): BLOCKED on owner (same secrets) + prerequisite Task 5.** The claimed "no-ops until secrets exist" guard is NOT airtight: on 2026-12-17 the workflow ran on a push touching `workers/**` and FAILED (conclusion: failure) because the secrets are absent - nothing deployed, but the guard should skip cleanly, not fail.
 
 `.github/workflows/deploy-workers.yml` already exists and is **guarded**: it no-ops
 until the secrets exist. To turn it on, add repo secrets:
@@ -101,6 +101,10 @@ curl -s -o /dev/null -w "%{http_code}\n" https://r03lv1s.github.io/Polytab/data/
 - `A  @  -> 185.199.108.153 / .109.153 / .110.153 / .111.153`
 - `CNAME  www -> r03lv1s.github.io`
 - DNS-only (grey cloud) until GitHub issues the TLS cert.
+
+## Task 5 - Harden the deploy-workers guard (new, 2026-12-17)
+
+**Status: OPEN.** `deploy-workers.yml` claims to no-op without secrets but currently FAILS on any push touching `workers/**` (observed 2026-12-17, run on 83058d5: conclusion=failure; nothing deployed - the failure is the guard working by accident, not by design). Fix: skip deploy steps conditionally when `secrets.CLOUDFLARE_API_TOKEN` is empty, so secret-less runs report success-with-skip and secret-ful runs deploy. Until fixed: its red runs are safe to ignore, but never mistake them for successful deploys. (Task 2's prerequisite.)
 
 ---
 
