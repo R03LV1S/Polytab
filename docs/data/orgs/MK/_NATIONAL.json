@@ -1,0 +1,28 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "MK",
+  "admin1_state_province": "_NATIONAL",
+  "count": 1,
+  "organizations": [
+    {
+      "registry_id": "IATI:MK-CR-6524710",
+      "name": "Balkan Civil Society Development Network",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MK",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "1260b3858f842d80480e86239285a5606a1811f111d52f8713130c3339a6f727"
+    }
+  ]
+}

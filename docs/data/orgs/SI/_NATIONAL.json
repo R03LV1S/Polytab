@@ -1,0 +1,28 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "SI",
+  "admin1_state_province": "_NATIONAL",
+  "count": 1,
+  "organizations": [
+    {
+      "registry_id": "IATI:XM-DAC-61-2",
+      "name": "Slovenia - Ministry of Foreign Affairs",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SI",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "cebed0d9b201edda66f5d917b8eae60fcf51b4eaa08d6d56160f9d3ec157c95c"
+    }
+  ]
+}

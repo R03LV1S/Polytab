@@ -1,0 +1,148 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "ZM",
+  "admin1_state_province": "_NATIONAL",
+  "count": 7,
+  "organizations": [
+    {
+      "registry_id": "IATI:XI-ROR-03GH19D6",
+      "name": "The University of Zambia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZM",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "db912abeed1ab1740126bbc59e68efdf236fc2d55ae1284ef0ae19de281f5e1b"
+    },
+    {
+      "registry_id": "IATI:ZM-PCR-10102712014",
+      "name": "World Wide Fund for Nature Zambia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZM",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "b90cd9228f1efc14e8a41c8e97634f4dc678036dfbf0aa7a36775fee2af57f0b"
+    },
+    {
+      "registry_id": "IATI:ZM-PCR-10104052014",
+      "name": "People's Process on Housing and Poverty in Zambia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZM",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "6f24386aa5188fde133a725b3245111ebb80b0b6d311acde31dfea86e940cb7a"
+    },
+    {
+      "registry_id": "IATI:ZM-PCR-12015013762",
+      "name": "Prospero Limited",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZM",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "b748ae724d61ff4c3afb4f155c876616c0e0af5d3d1cc7016606491d517e7742"
+    },
+    {
+      "registry_id": "IATI:ZM-PCR-120190005001",
+      "name": "Bloggers of Zambia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZM",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "198089bc39091f9998c4df7d0fb535720b4bf915ba2291c9e9e7bdc32e6fd6ba"
+    },
+    {
+      "registry_id": "IATI:ZM-RNGO-1010019",
+      "name": "Lifeline/Childline Zambia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZM",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "5cc3812891bb441473faa0aeb6efe43234b04b65136cc2105c20325ddc6e171e"
+    },
+    {
+      "registry_id": "IATI:ZM-RS-10235225",
+      "name": "Zambia Council for Social Development (ZCSD)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZM",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "b9547e3b8630ad52bf4c22eb232f91f01dc34f62fb3e19077158dc4581bcfcd7"
+    }
+  ]
+}

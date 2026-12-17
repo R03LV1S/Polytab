@@ -1,0 +1,548 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "ET",
+  "admin1_state_province": "_NATIONAL",
+  "count": 27,
+  "organizations": [
+    {
+      "registry_id": "IATI:ET-CSA-0009",
+      "name": "Development Expertise Center",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "5a81a8f9748c9b178cdb279a8ea9e71221ac18e64691e75932dffb73cf9ad6c1"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-0062",
+      "name": "DKT Ethiopia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "07f33737dbb84950190d2d610fe7b9a45e1ae38b015fae1dee8b1fe9cb5c2edf"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-0067",
+      "name": "Tesfa Social & Development Association",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "2869f97c6b5157b5a657b144a6c566f092ceda9d197de289becfc78219207899"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-0081",
+      "name": "Siiqqee Women's Development Association",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "1dceea99b53cd0203141ac5951bf0812e9ecef959ad1bf1fd28e9a2a24cafd24"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-0444",
+      "name": "Ethiopian Women with Disabilities National Assocation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "426f92ea1b31ab4180529682c4b2fd8a8d4311fe5e7e3d9e1b2ecb0e6cf94b9c"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-0475",
+      "name": "Family Guidance Association of Ethiopia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "14514bc32befff80a9f719a20a457dbc5df6334dd74b3965ac2df3027a945ee7"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-0486",
+      "name": "Wolayita Development Association",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "bf5be9ce2c90d3291da7662e2caa9c9a9ba5f9176d1e92a271224d785b60c33a"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-0638",
+      "name": "Send a Cow Ethiopia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "918088b48adee239457d725d3c3cabb6f5e8568c3a0ddc2dab76ea3acecaaf82"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-0784",
+      "name": "World Vision Ethiopia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "086146d7b7f688e4c67abf9ecee287a6c0e544860e32431c7e02133d91d4e21d"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-0976",
+      "name": "Dawuro Development Association",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "48cd99cd9a0abc41c82d47fb51066f1ddc40a64b93652073bac0536016ba3cab"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-1063",
+      "name": "Orbis Ethiopia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "fb690fef4d71845ba1f778094cd078b4865c4a383d2a53d1975d2a36108f23e1"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-1128",
+      "name": "Ethiopian Women Lawyers Association",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "9e2b753fd4ae4ff3541bf542fbf6c51452e13cf29adb10df1f0f5e2c360ce48e"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-1233",
+      "name": "EngenderHealth Ethiopia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "97e9e185b7004e3a189962a873d6eba3aa0f9ea7b995485c5a34c75be7876b3e"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-1327",
+      "name": "Justice For All Prison Fellowship Ethiopia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "7c575aa0db51d1a1df6bc1f3a2626d4543759965cf0a3c80f9ae8aac7f4b049c"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-1351",
+      "name": "Ethiopian Public Health Association",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "1365ddc144f3afbfb698a3e84840af62c5b238975b7c111c924cdc26989fc72c"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-1424",
+      "name": "Consortium of Reproductive Health Associations (CORHA)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "2fbc27bdf5379e4d75b1a40c8511f480da764fc9a91ab96f17f0e1d8c129a971"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-1560",
+      "name": "Ethiopian Orthodox Church, Developement and Inter Church Aid Commssion (EOC-DICAC)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "782ab6500ae875809b74f65c8b85edbf237b8275128b5f8819d6be5426b5acbe"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-3994",
+      "name": "Triggerise Ethiopia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "e1984663c95fa0a2e2ab7c89fbbc878f4057eecf221c62b4fe01f719480a6e29"
+    },
+    {
+      "registry_id": "IATI:ET-CSA-7632",
+      "name": "HelpAge Ethiopia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "6e0e273a3e97a15d4293953fbef536ec06441004536cc94466d17498f7c9813b"
+    },
+    {
+      "registry_id": "IATI:ET-MFA-0001989741",
+      "name": "Amref Health Africa in Ethiopia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "13aebdb559ddd61908f7018f91a9c908f68daad9e616cf8a23659be2a5d738f9"
+    },
+    {
+      "registry_id": "IATI:ET-MFA-150317",
+      "name": "African Disability Forum (ADF)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "58672ef9aa44e6bebac4b855f652d8a66d70a8b1cac087404b470163062d58b6"
+    },
+    {
+      "registry_id": "IATI:ET-MOT-020_4_007",
+      "name": "Ethiopian Horticulture Producer Exporters Association (EHPEA)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "66a638ec996c130316c14a8e9333e067f01e44bedc7fb2d53515b5774284a0dc"
+    },
+    {
+      "registry_id": "IATI:XI-GRID-GRID_473464_6",
+      "name": "Water & Land Resource Center",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "14772559c43cc876ea69baec2e54ddec85839836e94b0d2e61bb47a59243ab98"
+    },
+    {
+      "registry_id": "IATI:XI-GRID-GRID_7123_7",
+      "name": "Addis Ababa University",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "99321116a81033f4fc140fd0f3e2a071ddab86a0cb7389e6414e5ba2cb614b87"
+    },
+    {
+      "registry_id": "IATI:XI-ROR-0595GZ585",
+      "name": "University of Gondar",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "d4313f2d3a62e88263de114eedb2ce6a1501ad86c3fad38d8ee9aba76ea6cfbf"
+    },
+    {
+      "registry_id": "IATI:XI-ROR-05EER8G02",
+      "name": "Jimma University",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "671903928d4a77aca5b511acb93664a90e52532e1738c30f1213d5818c4d1ab9"
+    },
+    {
+      "registry_id": "OC:COMMAND-INTEGRATION-FRAMEWORK",
+      "name": "Command Integration Framework",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "ET",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/command-integration-framework",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "d4512e57a268d0ad27bcd51ae939d307cf93a3a350c54073b811615c8d1d4703"
+    }
+  ]
+}

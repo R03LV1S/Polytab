@@ -1,0 +1,48 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "TW",
+  "admin1_state_province": "_NATIONAL",
+  "count": 2,
+  "organizations": [
+    {
+      "registry_id": "IATI:XM-DAC-47008",
+      "name": "World Vegetable Center",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "TW",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "afbecfcad71f0dec6a52cfbce2aa68b943ba207fee01ebe7bc9fcc5505b6d89c"
+    },
+    {
+      "registry_id": "OC:KAIMINGGUO",
+      "name": "Augustin Kai-Ming Guo",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "TW",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/kaimingguo",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "32b02d36c35acf43455de5ef841c421d5d13996ab890c48fa7a7ba2accb43c19"
+    }
+  ]
+}

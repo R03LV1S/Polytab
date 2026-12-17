@@ -1,0 +1,88 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "BO",
+  "admin1_state_province": "_NATIONAL",
+  "count": 4,
+  "organizations": [
+    {
+      "registry_id": "IATI:BO-NIT-1013209020",
+      "name": "World Wildlife Fund Inc, Bolivia Program Office",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BO",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "54dd7f3ed3cd1c1da685a587ce4438812669d98acab533b40076ca1929bf2f5c"
+    },
+    {
+      "registry_id": "IATI:BO-NIT-1020347026",
+      "name": "Aldeas Infantiles SOS Bolivia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BO",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "b2a88929f98ae2d504ca33b49e0d4e5df6bf6ee0d94b55063efe37f721481da9"
+    },
+    {
+      "registry_id": "IATI:BO-NIT-351775028",
+      "name": "CONEXIÓN",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BO",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "6bef2a77e97cb87002c1e0b6724e57c840e1f613834fac6e43819a71cf7b3140"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-46027",
+      "name": "FONPLATA DEVELOPMENT BANK",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BO",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "b4534e1a23db8329d1feb576181f1d8c45dd14949cd81f075ba5c500358675cb"
+    }
+  ]
+}

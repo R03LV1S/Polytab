@@ -1,0 +1,48 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "EC",
+  "admin1_state_province": "_NATIONAL",
+  "count": 2,
+  "organizations": [
+    {
+      "registry_id": "IATI:EC-RUC-1791733924001",
+      "name": "Fundación para Desarrollo de Alternativas Comunitarias de Conservación del Trópico – ALTROPICO",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "EC",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "1f99ad5155957b3176ca3725b60b8acda477c4f1f11bc67e13a79b709b3f601c"
+    },
+    {
+      "registry_id": "IATI:EC-RUC-2191725959001",
+      "name": "Unión de Afectados y Afectadas por las Operaciones Petroleras de Texaco – UDAPT",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "EC",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "97bffd90ca5db70c36685198cdb3f7d0d5187a16d7f42505518a4ef342114c75"
+    }
+  ]
+}

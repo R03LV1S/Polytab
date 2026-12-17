@@ -1,0 +1,688 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "BJ",
+  "admin1_state_province": "_NATIONAL",
+  "count": 34,
+  "organizations": [
+    {
+      "registry_id": "IATI:BJ-IFU-3200700033415",
+      "name": "Société Nationale des eaux du Bénin (SONEB)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "1744e642388311c3287f47c00b0d4c99da8886e63bef351f9ae5956aea7a9886"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-4201710012551",
+      "name": "Commune de Dangbo - Benin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "c0f893aea8e55d82801b1898f8a0faa109afff5fa3f77365b8e6a4fb4949bff3"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-4201710116446",
+      "name": "Institut National de l'Eau, Benin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "409ec4c2dcb76c994b704efe9e34cfee9fa47a7fcabd7b30a6fefe35d2154764"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-4201710182326",
+      "name": "Agence Nationale d'Approvisionnement en Eau Potable en Milieu Rural du Benin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "087db2f665b53e75c9b7d172c8caf9ab1b8bd58752b4584e75dfdf30df7c6565"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-5200081145006",
+      "name": "Commune de Toffo - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "6ff99cb33b8cc25d4aef01909fac9bde9d0a16dc7c3c22cf97517b907234ab19"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-5200801335602",
+      "name": "Commune de Adjohoun - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "1b0bbcdb26994a831aa9011cb7a57470cadc4beacc3fd81e67523618702ac755"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-5201000673108",
+      "name": "CARE BENIN/TOGO",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "864ab3d69a12296c134b3dd6676cd961de0eec19fecc150c4834320cf101e16c"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6200801257400",
+      "name": "Commune de Zè - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "fc1ac89d681060096d06d5bbd74ff5088fa85f3e9245371a572d54981b162fcc"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6200901851300",
+      "name": "Commune de Kétou - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "214116e6df846ea1f669567777f3d17b2e7a2dc2df8bc403e91960d6136e6b88"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6200901944008",
+      "name": "Commune de Adja-Ouere - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "3bb398b5bd3104172c7e0c500b8de4ac001c214125977ae630204e0e8210fbf0"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6200901944209",
+      "name": "Commune de Bopa - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "2c56ad590d7c920d9ac1324c646c226241e52d93e870a5e858621f9b989683ab"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6200901944805",
+      "name": "Commune de Lalo - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "a6dcab57559580b22701584f9b2459598583e25b9fd01f69cf71bd9d8e12cc08"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6200901945503",
+      "name": "Commune de Toviklin - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "f78155d870789c96940ad536a08075c2a0599db75474defcd9a496c7d2ec7e22"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201000068802",
+      "name": "Commune de Parakou - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "0d85d747d16bd5fd6e6af0ebd524aabe0c91b04794b92c4c61a3213d1240e836"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201000370801",
+      "name": "Commune de Comè - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "a32e497f89a2575ff4230ede3d007c8960c513dddee1522565b22beea38af663"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201001076902",
+      "name": "Commune de Aplahoué - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "3eeb8e424593273626dfcf50724852463d8605aef449cd9eb31cadfe95486b76"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201001214905",
+      "name": "Association Béninoise pour la Promotion de la Famille",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "94291286c8d66f63c9478189f81cd40d67a84139b9f32bfde3c23c57dcac4ddf"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201001843703",
+      "name": "Commune de Akpro-Missérété - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "fe4405be30347af99cd18d750dbb551266996c4381efbe7203b88a8cda5bedf3"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201002029400",
+      "name": "Centre de recherche en reproduction humaine et en démographie",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "d2056d8cff8de91bac96983cd2b8e2f3432924d2f518eee29d4409783e6ac355"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201100034408",
+      "name": "Commune de Klouékanmè - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "0a4205e337698ae455a09ae1fb3bbd2d38fb709a0cc6f28ff18d82201785add9"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201100143407",
+      "name": "Commune de Ifangni - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "c73fb7009b448d37dda846b0c45234ed9656e87bb19562133deeb61a56098bf2"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201101048400",
+      "name": "Social Watch Benin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "9de27ed46f548352c1d3f80ae6e5ec04de295c2a112c3b2864f4cd29b7460338"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201101182902",
+      "name": "Commune de Kpomassè - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "490b1902bf2c3a91efbaaaddea8997bee8cd526de6aa662b11093b45014652d7"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201200579608",
+      "name": "Commune de Pobè - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "16979fec150d08e856e76fecb493dbfe0f564557c8eebdb1e75f656276d3c7f5"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201200599008",
+      "name": "ONG ALCRER",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "0df8b0ff227f7a1a361cd22ccbb9eab7a2028f15ec4488b4402d5b03c322c350"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201300688700",
+      "name": "Commune de Avrankou - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "17f5a5ac7080aaf965c3b0691d1266a26569f367a026bde59e0eb8f6db764293"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201408024805",
+      "name": "The National Association of Municipalities of Benin (ANCB)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "0a972dc6af465b7a7c61ad70cab6d56df7de819b7fe1e3943e49db7a0b08b2a4"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201500233008",
+      "name": "Plateforme des Acteurs de la Société Civile au BENIN",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "a86fa254953d212e433a9bd779812854ed65357b5e42b90bd9d2fd3e694a11c5"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201501755307",
+      "name": "Commune de Allada - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "81cbb7df1e85df86d688e1d47fbd07fdb216c955fa8747f92ce0a015586716c3"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201810251129",
+      "name": "Commune de Adjarra - Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "78ada38c462b611511e9e496dd3ad7bb41f3b0cdf14672c2db2b8db8036763b1"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6201810257535",
+      "name": "Association Béninoise pour le Marketing Social et la Communication pour la Santé (ABMS)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "3af480469828dd35758a23b48f0e4c62f6eec4fe9e5f35da41a531f004e25e1b"
+    },
+    {
+      "registry_id": "IATI:BJ-IFU-6202112757059",
+      "name": "IGD Benin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "765025a4bb0d95f4dd1d2d1aad0b5b940a9ddb9f5dd03308a60f065577daecef"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-236",
+      "name": "Ministère de l'Economie et des Finances du Bénin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "521d5ee3b0ca57f9ab7893d955fdef3f2f04ffc2afa6305806a75c595431f5d6"
+    },
+    {
+      "registry_id": "OC:DUTTY-SUMMER",
+      "name": "Dutty summer x Mad for bounce",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "BJ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/dutty-summer",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "081636bc28065eb05b4107751ab6dd7610458787e498af4d2cd5332d03d56851"
+    }
+  ]
+}

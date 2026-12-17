@@ -1,0 +1,48 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "SA",
+  "admin1_state_province": "_NATIONAL",
+  "count": 2,
+  "organizations": [
+    {
+      "registry_id": "IATI:XM-DAC-46025",
+      "name": "Islamic Development Bank",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "66e305f0cb79d5dd17a9d737f7883abe38957d26a51af2bd1222989c7dfed474"
+    },
+    {
+      "registry_id": "IATI:XM-OCHA-HPC6770",
+      "name": "King Salman Humanitarian Aid and Relief Centre",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "403fad4409f34257fa45ada7d75beb6e9cbaf569f12526427e2b42a8b10adfcc"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "HK",
+  "admin1_state_province": "_NATIONAL",
+  "count": 3,
+  "organizations": [
+    {
+      "registry_id": "IATI:HK-CR-2091642",
+      "name": "Farsight Global",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "HK",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "6e10f90b220ced2e28dea36da6d6d6c8a3e8b0f709d58f39a8ed9d16a577f5cc"
+    },
+    {
+      "registry_id": "IATI:HK-CR-2288921",
+      "name": "ELEVATE Hong Kong Holdings Limited",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "HK",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "db4f47b57c0697c5671290ff961b8920a52ce4c33b8bf7d14042a649b5384f10"
+    },
+    {
+      "registry_id": "IATI:HK-CR-2436455",
+      "name": "Agsol Limited",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "HK",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "5fd41fc377f8f7c9fc543e3f9533d8a3b96015a18240e09b87d30b45ac4a4a28"
+    }
+  ]
+}

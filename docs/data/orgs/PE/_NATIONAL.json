@@ -1,0 +1,128 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "PE",
+  "admin1_state_province": "_NATIONAL",
+  "count": 6,
+  "organizations": [
+    {
+      "registry_id": "IATI:PE-RUC-20610511954",
+      "name": "RECAMBIO",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "PE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "9463e7aa01ed9f795aaca728d7c375929cf0372fca4b1cb18c2005ff6f77c0aa"
+    },
+    {
+      "registry_id": "IATI:PE-SUNARP-03024345",
+      "name": "Universidad Peruana Cayetano Heredia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "PE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "3b7782ffcbd33df7f282daed996e37c829eef36ce2821eb4d689d8c9c1556198"
+    },
+    {
+      "registry_id": "IATI:PE-SUNARP-11582738",
+      "name": "Universidad Cientifica del Sur",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "PE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "9b93574b88e5627ff5ee9c09b0513fa910eaf51c4ab9db3a765ad86e655a5987"
+    },
+    {
+      "registry_id": "IATI:PE-SUNARP-11744379",
+      "name": "Centro de Promocion y Defensa de los Derechos Sexuales y Reproductivos",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "PE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "296dea041591fe8d9bd6201cd1fbfa766b05894f56e9deacc5964bad1df9399a"
+    },
+    {
+      "registry_id": "IATI:PE-SUNARP-12623829",
+      "name": "International Indigenous Women Forum",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "PE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "5c311da9895674d11124d925ed9e47b2c4df902223b7a72fa96eb5ab31836b87"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-47021",
+      "name": "International Potato Center",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "PE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "83d77b3d5e0bb4f4524692ed766720f2a268588e5c46d0a08a87ea1b91d42642"
+    }
+  ]
+}

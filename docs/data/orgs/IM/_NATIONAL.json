@@ -1,0 +1,28 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "IM",
+  "admin1_state_province": "_NATIONAL",
+  "count": 1,
+  "organizations": [
+    {
+      "registry_id": "IATI:IM-CR-024714B",
+      "name": "openmindedly",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "IM",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "21a0e65e3cf1086fbc6ab812d7475878dad40a805babf63e97954afa080a0e4b"
+    }
+  ]
+}

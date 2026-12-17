@@ -1,0 +1,648 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "GH",
+  "admin1_state_province": "_NATIONAL",
+  "count": 32,
+  "organizations": [
+    {
+      "registry_id": "IATI:GB-CHC-1145119",
+      "name": "Varkey Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "c322158a05aa79f8fcbfabe29c5ce9f3a30ca6a972534ef6ceb7e0bb12f8f109"
+    },
+    {
+      "registry_id": "IATI:GB-COH-07669775",
+      "name": "GEMS Education Solutions",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "c5d87ed17b7f8917e332bd290b005488b5e7334b646fa272300f819b53370129"
+    },
+    {
+      "registry_id": "IATI:GH-DSW-1103",
+      "name": "Regional Advisory Information and Network Systems",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "08cb43c0d17cf9ac89fbe517b2debaf576ad767b3c6ba8fbafb6261ea7913833"
+    },
+    {
+      "registry_id": "IATI:GH-DSW-1334",
+      "name": "West Africa Network for Peacebuilding",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "99b9306080a3e4ad0ab92d86a0d3a74ac79b0969ec79582783ce40162d833cf1"
+    },
+    {
+      "registry_id": "IATI:GH-DSW-2000",
+      "name": "Northern Network for Education Development",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "c1ed10b589723c343217f9a9515cfdb3cf16ff077a2fd5702ce4b815f9bd0420"
+    },
+    {
+      "registry_id": "IATI:GH-DSW-2046",
+      "name": "African Women's Development Fund",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "3065f13c9bc4502c6d6cea271195612b30203df7830b26f5848eb7ec1989475a"
+    },
+    {
+      "registry_id": "IATI:GH-DSW-258",
+      "name": "Friends of the Earth-Ghana",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "e46300157721862f7d62fd85262b256dd16e12039c1df016e49240d9afee11fb"
+    },
+    {
+      "registry_id": "IATI:GH-DSW-3064",
+      "name": "ActionAid Ghana",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "7b0f1b9632e376eb36da1cc4b7394ad69ff30f634c1174206462246a4296ffb3"
+    },
+    {
+      "registry_id": "IATI:GH-DSW-4004",
+      "name": "Media Foundation for West Africa",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "d3f54298be52b16c78c0ac99e64f339bdfe17ad4205133d0a03f7ac24a465dd9"
+    },
+    {
+      "registry_id": "IATI:GH-DSW-4711",
+      "name": "Savana Signatures",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "a8846b95466fd375d3518498d59a658602041811b2b6e12db2159fdb145f66fd"
+    },
+    {
+      "registry_id": "IATI:GH-DSW-4834",
+      "name": "NORSAAC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "2e919e80461c416e4386e616d9c6eda81390ac76a4a8dcc92a4c2418fee31318"
+    },
+    {
+      "registry_id": "IATI:GH-DSW-5574",
+      "name": "Solidaridad West Africa",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "8adf853ca0b366dafea9045250b952fe2cc9584f2cdf5552ba4c1e679c1b1539"
+    },
+    {
+      "registry_id": "IATI:GH-DSW-7992",
+      "name": "African Security Sector Network",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "0b7d017b738aaacf7b98769e13c7f14eeac7023f1272a87c6fb361014735b6b8"
+    },
+    {
+      "registry_id": "IATI:GH-RGD-99389",
+      "name": "Opportunity International Savings and Loans Ltd",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "1d1c741ec809429fef9008cecee602aa30bf1fe56d20cf2ff407effe4cceb1d6"
+    },
+    {
+      "registry_id": "IATI:GH-RGD-CG001532017",
+      "name": "PPAG",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "b704ebae6a914eb73a91cfaf1e645c4413d4c78f41b60b60a0396dfac5b75b07"
+    },
+    {
+      "registry_id": "IATI:GH-RGD-CG016822016",
+      "name": "Center for Democratic Development Ghana",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "d668d9069211c36524ac13fc3052742be96d32f28e10f12677cee85d59cb4295"
+    },
+    {
+      "registry_id": "IATI:GH-RGD-CG034642016",
+      "name": "UK-Ghana Chamber of Commerce",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "349aa49bbf238f1e5b9e6ea032ae29bfc5f7d90726d726ada16cad8b7a335055"
+    },
+    {
+      "registry_id": "IATI:GH-RGD-CG056382017",
+      "name": "Global Shea Alliance",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "decc6449f407c64c6a71c757a4a6f699d4781447cda5b9376997c40339a05a2b"
+    },
+    {
+      "registry_id": "IATI:GH-RGD-CG077262013",
+      "name": "Nature and Development Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "51f415e35497adfb3d83664ee63594e9cea254a62664b6177058d2bab2d1ce49"
+    },
+    {
+      "registry_id": "IATI:GH-RGD-CG081931122",
+      "name": "East-West Seed Knowledge Transfer Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "6f14e0c8706e6804124d2d4d6b346157b5c2bd17bb06599ae265b0a1f929c2ef"
+    },
+    {
+      "registry_id": "IATI:GH-RGD-CG109732014",
+      "name": "Third World Network Africa",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "c4efb3711bb4d4050993ba0bc3501ecbb434bb63ed5c07f9c71ea638974fd31c"
+    },
+    {
+      "registry_id": "IATI:GH-RGD-CG159432015",
+      "name": "GHANA NETHERLANDS BUSINESS & CULTURE COUNCIL",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "d18aef2d6377d890a34112ebae26a0605328cc1541d0d05071519dc88c564f0c"
+    },
+    {
+      "registry_id": "IATI:GH-RGD-CG200980721",
+      "name": "Initiative Sankofa d'Afrique de l'Ouest",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "fe3382bfaa1a2fb386ff999ed25bf45c815049db880b5865d7661169ef25e96a"
+    },
+    {
+      "registry_id": "IATI:GH-RGD-CG220182018",
+      "name": "STAR-Ghana Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "1ce82d4483f6e86a8d5a536e14078c1df38613766df801d8761657ceeaf9298b"
+    },
+    {
+      "registry_id": "IATI:GH-RGD-ET000570722",
+      "name": "IDH THE SUSTAINABLE TRADE INITIATIVE",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "4b540385ae6141477a3d08603f3fafbd46551bed06059d726642484e4f4eda35"
+    },
+    {
+      "registry_id": "IATI:GH-TIN-V0004162595",
+      "name": "Noguchi Memorial Institute for Medical Research, University of Ghana",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "a477653a71278c89f045a426950236ff62693f7b07a1c356bde7fc9fb94dba15"
+    },
+    {
+      "registry_id": "IATI:GH-TIN-V0004994299",
+      "name": "Kumasi Centre for Collaborative Research, Kwame Nkrumah University of Science & Technology",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "a6a9ce7569578d53b35dcdf0684602381cd917e40cf476e94227566379b513eb"
+    },
+    {
+      "registry_id": "IATI:US-SAM-P8V7YEC1GN34",
+      "name": "Pangea Africa Ltd",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "c47dc88dde07ac4550a038ee6f58c7448a8d11329b80fba768298c2305c645de"
+    },
+    {
+      "registry_id": "IATI:XI-DUNS-499432771",
+      "name": "Navrongo Health Research Centre",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "73fa28d280181eece69ed914af8c5571d919c0b33aec899776fa91b08fb508f1"
+    },
+    {
+      "registry_id": "IATI:XI-GRID-GRID_8652_9",
+      "name": "University of Ghana",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "8153ceb142c0ac4d7806053045298b8b1b3fa9a2ddf3508a1cf99546116fa151"
+    },
+    {
+      "registry_id": "IATI:XI-GRID-GRID_9829_A",
+      "name": "Kwame Nkrumah University of Science and Technology",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "219f733d3786d0f91422a9082e00e104e46f3247937f2b2cd551250dd3d41895"
+    },
+    {
+      "registry_id": "OC:ARABA",
+      "name": "Villa Monticello Boutique Hotel",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "GH",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/araba",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "e2f209329b6934bf6c526db2bb398511cfe95e57c6e3127436a75c5f7081b9a8"
+    }
+  ]
+}

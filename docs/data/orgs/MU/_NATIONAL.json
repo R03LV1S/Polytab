@@ -1,0 +1,68 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "MU",
+  "admin1_state_province": "_NATIONAL",
+  "count": 3,
+  "organizations": [
+    {
+      "registry_id": "IATI:MU-CR-C08077130",
+      "name": "Mauritius Institute of Directors",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MU",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "c52b749c7b52d3df392696daeb257165d099b1253954ced38f87c0e95e65291d"
+    },
+    {
+      "registry_id": "IATI:MU-CR-C134274",
+      "name": "Shortlist Professionals Limited",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MU",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "532e9e6d13b3fde234e54896a6382e587721ed6951809c2cfcd16cce35a8c62e"
+    },
+    {
+      "registry_id": "IATI:MU-CR-C191439",
+      "name": "West Africa Blue",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MU",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "56c8d076dc62e858a36a0ce946d0dd27d77c38fc720b25929cb2694d56079b18"
+    }
+  ]
+}

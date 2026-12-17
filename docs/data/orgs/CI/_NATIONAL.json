@@ -1,0 +1,28 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "CI",
+  "admin1_state_province": "_NATIONAL",
+  "count": 1,
+  "organizations": [
+    {
+      "registry_id": "IATI:CI-MOI-474-MIS-DGAT-SAG-SDVA",
+      "name": "convention de la société civile ivoirienne",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "CI",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "3af75c204a7ba77bbd349b4a1a4d482daf6d7066073b788044c52f8375072467"
+    }
+  ]
+}

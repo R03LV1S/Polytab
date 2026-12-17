@@ -1,0 +1,108 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "BI",
+  "admin1_state_province": "_NATIONAL",
+  "count": 5,
+  "organizations": [
+    {
+      "registry_id": "IATI:BI-NIF-4000039331",
+      "name": "Twitezimbere",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BI",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "7d234c2abb2e0707908e33dbf684beef2f8a59d12886a10b0a91d1182aff2e96"
+    },
+    {
+      "registry_id": "IATI:BI-NIF-4000450306",
+      "name": "Burundi Leadership Training Programme",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BI",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "9c66ca697f344f5ed52c4344c35793f760df7c670158ee7ff2a5b4e4c14c2738"
+    },
+    {
+      "registry_id": "IATI:BI-NIF-4000742330",
+      "name": "AUXFIN Burundi",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BI",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "b81b43582d651b1b2e477cda8104ecafdba30334fb5f835ccccd16753de70018"
+    },
+    {
+      "registry_id": "IATI:BI-NIF-4001055070",
+      "name": "Association des Editeurs du Magazine Jimbere",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BI",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "b20f5d8d7b630e865086a45ff6b1c1478922eb6c7964f0e7e8e9b4ca66dffdb5"
+    },
+    {
+      "registry_id": "IATI:BI-NIF-4001458845",
+      "name": "Association des Jeunes Burundais pour le Développement Inclusif (AJEBUDI-YAGA)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BI",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "e5746c4fb4b215a27f24e8cec5be988f8f0b112fcd256820f8b54424d6a7436d"
+    }
+  ]
+}

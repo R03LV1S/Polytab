@@ -1,0 +1,5288 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "US",
+  "admin1_state_province": "_NATIONAL",
+  "count": 264,
+  "organizations": [
+    {
+      "registry_id": "IATI:061660068",
+      "name": "Innovations for Poverty Action",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "654b02cf30ff9d3bc74f7f3317104da3065d3f8b5db305dbac72d6ce3f75cc6c"
+    },
+    {
+      "registry_id": "IATI:DAC-1601",
+      "name": "Gates Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "227a659b46c5ce7d81996fdb6cfcaae51e22e57ba3eff82ec213ad90462c02f4"
+    },
+    {
+      "registry_id": "IATI:US-501C3-522318905",
+      "name": "AidData",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "28ba14e2e308ab1a83face1ce04963c42193385b1e2c145509990cf541a68cfc"
+    },
+    {
+      "registry_id": "IATI:US-EIN-03-0419743",
+      "name": "Urgent Action Fund for Women for Feminist Activism",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "8ed90b80f5cf50409ef67dd7e9c002d38e8393695de15daa32bd0c154c3dc53e"
+    },
+    {
+      "registry_id": "IATI:US-EIN-030358029",
+      "name": "Population Media Center",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "0d68c22f74672f01b47b9646472905d39c17d03b9cdc1ffa1685b26f4a95b5e0"
+    },
+    {
+      "registry_id": "IATI:US-EIN-04-2103547",
+      "name": "Boston University",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "1bc6af0a1cb1a58204123805c0f874497898ee12c08befa0fcc5bdbebb86adc9"
+    },
+    {
+      "registry_id": "IATI:US-EIN-04-3309296",
+      "name": "Public International Law & Policy Group",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "81489822238a117dce5cee6eb77811b3f25988420f44bb12aa8f50bb776e266f"
+    },
+    {
+      "registry_id": "IATI:US-EIN-042103594",
+      "name": "Abdul Latif Jameel Poverty Action Lab at MIT",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "624ca6cbf15a4f27647187a8c741623e85c0458772f6a3507c7454ba190c3cfc"
+    },
+    {
+      "registry_id": "IATI:US-EIN-042241718",
+      "name": "Education Development Center, Inc.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "63b38d39ced96369600ad122eedaf34524ecb6c44d7f70bebb82d8e403998fdf"
+    },
+    {
+      "registry_id": "IATI:US-EIN-042312909",
+      "name": "Brigham and Women's Hospital",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "7433cc796d63f4b039b9076de2b2ef4b24f2e485ecdc82a99085570c6ca09c31"
+    },
+    {
+      "registry_id": "IATI:US-EIN-042347643",
+      "name": "Abt Associates Inc",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "8a230400e8a9b973bc504b70d3a19d4561375081e48878f18a123100f9fb4782"
+    },
+    {
+      "registry_id": "IATI:US-EIN-06-1597-668",
+      "name": "Just Associates",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "d2caae1c4b049ee768e7c2e3d4f3e8efca45f71bade0931e46f89f0cbad73810"
+    },
+    {
+      "registry_id": "IATI:US-EIN-06-1608361",
+      "name": "African Population and Health Research Center",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "aa981fd6d56b6f31dd6d136f581b6c8501c15fb5a1fcfee1b110db73404607db"
+    },
+    {
+      "registry_id": "IATI:US-EIN-061805406",
+      "name": "Huairou Commission",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "5b66b1bd7c0f3f4aa204d1e7b4a605aadc8a6c3f0d166a52be3d67c24ffd70e7"
+    },
+    {
+      "registry_id": "IATI:US-EIN-11-2724905",
+      "name": "International Center for Journalists",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "e3775a2a0eed2f3d55fe9e41eba378390e9a7aa22c8ebac9b54a614ae03dd47d"
+    },
+    {
+      "registry_id": "IATI:US-EIN-11-3580024",
+      "name": "International Center for Transitional Justice",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "d3161606352e100845246db1f7e3d6ba7811d6f320bc6fc786622effb303d66f"
+    },
+    {
+      "registry_id": "IATI:US-EIN-11-3803281",
+      "name": "African Center for Economic Transformation (ACET)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "79a97bec235ed2f6dc4a4d677f340495d7b3fe08efcaa1d0ce2c3dfdca0d3be7"
+    },
+    {
+      "registry_id": "IATI:US-EIN-113816205",
+      "name": "Independent Diplomat",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "5a5589610c6f5763928c03bc423bab29b23d1647f11b65560eb0088b56b99ff6"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-1623838",
+      "name": "EngenderHealth",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "33d7212283560b0e17ba051f8781399d70d5d22142434e896d65f642a3b326fd"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-1624102",
+      "name": "National Audubon Society",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "4939327ed96a0e98c1a45bef445d7d35e29aefacc506f9ce2224523309d7dfee"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-1624114",
+      "name": "Near East Foundation (NEF USA)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "5c04db67ebaabe482ec4e5b1d174620b06daa7a0adc611e913657e5dd5ba0512"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-1687001",
+      "name": "The Population Council, Inc.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "feb07160a39fa6e7af38cb9f22ec9d72126030a617120384e102d20d3d530d93"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-1740011",
+      "name": "Wildlife Conservation Society",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "f1c275b91269118dec5da3c7cd09616dc9a162c47050dfdebca6dead134a3d7f"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-1804349",
+      "name": "World Education Inc.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "285bdc8856e1cd7b253363a89fefc744b5ee19ce4ba90513832f7ee08ecb677f"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-2626135",
+      "name": "TechnoServe",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "0a40bbbe69a7120c4b2a7e9501934e2604aa9de2d2a8df9be7832f947a622980"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-2702768",
+      "name": "Pact",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "f87a0685b8b8431d856a581a3cf9ea4b30385b7268e2659913075fa81ce603c3"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-2890727",
+      "name": "Guttmacher Institute",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "1579b0ef8cbea3985302ce6daf8f4fe3188498eaf8f2307613a3d21079c7ed7f"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-3287064",
+      "name": "InterAction",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "8f0cfeb10a0327461dc625cd8991e4f03195ba6812e20a4ef94fd9f5bc86831b"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-3327220",
+      "name": "Action Against Hunger USA",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "f5f2876376bda02220341494eda345f5d309c4015b25225d9e29bbbcba82147a"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-3377893",
+      "name": "Rainforest Alliance",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "b50d22ae5d727c0e54069c90c80fa620f591edc53d8976f65ad17743a6af41af"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-3615533",
+      "name": "The Education Commission",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "786023f6499f552a90e0b4924e8cff5a926a69a526ad06e3218d1eb6308010f1"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-3622707",
+      "name": "WSP USA Solutions Inc.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "31e1e39d4ec3c35680e9e4ff57a53c4103be461b12a2137bb5fea7bc03ac1527"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-3870223",
+      "name": "International Aids Vaccine Initiative (IAVI)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "b7dcac7dc926f053008fd49d105937e659ac567985ff1bd3ddad7870d0cbca69"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-3960591",
+      "name": "Social Accountability International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "da63a1142472800abbe1d7e9624db46198fe824f531034bf3b049cbcb69a7a49"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-4052259",
+      "name": "Media Development Investment Fund",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "1f2a1155ee2c2ce5d3826281c68573ebe71796407c10ff03630e6ce727d63398"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-4128413",
+      "name": "Global Alliance for TB Drug Development",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "745e3a3c4dfff9c0e33d7d60bf5d33d7823c0c5da0d0e2dd06c96b2218ee58ac"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-4164140",
+      "name": "International Financial Reporting Standards Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "635fd0b9c2f3f5509dc5ae1584c7796c6bbc925ea65a19423c5ffbb060fcbb65"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-5562308",
+      "name": "New York University",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "bdf09077ded5e5b65627514444998c7af3bb78e57b2a4626b0e6905e7e2f5ae2"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-5563422",
+      "name": "Catholic Relief Services",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "4b75c51490c3f6eb2f661ad0e0887e80b8148ff0d63b04ef7143db1284a1e06c"
+    },
+    {
+      "registry_id": "IATI:US-EIN-13-5660870",
+      "name": "The International Rescue Committee",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "6b4faf5299bc5addfa2d8ff2efc25387ae32410bb1e1f9d9a9f9aef756edbb4d"
+    },
+    {
+      "registry_id": "IATI:US-EIN-131837418",
+      "name": "The Foundation Center",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "1d548e3dd8665fdc8251df5bf670a2d93259559ac14ba6067f6c89a1014cfbf5"
+    },
+    {
+      "registry_id": "IATI:US-EIN-134166228",
+      "name": "Acumen",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "31b88592576ab6e9092351f5020e7117df4a9ad303b58df6e451d1aa80dded15"
+    },
+    {
+      "registry_id": "IATI:US-EIN-14-1945286",
+      "name": "The Global Development Incubator, Inc",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "ad0e2b5b4f8bb61bd4cba96c37b04a40ea8da353c1c9520ad014ed5e41c25c5c"
+    },
+    {
+      "registry_id": "IATI:US-EIN-20-0097189",
+      "name": "Mozilla Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "2a4550e3906f0af8800d9f7c6c567fbd3d4574c5de3ef9466f3a0f0d8baa59c0"
+    },
+    {
+      "registry_id": "IATI:US-EIN-20-1173866",
+      "name": "Omidyar Network Fund Inc.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "a2c714e36cfaacad5b04aeeb8e1b6f8fb7d1123250f38d1ed76fbbd211a57d2b"
+    },
+    {
+      "registry_id": "IATI:US-EIN-20-3074517",
+      "name": "TrustAfrica",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "f507017843b2fc8d95650f60e23fe906abc56f640ecb445a1d2af2caff1d9c28"
+    },
+    {
+      "registry_id": "IATI:US-EIN-20-364204",
+      "name": "Asylum Access",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "727eb8fd999b85968c4dc926610378ea97f9b7a3841ed7ba244b90fdd02f2834"
+    },
+    {
+      "registry_id": "IATI:US-EIN-20-3690821",
+      "name": "Rights and Resources Initaitive",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "4e2b7b7e698f53facf66a6047e1cfccdaeeb83f6a875b5f64945b2cb219c127b"
+    },
+    {
+      "registry_id": "IATI:US-EIN-20-4451390",
+      "name": "Natural Resource Governance Institute (NRGI)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "9ab31d269cdb722191ac4838deff1416070a36647bb1c14e6242d61a1d6613a0"
+    },
+    {
+      "registry_id": "IATI:US-EIN-20-8530747",
+      "name": "Results for Development",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "5f0572453d064c9dd1fc74eae45483cc35d04acf4e486153eac6e68996e3d2e5"
+    },
+    {
+      "registry_id": "IATI:US-EIN-203908371",
+      "name": "World Economic Forum",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "3ea3e4a53e6201320d47ed5751dedff50e986dab652ab0bc42466bb3efdc8dc7"
+    },
+    {
+      "registry_id": "IATI:US-EIN-22-2852248",
+      "name": "Village Enterprise",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "64a7c221cd76d2ee6a8ca2c82a92be4a92744a752e76a6c3c7a9118609f01c24"
+    },
+    {
+      "registry_id": "IATI:US-EIN-22-3087809",
+      "name": "IREX (International Research and Exchange Board)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "a636f7104fe621a86e860a2e52056f8b3387ef5dbbbf6505ce0132dcd5c8731b"
+    },
+    {
+      "registry_id": "IATI:US-EIN-22-3900800",
+      "name": "VisionFund International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "24a8ab263ebe140867e42133d475c355ea352acae17f745ee556898e26bc0087"
+    },
+    {
+      "registry_id": "IATI:US-EIN-23-1352010",
+      "name": "American Friends Service Committee",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "420a2c015136c8d5c2b0dd271e3dfea3b8c9a4e964084340b2e4c1a4818ea554"
+    },
+    {
+      "registry_id": "IATI:US-EIN-23-2220051",
+      "name": "iDE",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "6aa28f5b9758f3a1e5ecacd5dc6d2f940a0e4c70c7119e5b38f0a02c21b0af77"
+    },
+    {
+      "registry_id": "IATI:US-EIN-23-6393344",
+      "name": "World Relief Corp of National Association of Evangelicals",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "0b51d09883ff11190b5a15add2f29f2886676e5802ca6485d5227b34c99e16ba"
+    },
+    {
+      "registry_id": "IATI:US-EIN-23-7069110",
+      "name": "Oxfam America",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "a91db7a93bc729ab020f34e23d5d3e0672a366cbb236967cd9e9814651cd89bf"
+    },
+    {
+      "registry_id": "IATI:US-EIN-237297651",
+      "name": "Orbis International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "358547ec19d871411a06f5030bffd09b23b5c565bcfbe74f80366d34a5bdfbbe"
+    },
+    {
+      "registry_id": "IATI:US-EIN-237413005",
+      "name": "FHI360",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "aa92569c06954cc7f1fe7f9d8a7443c583d5525a5bf9dd52a0bd1eeb7c3986fc"
+    },
+    {
+      "registry_id": "IATI:US-EIN-26-0126537",
+      "name": "Global Integrity",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "8b2fa9d86747de2edb17feee1eb37e2e4d9b8721fbbcfce36e32829ab8448286"
+    },
+    {
+      "registry_id": "IATI:US-EIN-26-1401736",
+      "name": "Last Mile Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "ddc72401fb19593c488ef3f156a7f9ef52e3e019e0e18b82cb7e9206d8d7cdaf"
+    },
+    {
+      "registry_id": "IATI:US-EIN-26-1931968",
+      "name": "Equimundo: Center for Masculinities and Social Justice",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "2f6203aa3931061f584d4d166a528b9cf6726327784d0099d485654541312d4a"
+    },
+    {
+      "registry_id": "IATI:US-EIN-26-3933134",
+      "name": "Special Hope Network",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "cea072f5caf4fb4aa75a4e7f2bcc8a88bf6461a3aab64f3889522c35b90b4811"
+    },
+    {
+      "registry_id": "IATI:US-EIN-26-4129153",
+      "name": "Climate Policy Initiative",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "794a250cf7c68c8bddcbfbe48da40417596acba62dee910ef3fd51cd12c2de92"
+    },
+    {
+      "registry_id": "IATI:US-EIN-262048480",
+      "name": "ImpactAssets Inc.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "c0d121d0b21c6d6605f170fd5a680e40c8dfb921bf780ab50c5863a6d0752062"
+    },
+    {
+      "registry_id": "IATI:US-EIN-262681792",
+      "name": "International Initiative for Impact Evaluation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "fd1691b3175b69dd01ef40db69305c2e1fa89b008552f9bf60a0c99cfc5373f7"
+    },
+    {
+      "registry_id": "IATI:US-EIN-27-0915757",
+      "name": "Digital Impact Alliance at Capital For Good",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "89740fc76b487c30c3f9d4f7423342433e6d982c3f68707b56fa4e6646beabe8"
+    },
+    {
+      "registry_id": "IATI:US-EIN-27-1414646",
+      "name": "Clinton Health Access Initiative",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "612353465adc6a5278df8c198ee13b8a2b2b3ef9d67b14b179d8d58990cbc0e8"
+    },
+    {
+      "registry_id": "IATI:US-EIN-27-1661997",
+      "name": "GiveDirectly",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "3a003559e8043e2d36d0f4b0f4ea597c6535cc980e3bfc12ac16cf5247ca6bb5"
+    },
+    {
+      "registry_id": "IATI:US-EIN-27-3166994",
+      "name": "Global Impact Investing Network",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "4168680cf95f2f14b8ae4d84429b1b8d06eb57930be062d01e7f4acf44e14aed"
+    },
+    {
+      "registry_id": "IATI:US-EIN-27-3440108",
+      "name": "Vera Solutions",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "2f4b3e1bffafcf6d16c4a8fb4514154431de4bf02aec0036980b620864a7965b"
+    },
+    {
+      "registry_id": "IATI:US-EIN-27-3755556",
+      "name": "IDEO.org",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "07737df53469d53ded41caa3842775ccca5bf11e16202dd1ab6472293d806115"
+    },
+    {
+      "registry_id": "IATI:US-EIN-27-4933181",
+      "name": "IDinsight",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "fc3b0c19eb42d7a99257e8d2a454e1c1866d8e87723505f52403d6ed2991a688"
+    },
+    {
+      "registry_id": "IATI:US-EIN-27-5026293",
+      "name": "Disability Rights Fund",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "6e3306476d54456d824366f5a49d1567a5bc26ce185df4d2700eb716b629bb00"
+    },
+    {
+      "registry_id": "IATI:US-EIN-27-5026463",
+      "name": "Disability Rights Advocacy Fund",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "cf8713587e8f78e42fe89f0ea1388308cb8b18dbfc9c912e767afffbc3832599"
+    },
+    {
+      "registry_id": "IATI:US-EIN-30-0739799",
+      "name": "Heartland Alliance International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "71d6fa6230cf5233e8daec3a5b9d2a5b0bdfc8f4c9f1e6c7eb188166ef9ac8fa"
+    },
+    {
+      "registry_id": "IATI:US-EIN-30-0805768",
+      "name": "The Freedom Fund (US)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "8a09512e66358545f121ac89ffe964b69e2d5849bd4ea83770e5730955f2ff1f"
+    },
+    {
+      "registry_id": "IATI:US-EIN-300108263",
+      "name": "GlobalGiving.org",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "1f82b97bef596408d30884973c0862cd4ba59b689c284c532dfb997521b9f727"
+    },
+    {
+      "registry_id": "IATI:US-EIN-32-0060251",
+      "name": "AIDSPAN",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "6343da1c02acb5031fe9220e578854c3a2fac9add4c34e1412985e947a4f030e"
+    },
+    {
+      "registry_id": "IATI:US-EIN-33-1112770",
+      "name": "CLASP",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "b5e64d89e35980ff46ba6b0a224a7bba1969e1f962520e2146482cdcd8d0421c"
+    },
+    {
+      "registry_id": "IATI:US-EIN-37-1552838",
+      "name": "GSMA Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "59dec59797b34263993f030f3a4676eb44fd0866232800e5f8bd266dea35d7db"
+    },
+    {
+      "registry_id": "IATI:US-EIN-38-2846307",
+      "name": "Mercy-USA for Aid and Development",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "3895078ed4842cb19319066c0167148c5e1d9ef7041530b02b7f98c5829b7dac"
+    },
+    {
+      "registry_id": "IATI:US-EIN-45-2779314",
+      "name": "Shift Project Ltd.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "40305051088e027c4deddb3a99e1bfd672a8e528488f0a5d4393699fdb9d2187"
+    },
+    {
+      "registry_id": "IATI:US-EIN-45-2796201",
+      "name": "Namati, Inc",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "c7148ee6ea566c62958b3e4e40b194de8c842d32c17bed541c1889b6d29e7fce"
+    },
+    {
+      "registry_id": "IATI:US-EIN-45-4535664",
+      "name": "Harvard Global Research and Support Services, Inc.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "48b31c69431cbded87fdc81d4d4f12c98cfa174cf83c150e98369cd8a8e05ec0"
+    },
+    {
+      "registry_id": "IATI:US-EIN-45-4613016",
+      "name": "Accountability Lab",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "d4c4ef067bc9d67a16edb9cb57fe92abd749e99b703ad4156856c9bd3f1639c9"
+    },
+    {
+      "registry_id": "IATI:US-EIN-45-5015494",
+      "name": "Instiglio",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "0e5b29f93f8b0712f7ba945591bf8a6365edb1d4e7cf1aca2977d014bffdc6f7"
+    },
+    {
+      "registry_id": "IATI:US-EIN-46-3995547",
+      "name": "International Budget Partnership",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "1e43e7678982fe0618c4077c0ebba63b45878c9f993bbb53364e615944fd228b"
+    },
+    {
+      "registry_id": "IATI:US-EIN-463668128",
+      "name": "Women's Refugee Commission",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "aa25688fe0c4c3b42e4fe68a0941d8523d81aed5ec547ba177ed4e1ffc540972"
+    },
+    {
+      "registry_id": "IATI:US-EIN-47-3511012",
+      "name": "SDSN Association, Inc.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "2f24629cd7b1099ed35d148493bd3f5496de353f70dfaa916f201ead7debeada"
+    },
+    {
+      "registry_id": "IATI:US-EIN-47-3594688",
+      "name": "Global Fund to End Modern Slavery",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "cc72db6b918e70f4ce225cd368527784b0f78281dd873957462582a59c11c28d"
+    },
+    {
+      "registry_id": "IATI:US-EIN-47-4128047",
+      "name": "Friends of Publish What You Fund",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "d072fa327545e7508f0151052b03894a481a2e0281312a4b97f988a976882457"
+    },
+    {
+      "registry_id": "IATI:US-EIN-47-4606264",
+      "name": "Hala Systems, Inc.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "c2fd0a73d17fbaec049c63b81d2ae1cfdd3ecd12daedeb232da5026a693bb366"
+    },
+    {
+      "registry_id": "IATI:US-EIN-47-5049026",
+      "name": "International Youth Alliance for Family Planning",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "053f7a56fc80b0fcb72b86e6d54cf6697143aa57d78a5274c726d38ea4be8061"
+    },
+    {
+      "registry_id": "IATI:US-EIN-47-5412885",
+      "name": "Amped Innovation PBC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "e859a52ae1ff18f5e9f6dc1ee1617a2a1be350898bf57758cec59d14e199d0b5"
+    },
+    {
+      "registry_id": "IATI:US-EIN-47-5677755",
+      "name": "Institute for Security and Technology",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "60aae00d0ff1380012d7c2ad5517f08326a286af327c25c6da22ce3cacd88809"
+    },
+    {
+      "registry_id": "IATI:US-EIN-471065461",
+      "name": "The Global Forum on MSM & HIV (MSMGF)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "834deceb2f9ac6a2e69c3fa576cb84b4d8f75ac1e505f2744b4c3111aaa140e6"
+    },
+    {
+      "registry_id": "IATI:US-EIN-52-0595110",
+      "name": "Johns Hopkins University",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "14b3006b9ac0b79b361b7bf8b1cd7ce635d43f184599fc9eba701890018d6daf"
+    },
+    {
+      "registry_id": "IATI:US-EIN-52-1238773",
+      "name": "Women's Environment & Development Organization",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "7f44a3ea8ccac4b855eb94602f5ca49e9acfd2de83bc26ef25e3f5e2987c87bb"
+    },
+    {
+      "registry_id": "IATI:US-EIN-52-1398742",
+      "name": "Center for International Private Enterprise",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "bdf9746246b3ba616ac0d2890889cd7edb52649d9dc27eb701bbab83bdab4c9d"
+    },
+    {
+      "registry_id": "IATI:US-EIN-52-1497470",
+      "name": "Conservation International Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "fbbe02ee6bc6731576f6bbba5ab1dfdfe28065a61ac3f9c1c7c2afdb611c6741"
+    },
+    {
+      "registry_id": "IATI:US-EIN-52-1527835",
+      "name": "International Foundation for Electoral Systems",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "8505ecaa9242e0d0c87ff4cd4054b91a0daeb54645597635a274273dcea7181c"
+    },
+    {
+      "registry_id": "IATI:US-EIN-52-1764268",
+      "name": "BSR",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "b0e3138f7a0c6d4ed83af99b01571e9789405440f0476fc3b56deb93a8c3bbc1"
+    },
+    {
+      "registry_id": "IATI:US-EIN-52-1780162",
+      "name": "Eurasia Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "f7ecde200012a414df7af2535c2597d109da5a1fcf2078d40c432204495141cb"
+    },
+    {
+      "registry_id": "IATI:US-EIN-52-1818273",
+      "name": "International Center for Not-for-Profit Law",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "6a5d7dd532f7f29742890ee4196817f714d8104b9e7cdca93a85db7b8047b49a"
+    },
+    {
+      "registry_id": "IATI:US-EIN-52-1826242",
+      "name": "Tanager",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "569b49b0ad96fb07df5e57845e9220cfbb4051961774b6f9908733d10fc30196"
+    },
+    {
+      "registry_id": "IATI:US-EIN-52-2135531",
+      "name": "Forest Trends Association",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "e991da0b54377d81a72822714ec16e31f35839fd2a1bfc36e9ab1ce7e2350763"
+    },
+    {
+      "registry_id": "IATI:US-EIN-52-2145827",
+      "name": "Chemonics International Inc.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "5fd0e25134116ab9b144da9ce6f8533df1573ef60708d24e4d8d22031eb4a84a"
+    },
+    {
+      "registry_id": "IATI:US-EIN-521257057",
+      "name": "World Resources Institute",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "414b96e43f29e3f39d3ecbeebd4686b3b35f17e710148a2454e6b95c5cd88a9b"
+    },
+    {
+      "registry_id": "IATI:US-EIN-521291786",
+      "name": "Association for Women's Rights in Development (AWID)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "7cb0bb8453a70741fb1bd59959e9ace194bebe0b6997624c5de7abcd2e46d4d0"
+    },
+    {
+      "registry_id": "IATI:US-EIN-521338892",
+      "name": "National Democratic Institute for International Affairs",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "ee060c1d2183d5c7717b8cd37c7b92d9056f96b35a072427d27f57b0ef2eefe2"
+    },
+    {
+      "registry_id": "IATI:US-EIN-521750875",
+      "name": "Iraq Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "80206e105125639a5e78836588bdc6a5f2094672d6a328c7232e450b76e2ffaa"
+    },
+    {
+      "registry_id": "IATI:US-EIN-522042014",
+      "name": "GoodWeave International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "97aabb316d57d26b1d54d19f935e4376cc0ba9a2def5fbfe7583d913ffadf2c4"
+    },
+    {
+      "registry_id": "IATI:US-EIN-522043740",
+      "name": "Discovery Learning Alliance, Inc.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "77b9c71bf1dbf749f90d17a719fbbcda753dd0e99ee6748e41675c624bc85adb"
+    },
+    {
+      "registry_id": "IATI:US-EIN-522044704",
+      "name": "Aeras",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "efed00879f86e2b3e1c7ecf77ba22cc5bc001cee6bd051b0c54f75bd39ea2015"
+    },
+    {
+      "registry_id": "IATI:US-EIN-522112460",
+      "name": "IMA World Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "f8717ad07daaa41f761ca43c94af444d3ddee49beea8a32020b5cb57ce305d6b"
+    },
+    {
+      "registry_id": "IATI:US-EIN-53-0196584",
+      "name": "The George Washington University",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "89424103cd53a45575619cc002e473abef7e63adbec4cbfe79cbec3fae2184bd"
+    },
+    {
+      "registry_id": "IATI:US-EIN-53-0196603",
+      "name": "Georgetown University",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "6d6cfa38826ac9f2987be922eaac426cbabe672e9267e5e8618eab390b4bd1cc"
+    },
+    {
+      "registry_id": "IATI:US-EIN-53-0235320",
+      "name": "Pathfinder International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "19e8fa0a05e6a27d64e85bdbce25e0c4347c34a10325cfe8475fe027ab645278"
+    },
+    {
+      "registry_id": "IATI:US-EIN-53-0242652",
+      "name": "The Nature Conservancy",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "ce9032c68977d0f45911a11c3dd879870e337e75a16646c461f479dec2216863"
+    },
+    {
+      "registry_id": "IATI:US-EIN-54-0536100",
+      "name": "ChildFund International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "6a65cef8afa7553d2b3d102a21dee7a0ffd0c12cf62924a71bc9632929ee75d4"
+    },
+    {
+      "registry_id": "IATI:US-EIN-550825466",
+      "name": "IntraHealth International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "ffca3cc51de7a9735f775b20771b71ef88d0e1c31dbc42b635a03cd6f6896029"
+    },
+    {
+      "registry_id": "IATI:US-EIN-56-1071085",
+      "name": "Ipas",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "a49fc8543164e8b11cbcb375d6d7ac1aaff9c1a9b1c0e19fb4cedbb19c5f0973"
+    },
+    {
+      "registry_id": "IATI:US-EIN-56-2460366",
+      "name": "Conflict Dynamics International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "8d2958e95a26ef33a71cac0fc83fce2f52679f272708fc754d64881673a9470d"
+    },
+    {
+      "registry_id": "IATI:US-EIN-58-1454716",
+      "name": "The Carter Center",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "38cf7a8a727ee814cfd7a8fc6e3f3e078d83a87d5b88a7fe0a5b137e32468467"
+    },
+    {
+      "registry_id": "IATI:US-EIN-58-1593137",
+      "name": "DKT International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "07f523b1445172bd9cf0a4031b483d781c39d1f7013e4f5661b4a781d077509e"
+    },
+    {
+      "registry_id": "IATI:US-EIN-58-2368165",
+      "name": "United Nations Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "ce5c66aee756f4e42e83ba66849647af74320fa73b67a960ed43307cae91c89d"
+    },
+    {
+      "registry_id": "IATI:US-EIN-61-1725201",
+      "name": "Field Ready, USA",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "ea8d02658864899df048047457134d3f2bbde156ac05a6bca3df149ee4b81531"
+    },
+    {
+      "registry_id": "IATI:US-EIN-63-0676451",
+      "name": "International Fertilizer Development Center",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "b9f9e20b1b43deaed8cc907d960744162298513f441c8c00165b86232df2aacf"
+    },
+    {
+      "registry_id": "IATI:US-EIN-74-2244146",
+      "name": "Rocky Mountain Institute",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "dbbd2f8ee9534af33c2f41127ebd5445161cb6e31506261d31f9e8039d02ca5a"
+    },
+    {
+      "registry_id": "IATI:US-EIN-75-3130860",
+      "name": "Center for Civilians in Conflict",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "a0d7e5c8d0630d4a8281dbff313f9cdde9e326e696240a308f5405f970f87acd"
+    },
+    {
+      "registry_id": "IATI:US-EIN-770155782",
+      "name": "Global Fund for Women",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "27b33a7e1d416fa1ffc103a2f02e9027f5d74ca3853e67ce8d55d77155add3e3"
+    },
+    {
+      "registry_id": "IATI:US-EIN-81-2108637",
+      "name": "Dalberg Catalyst",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "51e644bf273ac5e8aef1d7e4de7c6bf80b524890f1eaef823d25597afc2bbda6"
+    },
+    {
+      "registry_id": "IATI:US-EIN-81-2339233",
+      "name": "Youth Development Labs Inc",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "9ef162928091c13b6ebbf35b25718c3adee8c3a71f56387c1b49bda29a72e08e"
+    },
+    {
+      "registry_id": "IATI:US-EIN-81-3014704",
+      "name": "Syria Justice and Accountability Centre (SJAC)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "240f93f22566c491c36ec8ca5e454559d9e0d4bfe90ae45033d64d9342417b33"
+    },
+    {
+      "registry_id": "IATI:US-EIN-82-0644678",
+      "name": "Synergía - Initiatives for Human Rights",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "23c9a47fe20d164eb7f41f192d786ad10330305073ebe6b5766483c7786100a3"
+    },
+    {
+      "registry_id": "IATI:US-EIN-82-3941326",
+      "name": "Luminate Foundation Inc.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "cc5a2bc09f321bb2ed807b9c2f87efc95429b0521e221483a4d1da924f9f1c82"
+    },
+    {
+      "registry_id": "IATI:US-EIN-83-1236759",
+      "name": "Neopenda",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "57a45f1bc91f22a9ce4a6c8b19fdcbae8d29cf08152ca7f8c8d991d983d49a32"
+    },
+    {
+      "registry_id": "IATI:US-EIN-83-2847769",
+      "name": "60 Decibels",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "0193ea7f3fcff397ac4911347e8691e46f9555d37084ef3118e3dee10deee872"
+    },
+    {
+      "registry_id": "IATI:US-EIN-83-3580499",
+      "name": "Ocean Risk and Resilience Action Alliance Inc.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "a0760d1b24dff0b8fd613e9d071fde722f41c41c5560b163dc1da2ad1089ba51"
+    },
+    {
+      "registry_id": "IATI:US-EIN-83-3732786",
+      "name": "Alliance for Global Water Adaptation, Inc",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "000c0a059da6dae4fdbcd925831c7cdeff46381a0579d79b7d99c3cddcbad75c"
+    },
+    {
+      "registry_id": "IATI:US-EIN-84-1166148",
+      "name": "Water for People",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "04e34f663c6fdc8fa70e83a2dad52632b319454e0bcea43c8dd2695a62461ad0"
+    },
+    {
+      "registry_id": "IATI:US-EIN-84-1648607",
+      "name": "Educate!",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "6e441d973b2927e553c357b31aaff07765190955899868a8fd62a6261afafd5c"
+    },
+    {
+      "registry_id": "IATI:US-EIN-84-3344516",
+      "name": "Aceli Africa, Inc.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "2f1df32d4db2a1de7446c6d62cb86f5158a152d25e4db6dadd29fbc418301898"
+    },
+    {
+      "registry_id": "IATI:US-EIN-84-4785944",
+      "name": "Mighty Earth",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "d1c994e55b2cc9e8311c24b7544c174dfdec4e1019409192dfd37e03f5b33551"
+    },
+    {
+      "registry_id": "IATI:US-EIN-843236198",
+      "name": "Corus International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "3a56eb4cee4d64424f4856b3f876dbb5c99c3e9b826ed6c31a67d1ba0063a15a"
+    },
+    {
+      "registry_id": "IATI:US-EIN-900634376",
+      "name": "C40 Cities Climate Leadership Group Inc",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "8525e9b17b62ee545b022177d719d2e0bee3338d4eae0fbf77aef8f68888bcac"
+    },
+    {
+      "registry_id": "IATI:US-EIN-91-1148123",
+      "name": "Prosper Global (US)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "863611372d814c93a637ce9143958e6f6afa3b2e1276f7dd977874db8eadd43f"
+    },
+    {
+      "registry_id": "IATI:US-EIN-91-1157127",
+      "name": "PATH",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "0696cbba8983b021c6843b9817148960466f91bb3ae3217bb53a380d0ac94997"
+    },
+    {
+      "registry_id": "IATI:US-EIN-91-1179750",
+      "name": "Peace Brigades International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "b62306bcc6d316895fd37a9ceadafcd0d2cd05b65a7b3ca89544d412b335a3bb"
+    },
+    {
+      "registry_id": "IATI:US-EIN-94-3045180",
+      "name": "Rainforest Action Network",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "9d1f3e649fcfb8fb9c0795205907ce32f49da5451bd12731548eb56b8d8dd3d7"
+    },
+    {
+      "registry_id": "IATI:US-EIN-941191246",
+      "name": "The Asia Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "9be8d7ea12f5e814456d8a1c569606d16227002534efa43e0f921ef49ef0eaf0"
+    },
+    {
+      "registry_id": "IATI:US-EIN-941655673",
+      "name": "The William and Flora Hewlett Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "9f0b088bdb55e9422787ad45bef372071cef465bd287704a3c4a00fa0eb7a919"
+    },
+    {
+      "registry_id": "IATI:US-EIN-943287156",
+      "name": "Association for Progressive Communication",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "17b0d53270a8de0e429eddfd3de54ac36aad32e1f953f92eba7d9701fb6dc61a"
+    },
+    {
+      "registry_id": "IATI:US-EIN-95-3202116",
+      "name": "World Vision International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "b7a2472b7448b3b3103b12c828b3e8688fefbf9c23eba4b3d8531b218384547c"
+    },
+    {
+      "registry_id": "IATI:US-EIN-98-0513530",
+      "name": "Alliance for a Green Revolution for Africa",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "8d46dbe72ff7848aa5bf4f4106b340f282064e3731663d813bbd30e719bda191"
+    },
+    {
+      "registry_id": "IATI:US-EIN-99-2897200",
+      "name": "Proximity 2 Humanity",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "73c658afc99c85d22e7488ce417b7ba0960a5419b82a1e6db84ed877e738a4d9"
+    },
+    {
+      "registry_id": "IATI:US-GOV-1",
+      "name": "United States Agency for International Development (USAID)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "d15f20ea3f0159f682b6cb704f192556dac3319715a9cc040378dd2f6586dacf"
+    },
+    {
+      "registry_id": "IATI:US-GOV-10",
+      "name": "Peace Corp",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "c90bdc3de42b4876c7e0f32da5d5537960c11963232001c2569b5578a9b64d3e"
+    },
+    {
+      "registry_id": "IATI:US-GOV-11",
+      "name": "United States Department of State",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "76fd0939dc494d587d909c892a062ee50bf6f62ea2a1b54938dfec7d1f0864f3"
+    },
+    {
+      "registry_id": "IATI:US-GOV-12",
+      "name": "United States Trade and Development Agency",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "8d1f9bdee7099979498cc6bfea8621692d90e89eec1245e19ccab5e2e6e5086e"
+    },
+    {
+      "registry_id": "IATI:US-GOV-13",
+      "name": "United States African Development Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "963f9ae4ad161a4284f054d6df1e6334f95007581d7978a59f239d12c32efb47"
+    },
+    {
+      "registry_id": "IATI:US-GOV-14",
+      "name": "United States Health and Human Services",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "29ea1823ca7c142bc7a51f529463eb93e57fefaa3e1000cbfc801823b56a54ef"
+    },
+    {
+      "registry_id": "IATI:US-GOV-15",
+      "name": "United States Department of Justice",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "3d8c96adae0304f628e8ade31950ab3f06332be6f762b96f80a7551d129f8f85"
+    },
+    {
+      "registry_id": "IATI:US-GOV-16",
+      "name": "United States Department of Commerce",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "f8e99ee39e31a0f119b198eaf202382eb9f847a863058c36faaaae02e8d65b71"
+    },
+    {
+      "registry_id": "IATI:US-GOV-17",
+      "name": "United States Department of Labor",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "b661ff20c8468b13f0b4f82b814f048b21844a1fd1277c8f3680f66128c21916"
+    },
+    {
+      "registry_id": "IATI:US-GOV-18",
+      "name": "Millennium Challenge Corporation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "146d3a148a9924825fa5e95fdda2ce24b5e997de506aef41341f4ffec4f4d58c"
+    },
+    {
+      "registry_id": "IATI:US-GOV-19",
+      "name": "United States Department of Homeland Security",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "77c767d2736051499e7ee1e1ec94e1c71f61156bf9746c333a27629851c41e34"
+    },
+    {
+      "registry_id": "IATI:US-GOV-2",
+      "name": "United States Department of Agriculture",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "66bd59089a15dd204e1a686b27f8ee5109a594725d03381fc3c3a5b3db19b7cb"
+    },
+    {
+      "registry_id": "IATI:US-GOV-20",
+      "name": "United States Department of Energy",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "23ad96a8cc67f8807591d7a5cb358f0efb82f4dff6e69399317c3c428f67ffa9"
+    },
+    {
+      "registry_id": "IATI:US-GOV-21",
+      "name": "Inter-American Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "575f6dff51225a2229aff879773481892274f8343b32d0fc3a9f877769023af4"
+    },
+    {
+      "registry_id": "IATI:US-GOV-22",
+      "name": "United States International Development Finance Corporation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "ca8eb3416aafe59d5155a78e2541a9eded268bb17eb34ec9b952a4a7c0b5036c"
+    },
+    {
+      "registry_id": "IATI:US-GOV-23",
+      "name": "United States Federal Trade Commission",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "0efee8cd1f0b73857d36c9d89ac621e028ce435be27e2226838c131513c8e616"
+    },
+    {
+      "registry_id": "IATI:US-GOV-26",
+      "name": "United States Department of Transportation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "68a1150df858cba2abb4b83c16051222c4540d4dc376bedd0402626ec9663167"
+    },
+    {
+      "registry_id": "IATI:US-GOV-32",
+      "name": "United States Environmental Protection Agency",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "7019507864906d21e326bc5d0562d6ea0439e1ce3f915d95edb1b515d39a22cc"
+    },
+    {
+      "registry_id": "IATI:US-GOV-6",
+      "name": "United States Department of the Treasury",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "af06d3913cb8b3e5aaa1b0751c524779e3422a17c651c1da1f0e043d3a00df72"
+    },
+    {
+      "registry_id": "IATI:US-GOV-7",
+      "name": "United States Department of Defense",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "ce97cfa8773e310854ceaa44b810f24e517f3adfd61423402e98349d18e84725"
+    },
+    {
+      "registry_id": "IATI:US-GOV-9",
+      "name": "United States Department of Interior",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "5844c04bbab01f8f07fc8822632ef2bc9c1df2e47a07c94c3973ef027879518e"
+    },
+    {
+      "registry_id": "IATI:US-IRS-13-5661832",
+      "name": "Plan International USA",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "7bfe6305afced1c9351f5f5df7908225f22b34b4f9b1b9a7ee3d07468055c68c"
+    },
+    {
+      "registry_id": "IATI:US-IRS-562339052",
+      "name": "CDA Collaborative Learning Projects",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "5904eeb95e4ef935c2a2ca3d8777df6af48dbde98523b2501d77423140114ee2"
+    },
+    {
+      "registry_id": "IATI:US-SAM-LQTJNBUD91Q3",
+      "name": "Atlantic Council of the United States, Inc. (The)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "bdece92703e3596a44c6aa9285f960f09de91cb5c73135a341ce30f8b3709d8a"
+    },
+    {
+      "registry_id": "IATI:US-SAM-VJ8RGVMEPAT7",
+      "name": "New Digital Trade Coalition Inc.",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "33afdd23a82ef5f8d11022ce0d711b9acb4c891e7b19c6c791f76609d1520bf0"
+    },
+    {
+      "registry_id": "IATI:XI-BRIDGE-1812689272",
+      "name": "The Mailman School of Public Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "5ceb5d673da955104e10ce1e41b9bb60b10a5ac4296d36e5c1d0130384d7e360"
+    },
+    {
+      "registry_id": "IATI:XI-BRIDGE-6385676864",
+      "name": "GEF Secretariat",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "04a10cf014128b250bdcb96052e348f8d664d4b50561a6a349bca5646d4e98f6"
+    },
+    {
+      "registry_id": "IATI:XI-GRID-GRID_419346_D",
+      "name": "International Food Policy Research Institute",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "df73dfd0ac8a5eecb1f7e4afba4b13326d5f26c4b233921d7dd6d514a5374e60"
+    },
+    {
+      "registry_id": "IATI:XI-IATI-1001",
+      "name": "The Coca-Cola Export Corporation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "e56b34299c9b216d635db0f1075db0c3586efa873f551ff3aa5f7804c688d66f"
+    },
+    {
+      "registry_id": "IATI:XI-IATI-MIF",
+      "name": "Multilateral Investment Fund",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "d8ed129781a9e33c8d26ed1228feb8d5e29f19ea32815a3e8adc060c3aca292c"
+    },
+    {
+      "registry_id": "IATI:XI-IATI-OCHASDC",
+      "name": "United Nations Office for the Coordination of Humanitarian Affairs (Specially-Designated Contributions)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "f4f33c6a5c825db1ea190c305746acdd6e95f2263b8c31353eb8250269a60fb4"
+    },
+    {
+      "registry_id": "IATI:XI-IATI-WBTF",
+      "name": "World Bank Trust Funds",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "8898422447058b570c68f7068d91e024ce551c822f23fe3a6395dd182cf64a21"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-21032",
+      "name": "Population Service International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "fa7c92b2dea4141a16870c4f5de633fd6e934d49237d3fbffed3a8ff808f757e"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-41111",
+      "name": "United Nations Capital Development Fund",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "af373e41ee4949878547f213cda850ff6ed64a1e144c12898500d1487b31a7a1"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-41149",
+      "name": "United Nations Development Coordination Office",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "e91ee1d5f2f52ef73dbad97977f5e18c64ecded1184f6d7d2c757fc8ff10c094"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-43000",
+      "name": "International Monetary Fund",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "3d8cb5cfa1a440f0047d27e672e2d96995efc0cf7b73ce89e99f7947046bcfe1"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-46012",
+      "name": "IDB Invest",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "0421b282784ea67fb80a4237905a35f9a50cb8aeabcc0ad3445ac1d0212962c8"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-47111",
+      "name": "Adaptation Fund",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "138f3b3adbab6388ba14e2ce0a6ecc3e0e6b6cb2539cbe8f9b718f611cc5201e"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-47501",
+      "name": "Global Partnership for Education",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "ae58c03831f14b03c2ee859b4b07154ec89f801d0c1c6a7c95933a5f2cf2d225"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-903",
+      "name": "International Finance Corporation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "ed204c4296d6e0fca038e51bcd4fe257b06f20a0411f2566233b55a3fe797b7c"
+    },
+    {
+      "registry_id": "IATI:XM-OCHA-CERF",
+      "name": "United Nations Central Emergency Response Fund (CERF)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "3cd999504e6eefda6d3a5cc3d49a0db17cf2caec10c1cc69271a90e3bd71173d"
+    },
+    {
+      "registry_id": "OC:AEROSPACE-ENGINEERING-SOLUTION",
+      "name": "Aerospace Engineering Solutions",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/aerospace-engineering-solution",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "dff7ffdb09ee53ac60d03a89b545a6c5f87f69ac46d06edc9875fde9b749a3f9"
+    },
+    {
+      "registry_id": "OC:ALI-DACRE",
+      "name": "ali dacre",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/ali-dacre",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "ea87e60d558d1cddd8278de41d0c459614f97c08131fa51c0adcc37de9a221bf"
+    },
+    {
+      "registry_id": "OC:AVN-GAMES",
+      "name": "AVN Games",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/avn-games",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "aee9b4b3dc3a7e52c59e467724072e945fc05189b4c838ae0085efcec3696ec6"
+    },
+    {
+      "registry_id": "OC:BDTJLCLUB0",
+      "name": "bdtjlclub",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/bdtjlclub0",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "65d9cbd52d5b690c4d49dc42e26dee76e264e1152ed445c18943982b5ccbe6f4"
+    },
+    {
+      "registry_id": "OC:DOROTAALEKSANDRA",
+      "name": "DorotaAleksandra",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/dorotaaleksandra",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "a8be49c80fbebaec0f3207f2c4001545c666198fcc6a86437a9fb7937a178dd6"
+    },
+    {
+      "registry_id": "OC:H-LANG",
+      "name": "h-lang",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/h-lang",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "9447bb70559a48e2b8a7fe617c30c036e041a91502d17cc32eb571957d443763"
+    },
+    {
+      "registry_id": "OC:HELLODEWEALTHMANAGEMENT",
+      "name": "Hello De Wealth Management",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/hellodewealthmanagement",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "87c87c8a79c40785fd015f411ebe560c427160de64b9fddac35e50af8a02f1f5"
+    },
+    {
+      "registry_id": "OC:HOPEPARTYGNV",
+      "name": "Hope Party",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/hopepartygnv",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "f1d015902e6736fd2bbafeb514dc814066ab40547ec989113aa093d7f1675708"
+    },
+    {
+      "registry_id": "OC:JET-AVIATION-SPARES-AVIATION-A",
+      "name": "Jet Aviation Spares – Aviation & NSN Parts Distributor",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/jet-aviation-spares-aviation-a",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "6191a6404f390f737d9e7dfd91b042946346bb49cbebdfafae78b41b2dc6350b"
+    },
+    {
+      "registry_id": "OC:LMC-UAPD-STRIKE",
+      "name": "LMC Strike Fund",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/lmc-uapd-strike",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "246d2c788f8b380489b383843299a884314adfa70fdd9d7e5ecf3d2aae8866f0"
+    },
+    {
+      "registry_id": "OC:PARKWAYESTIMATING",
+      "name": "Parkway Estimating",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/parkwayestimating",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "72bd306979d28e6ff3aa3b5ff957e2343b892611449ec5aeb2fa7e7dfe592508"
+    },
+    {
+      "registry_id": "OC:QUOTEMARKS",
+      "name": "Quotemarks",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://quotemarks.app/",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "a55b02b42679e42a3e6c353d5519533507fa64bb6823177705f69cbabbedd95d"
+    },
+    {
+      "registry_id": "OC:ROBERT-MCLAUGHLIN",
+      "name": "Robert McLaughlin",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/robert-mclaughlin",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "583243a36e3bb82bc847fc4a6599027af5923b42fbdab053217774deced329dc"
+    },
+    {
+      "registry_id": "OC:SCHOOL-PARENTS",
+      "name": "School Parents",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/school-parents",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "bad7cc95cefd28362534f97b2ab7bc0942e9ea1ea4cdf7dfeb03e5527e02f772"
+    },
+    {
+      "registry_id": "OC:SOPHIESERRANO",
+      "name": "Sophie Serrano Photography",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/sophieserrano",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "a2270a5b091a01d4126c8cb6199067fdcb9690b6e1e572688ae41622c6b0c232"
+    },
+    {
+      "registry_id": "US-GRANTS:334259",
+      "name": "U.S. Mission to Mozambique",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "1fc6e944eb3b893bb9c7376ef2bb9ff904e58aec56a8ce392136eac90f737296"
+    },
+    {
+      "registry_id": "US-GRANTS:336506",
+      "name": "Office of the National Coordinator",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "2a12d51b1007235f5c1162da5e9cc5d2552d8bc6f7e6e46ef670c3f76a1f1529"
+    },
+    {
+      "registry_id": "US-GRANTS:337086",
+      "name": "Centers for Disease Control - OPHPR",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "f7d55ae235866f878cb686d49db8da9d6c5c5b3323591b665d76d87ef6f19867"
+    },
+    {
+      "registry_id": "US-GRANTS:355417",
+      "name": "Centers for Disease Control and Prevention - ERA",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "f83f5384ccd2e4a1686d81b03c6198c6c703d40a8ffcbb7754da9319096bde03"
+    },
+    {
+      "registry_id": "US-GRANTS:355646",
+      "name": "Center for Medicare and Medicaid Services",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "f5cc3e16369f25738ad4d65499b810fe3bbbff48a6df651fd6c3d22fa4413d40"
+    },
+    {
+      "registry_id": "US-GRANTS:355824",
+      "name": "Office of the Assistant Secretary for Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "84c11a70522dbb3c121557070cc065356c9f55cba4b5da9223f392cb9c274314"
+    },
+    {
+      "registry_id": "US-GRANTS:355825",
+      "name": "Office of the Assistant Secretary for Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "3edfde3ec19d2a4bd76a1beb0f4386dbe661335f0bcd63eea1662ddabf7dd2cb"
+    },
+    {
+      "registry_id": "US-GRANTS:355829",
+      "name": "Office of the Assistant Secretary for Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "ede9fc7103974aae498094b71af9e0dd4224565dea4834dd09fa1a2861532da7"
+    },
+    {
+      "registry_id": "US-GRANTS:355830",
+      "name": "Office of the Assistant Secretary for Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "01b3288a4d5014b607e7e424d6598578abe522591b66b7305fcb0ae720317e24"
+    },
+    {
+      "registry_id": "US-GRANTS:356052",
+      "name": "Food and Drug Administration",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "5ac5cb58fbf7b2933789b8279a02f62b98bf55b849818d051359fd75132b6bc7"
+    },
+    {
+      "registry_id": "US-GRANTS:356163",
+      "name": "Centers for Disease Control and Prevention - ERA",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "70e868df261dd6f97205936b0a43121cea52fed720034b59244397c3440b0b6e"
+    },
+    {
+      "registry_id": "US-GRANTS:358912",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "ac85ae3138db3ec7980dee1cab36c9651f6ae846c3eb5efba1c300e1f78cbd8c"
+    },
+    {
+      "registry_id": "US-GRANTS:359004",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "21a71dca5fcb00914b8e96d5a6034069fa9397a0a79ec5bb6873f5fa382e829b"
+    },
+    {
+      "registry_id": "US-GRANTS:359138",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "907495af2e0e0a09b8f72cddfff89b55a9e942a6d5dac47acd45f816373e9063"
+    },
+    {
+      "registry_id": "US-GRANTS:359158",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "014e1d246667a172a3ff8fd72fa2882b84e0d5a652464d06ae37faa6ae1e60e5"
+    },
+    {
+      "registry_id": "US-GRANTS:359665",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "3fb583a7efa03f8df2e659d4b676c3378564d1a9f62987abc2022e179ed8c4c4"
+    },
+    {
+      "registry_id": "US-GRANTS:359864",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "64cd6a138672489c8a6dff16e02cb9e2796293cdd08c4fc2bb4086c83c2c7579"
+    },
+    {
+      "registry_id": "US-GRANTS:359865",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "c8c71a2120465aa62bbb36d517f41da83374e04ce9918a7400c6456effe06b77"
+    },
+    {
+      "registry_id": "US-GRANTS:359941",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "3cc9359ce2324d1c8d895ba838ae1d2c9c5ec6a337834554431292a2e9b3551b"
+    },
+    {
+      "registry_id": "US-GRANTS:359970",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "39344b78922fdd4171d88c9c06825e7800e63821bf53f2b5deeacc4563f3ad1d"
+    },
+    {
+      "registry_id": "US-GRANTS:360645",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "b683cfc4906d8f5fcab51aedf0b66151717fd2955326902f01c9da3779a44a1d"
+    },
+    {
+      "registry_id": "US-GRANTS:361521",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "6c33985f7ad35657b0f11c1cb46a7c3153bd517020cc6693a0f49ba3b25d9bf5"
+    },
+    {
+      "registry_id": "US-GRANTS:361754",
+      "name": "Office of the Assistant Secretary for Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "85007873b77939ef64228b340bc610aea5c532a57f3ad27bdcc1ace1ea54420a"
+    },
+    {
+      "registry_id": "US-GRANTS:362108",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "e75480e662d6f27b12275fe4f0058ca948510ed36083b259bd3fb39919018d3f"
+    },
+    {
+      "registry_id": "US-GRANTS:362978",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "8adf162730bf917a1407ffe946e8a3f3481450eada0ea9fdc4b8f30b9d110950"
+    },
+    {
+      "registry_id": "US-GRANTS:363049",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "f4465777fb0c6e7bf060b01a75ab3392494644456567b305a3eadd164eb0245b"
+    },
+    {
+      "registry_id": "US-GRANTS:363054",
+      "name": "Centers for Disease Control and Prevention - ERA",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "ef7b46e152fc93c48c02dffe96a25f6297500558d810508f8b9aac8fe013e513"
+    },
+    {
+      "registry_id": "US-GRANTS:363189",
+      "name": "Centers for Disease Control and Prevention - ERA",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "11645fb7cf57757b095daedb9c31e1852d21c334ea19eaa0d02b7d494810ed0c"
+    },
+    {
+      "registry_id": "US-GRANTS:363195",
+      "name": "Centers for Disease Control and Prevention - ERA",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "eb64dba9034e98385f52ff467789655a2aa955ae30ea48254b964b4fcc8c6c0d"
+    },
+    {
+      "registry_id": "US-GRANTS:363272",
+      "name": "Health Resources and Services Administration",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "a0533d498083386b00e8429320665969f29bacf52d65624e57424a2d22523783"
+    },
+    {
+      "registry_id": "US-GRANTS:363389",
+      "name": "Centers for Disease Control - NCHHSTP",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "4b278e3f5c6115c303469026b5c873d12c7627b001dafc818595f333c2f2cd45"
+    },
+    {
+      "registry_id": "US-GRANTS:363417",
+      "name": "Centers for Disease Control and Prevention - ERA",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "18580d57179189fc34da0c9baf3dbb0b4332cf784da60db4a39decba9c14b854"
+    },
+    {
+      "registry_id": "US-GRANTS:363431",
+      "name": "Centers for Disease Control and Prevention - ERA",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "fa2a883e2886e96ea33d443f37cc09aeb98fc90ea2201a6ed53c586569641a4b"
+    },
+    {
+      "registry_id": "US-GRANTS:363450",
+      "name": "Health Resources and Services Administration",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "9e2cd7d9ff6d946411ea9b998638688f2f9a3f545ccac441c46c4c35bf25e4c6"
+    },
+    {
+      "registry_id": "US-GRANTS:363519",
+      "name": "Centers for Disease Control - NCHHSTP",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "213b7741b471afb2718444f86a2192a33a5f193dc9d985591f6bf78634bea980"
+    },
+    {
+      "registry_id": "US-GRANTS:363580",
+      "name": "Health Resources and Services Administration",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "502b61d20de9ff534d5f136ee15f15dc5f0f6bec0c932f738ffeaadc3a46d1df"
+    },
+    {
+      "registry_id": "US-GRANTS:363581",
+      "name": "Health Resources and Services Administration",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "f8893a169394ae7b4d8e3af8e53a1a7c0ec77384ea190a05ea752ae9799ccc06"
+    },
+    {
+      "registry_id": "US-GRANTS:363601",
+      "name": "Health Resources and Services Administration",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "9533021de98d22a399521a4dc1c4a099871cbf8d3ccac2a426dedbc19e3ec177"
+    },
+    {
+      "registry_id": "US-GRANTS:363650",
+      "name": "Indian Health Service",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "87738df644f46ab26c7856e2daeeed7d72942ee4d66050b1183ec0d4f70f4ad9"
+    },
+    {
+      "registry_id": "US-GRANTS:363713",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "743441b6cb8511aa5ad93cfae30d6ab9d1a5be3a48d02d3788346a7c306947c3"
+    },
+    {
+      "registry_id": "US-GRANTS:363781",
+      "name": "Health Resources and Services Administration",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "3e533f1a66e9aee28f4c65c589bae2ab1a29c95eebd006833ae390f2d26155f6"
+    },
+    {
+      "registry_id": "US-GRANTS:363873",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "a1e4347a195208d216a7eb5951963da2d0bd7ac59eac428177d88cc5f17cfead"
+    },
+    {
+      "registry_id": "US-GRANTS:363939",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "f62be74b47dcaf434709469e2683f7a4bf3b75c3cdd91f732c15e7241439d3f0"
+    },
+    {
+      "registry_id": "US-GRANTS:363940",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "520506ef102934dc6f064578956acac541cfb731e54ac691202a18d65be60810"
+    },
+    {
+      "registry_id": "US-GRANTS:364055",
+      "name": "Centers for Disease Control - NCCDPHP",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "666b1331dc7fd755f517460e1e0c5dfe1a06ff0bb56b449d9798d944cf9abbc7"
+    },
+    {
+      "registry_id": "US-GRANTS:364128",
+      "name": "National Institutes of Health",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "e58709cc795e852fb7d884ba6a9e8ec4c8eca25a4dbfa0cead68cdb5d96d94da"
+    },
+    {
+      "registry_id": "US-GRANTS:364270",
+      "name": "Centers for Disease Control-PHIC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "e17c873e641b443ad5ed0c598288b8de4c3218c0ce62ad07548be31bcbf54056"
+    },
+    {
+      "registry_id": "US-GRANTS:364291",
+      "name": "Environmental Protection Agency",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "b97de80a2e0bb88ea394ae3f4c7a393a17da9c304fbb2f3294a8ed97a6a4f883"
+    },
+    {
+      "registry_id": "US-GRANTS:364314",
+      "name": "Centers for Disease Control-PHIC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "4f3df87f64d5f38a994b6aa823be1a357fb676b16455f269352fe7134972bcec"
+    },
+    {
+      "registry_id": "US-GRANTS:364377",
+      "name": "Centers for Disease Control-PHIC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "GRANTS_GOV_OPPORTUNITY"
+      ],
+      "location": {
+        "country_iso2": "US",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Grants.gov (US federal, free public API)",
+      "last_verified_utc": "2026-12-15T15:05:54.325Z",
+      "integrity_sha256": "bfb06c0ef7ecebe44a71f5d23af93cc67a40beef966eefaf40866a0d3f4b8197"
+    }
+  ]
+}

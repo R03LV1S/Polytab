@@ -1,0 +1,208 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "IE",
+  "admin1_state_province": "_NATIONAL",
+  "count": 10,
+  "organizations": [
+    {
+      "registry_id": "IATI:GB-CHC-1107403",
+      "name": "GOAL",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "IE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "13757b9a3620f71b7e560bf4f54397ff5cdce4d22d4bcae9721d6e1b06ef99dd"
+    },
+    {
+      "registry_id": "IATI:IE-CHY-15037",
+      "name": "Plan Ireland Charitable Assistance Limited",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "IE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "f2f8964517e836083f71415ed946794ec13e115f01574e291121a1d4bf89b262"
+    },
+    {
+      "registry_id": "IATI:IE-CHY-20009090",
+      "name": "Concern Worldwide",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "IE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "ed2daf1cb2fd18e8a0089f7f2922a052eb1c0d8b23dd731a063805676f6db942"
+    },
+    {
+      "registry_id": "IATI:IE-CHY-20009601",
+      "name": "Trocaire",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "IE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "b86c1c0770dc3df8672bbde4db93199a381745afc93a08be7ac617db70edf96f"
+    },
+    {
+      "registry_id": "IATI:IE-CHY-20041069",
+      "name": "Ethiopiaid Ireland",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "IE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "52963fd2b81deb386143f14001b8c7eab1edb1cd0c8080c26b8ac1a1cd9f9df4"
+    },
+    {
+      "registry_id": "IATI:IE-CHY-6410",
+      "name": "Dóchas - Irish Association of Non Governmental Development Organisations",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "IE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "e0b7270be4a7afa80e86330602eea0beb0cfa478bd9f7d9d1faabfdaefc29007"
+    },
+    {
+      "registry_id": "IATI:IE-CHY-6663",
+      "name": "Self Help Africa",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "IE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "ee7637942abe148dff25272b9e48711d72fc68e8e5c427cc94bad8b4fe429b24"
+    },
+    {
+      "registry_id": "IATI:IE-CHY-6998",
+      "name": "Christian Aid Ireland",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "IE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "d4fafbfddb65b52c5b88c33ba00a723191be4c843a780b58b005deaa1351aea3"
+    },
+    {
+      "registry_id": "IATI:XI-ROR-01HXY9878",
+      "name": "Royal College of Surgeons in Ireland",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "IE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "e37d168c85d01f116bf232a5d2fd7f67835b42003a47264bd303fee4a7ba03db"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-21-1",
+      "name": "Ireland - Department of Foreign Affairs",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "IE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "e5f4665afe96d901bfc729f309f0bb1a57c72c7f4db8a5e33404e8be3adc339e"
+    }
+  ]
+}

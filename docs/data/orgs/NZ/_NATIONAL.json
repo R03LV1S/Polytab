@@ -1,0 +1,48 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "NZ",
+  "admin1_state_province": "_NATIONAL",
+  "count": 2,
+  "organizations": [
+    {
+      "registry_id": "IATI:NZ-1",
+      "name": "New Zealand - Ministry of Foreign Affairs and Trade - New Zealand Aid Programme",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "NZ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "7cf46f2002ddccd7146ebd50c62d99a3d25b589962645d7a428720485d5664fa"
+    },
+    {
+      "registry_id": "OC:KA-TAURA",
+      "name": "Kā Taura - Murihiku Māori Youth Workers Collective",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "NZ",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/ka-taura",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "4949ed2cef1f8ec801a848f45200bc5ccb9c8d0f831a62621d9d8580ca841e54"
+    }
+  ]
+}

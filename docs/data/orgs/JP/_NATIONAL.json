@@ -1,0 +1,48 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "JP",
+  "admin1_state_province": "_NATIONAL",
+  "count": 2,
+  "organizations": [
+    {
+      "registry_id": "IATI:XM-DAC-701-2",
+      "name": "Ministry of Foreign Affairs of  Japan",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "JP",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "8fe65a54433365474a68beff4cd5bf54f4f774057c5675e8c1450448e02d610e"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-701-8",
+      "name": "Japan International Cooperation Agency (JICA)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "JP",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "b890c3c740971252dcaffc8a2e2c7afe811766289ef41339c72f63fd46490867"
+    }
+  ]
+}

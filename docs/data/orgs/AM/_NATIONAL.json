@@ -1,0 +1,68 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "AM",
+  "admin1_state_province": "_NATIONAL",
+  "count": 3,
+  "organizations": [
+    {
+      "registry_id": "IATI:AM-SRALE-222_160_00137",
+      "name": "American University of Armenia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AM",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "7d3018b31ab180d9515003bd666c12695575891baa2fab073ad9609535fc7642"
+    },
+    {
+      "registry_id": "IATI:AM-SRALE-222_160_00823",
+      "name": "Eurasia Partnership Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AM",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "b605c5a3addc091d5ebbfaba8f1c7da935b5c7bad8c13be1deff3586347324fd"
+    },
+    {
+      "registry_id": "IATI:AM-SRALE-222_160_1285221",
+      "name": "Democracy Development Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AM",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "503c3d2fd832774b8dab1114b260155b593e11586ba5e40b80411b75c597d0d7"
+    }
+  ]
+}

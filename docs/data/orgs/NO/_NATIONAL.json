@@ -1,0 +1,128 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "NO",
+  "admin1_state_province": "_NATIONAL",
+  "count": 6,
+  "organizations": [
+    {
+      "registry_id": "IATI:NO-BRC-871033552",
+      "name": "Norwegian People's Aid",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "NO",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "e4a3239f4d1fc84f11d6f7455772030a0a0f9f79dd5e8c98eb34a0371b166978"
+    },
+    {
+      "registry_id": "IATI:NO-BRC-917687811",
+      "name": "Coalition for Epidemic Preparedness Innovations",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "NO",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "a2545fb42c31cf22e0cc502e983d8cfe01ec22c5ce51c74ed35d82e795c632dc"
+    },
+    {
+      "registry_id": "IATI:NO-BRC-951434353",
+      "name": "Norwegian Church Aid",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "NO",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "92be176549221ab62baac00a8dc041bcef770dc0739579d898db73459d2c2809"
+    },
+    {
+      "registry_id": "IATI:NO-BRC-971277882",
+      "name": "Norway - Norad and MFA",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "NO",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "f7d1e160ae195e3681eabc67d4e1c15b7d36ab89e2e3235fccf7dc5f98baee53"
+    },
+    {
+      "registry_id": "IATI:NO-BRC-977538319",
+      "name": "Norwegian Refugee Council",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "NO",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "ee6e594d104032155c6bb72c73238a016f135a4a28afb4dc2c193f269738ccd8"
+    },
+    {
+      "registry_id": "IATI:NO-BRC-980997278",
+      "name": "INTOSAI Development Initiative",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "NO",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "e35fda036d010f5bfae7e4102c0111ff468fef9f4dd571dfec8c1d0446db6ceb"
+    }
+  ]
+}

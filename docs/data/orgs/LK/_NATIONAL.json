@@ -1,0 +1,88 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "LK",
+  "admin1_state_province": "_NATIONAL",
+  "count": 4,
+  "organizations": [
+    {
+      "registry_id": "IATI:LK-DRC-GA139",
+      "name": "Women's Fund Asia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "LK",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "1814dabfe17b0208ae1b152574cba430692b15bf20a7106cfd3a622b0b9e5809"
+    },
+    {
+      "registry_id": "IATI:LK-DRC-GA635",
+      "name": "Institute for Research and Development in Health & Social Care",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "LK",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "53e9249519517c6dfef0377af46931ab31fb3b171499736a3773154bb5f0357c"
+    },
+    {
+      "registry_id": "IATI:XI-ROR-02PHN5242",
+      "name": "University of Colombo",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "LK",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "4d2be92ee62429e965f7d933d7689cc37d3327ef0cc470aedf62fbbed0601c80"
+    },
+    {
+      "registry_id": "IATI:XI-ROR-02R91MY29",
+      "name": "University of Kelaniya",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "LK",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "43792ea34ca5dd50f05889c7ebc11a5450b73ab87ab444c85c4922c4b1d2f092"
+    }
+  ]
+}

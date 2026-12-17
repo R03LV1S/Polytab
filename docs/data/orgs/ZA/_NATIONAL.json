@@ -1,0 +1,828 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "ZA",
+  "admin1_state_province": "_NATIONAL",
+  "count": 41,
+  "organizations": [
+    {
+      "registry_id": "IATI:XI-BRIDGE-3665722432",
+      "name": "African Tax Administration Forum",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "0a7f6f4d9e4539b16bb26f413faf745e5d01f6086580c3c7db6019c800a8380e"
+    },
+    {
+      "registry_id": "IATI:XI-GRID-GRID_415021_3",
+      "name": "South African Medical Research Council",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "1d81013cf5c9a7ef511658bc4605b43595aa34dfca0e4f70a2ac6a44220f6371"
+    },
+    {
+      "registry_id": "IATI:XI-GRID-GRID_7836_A",
+      "name": "University of Cape Town",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "a1cbfcab40d76eae3b4de998719fa5e627b73f384b18e52131853540bd47950d"
+    },
+    {
+      "registry_id": "IATI:ZA-CIP-1997-015443-07",
+      "name": "Wits Health Consortium (Pty) Ltd",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "dde6c59455f2c9b287f54fb5d56336165ffc7c84b0e76ec96f8afe20539c1d91"
+    },
+    {
+      "registry_id": "IATI:ZA-CIP-1999-012979-08",
+      "name": "Isandla Institute",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "f698a57b3ac175512536b3a217fe0981245caf26296c70a00511bb661054939d"
+    },
+    {
+      "registry_id": "IATI:ZA-CIP-2002-007758-08",
+      "name": "ICLEI Africa",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "84a41a6818e44a806a9be8b0d618033dbbe8a9c3c0784c73481b339578035ca4"
+    },
+    {
+      "registry_id": "IATI:ZA-CIP-2002-024027-08",
+      "name": "Centre for the AIDS Program of Research in South Africa NPC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "48df1a757c810de7bf8fcdec42efb130165db849900701b146036c6458c713d6"
+    },
+    {
+      "registry_id": "IATI:ZA-CIP-2005-028883-23",
+      "name": "Okapi Consulting",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "33241df127297c8a98dd078c875319f3d6d8c0188439265545d132b4c1d5182b"
+    },
+    {
+      "registry_id": "IATI:ZA-CIP-2007-012585-08",
+      "name": "Reach Digital Health NPC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "e7544876807e4b9a31f15f03f2898c02df22db694989c4c5ff33cc3befa458c9"
+    },
+    {
+      "registry_id": "IATI:ZA-CIP-2007-0308903-08",
+      "name": "African Parks Network",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "5f6da7be83eb476f1b4ab638445e95c05df2ed9ad9b11a8c83402fed326fbaee"
+    },
+    {
+      "registry_id": "IATI:ZA-CIP-2011-003386-08",
+      "name": "Cambridge Institute for Sustainability Leadership",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "2443c2eb51564d9fee666f2316a7c41d8cff048b85fc0149788e33ff5963f34b"
+    },
+    {
+      "registry_id": "IATI:ZA-CIP-2021-421804-08",
+      "name": "Slum Dwellers International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "4185ede3e2d7714a4e279adcfd6d2c02149a0fa028ed06d24a785b5bc3100b6a"
+    },
+    {
+      "registry_id": "IATI:ZA-CIP-2022-449689-08",
+      "name": "Energy Council of South Africa",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "1714080ae460e550a79ac44fec9f715b3a3b6ba84bdf05011fea2ec349c0184d"
+    },
+    {
+      "registry_id": "IATI:ZA-CIP-2025-956558-08",
+      "name": "Impact Finance Facility NPC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "7419f89ab4c0f718dc0f6c0813b3e4c45df784acf36329275974d2082052ca79"
+    },
+    {
+      "registry_id": "IATI:ZA-CIP-2025-975529-07",
+      "name": "SadiCoin Tech",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "d34faec9c09320e1af49fc18bfa9d0a75e35850ad901fe947b31c52c27b553a5"
+    },
+    {
+      "registry_id": "IATI:ZA-CIP-M2005001486",
+      "name": "Sexual Reproductive Health and Rights Africa Trust",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "cc7aaf410249f8cecaa5dda34271c7cdd1e5441e3080c1e99f7577d6f452de0f"
+    },
+    {
+      "registry_id": "IATI:ZA-CIPC-2004-030488-08",
+      "name": "NEPAD Business Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "33145ee3064cbabc8b8687379373b229d3dee5216ee611fb523d7347eb21ceef"
+    },
+    {
+      "registry_id": "IATI:ZA-CIT-9063151162",
+      "name": "University of KwaZulu-Natal",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "7ec9680b67162985075246199298f271bc3fa6bf225b4667878fe9cf28c1b786"
+    },
+    {
+      "registry_id": "IATI:ZA-CIT-9415005603",
+      "name": "Stellenbosch University",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "fd1bd44db7a207d8460c1b287ea2e74f9f357538ac88df78351bb3f1ce0da93b"
+    },
+    {
+      "registry_id": "IATI:ZA-COA-31470",
+      "name": "Human Sciences Research Council (HSRC)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "2b3a54089af8436a45dcc4d443f1c910ee0a6c40776794ef15dfbdf6683fbabe"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-006-981",
+      "name": "Institute for Security Studies",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "63035377c78f5f773c5dbeb148bf64be3748aa527c892beaa3825fe0c72282bd"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-012983",
+      "name": "Soul City Institute",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "5c61216c78a537dbd966b816e6b6c3f688a6a19c706ba98c2ce72ec0f3ca06a9"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-013484",
+      "name": "Heifer International South Africa",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "c7cf86509872084192de4620350aa7a750d2faa80867efd7a215a337d828b514"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-025-359",
+      "name": "mothers2mothers",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "b7976b06c0c27f5ac40db752965e3801120626aa2a3e4f611e34f1e82101fede"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-029-864",
+      "name": "CIVICUS World Alliance for Citizen Participation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "589a070f705fa9d4fe12285096a62f01a02be64ca4b2e61374fb018ee9d1341b"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-036-515",
+      "name": "Gender Links",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "53e558d7ae45c6ce14268ee8186541afe29d13a882b49064febe017e349aab0d"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-048-364",
+      "name": "SouthSouthNorth",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "921e96831c2090297a5990d5e6f68863f907dd5c130372df529c9b0b9cadb3e6"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-053-456",
+      "name": "The Centre for Economic Governance and Accountability in Africa  (CEGAA)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "8c8846eafd5f7bcf774cad7d79ef1e381f36d1cb20d4a3b1776c253e03fac29a"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-057-611",
+      "name": "Natural Justice",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "0e132e9be51c469a7c766b152886a7e14520f7b2c6b7a7862ae24e3c204fdb61"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-060766",
+      "name": "Coalition of African Lesbians (CAL)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "db4ab20c9fceb23b0db1087db2debc3f53922e43ae9cd1084b931cccc51c39b0"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-061-870",
+      "name": "Southern African Catholic Bishops' Conference Aids Office",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "35306d512b36cc8b6eaf8be4fa902d837639a1b3c9312b72838dd2a632ce9aef"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-081-788",
+      "name": "Sustainable Livelihoods Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "fe097f5fc5634c7739410798565c12e7234177e6f029fe90d4f59a82d9eda723"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-155-669",
+      "name": "Pan Africa ILGA",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "c807bf49c66310d997a9e91734f60ba6abcc4e0d4002b9111cc1182de30a5ac1"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-189357",
+      "name": "Sisonke National Sex Workers Movement",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "2f338b99527a740eea8420e25ca9097a00e16215c470be6a30db5089604b8493"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-209-239",
+      "name": "Call 2 Care",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "88a992485b0b2f15b2744de5211cb437b4721c979cd38b83d7fc2698bb33ff92"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-213-268",
+      "name": "South African Network of People who Use Drugs",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "d7900f44d95f49bac7a6c5db47a8d22ad9ef45b17580b069e99ab7985a8f4ab5"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-255-261",
+      "name": "Open Cities Lab NPC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "65d90b434ff9b1fcc46d053651a106599f2736e201373f1e294f13338aeec2fb"
+    },
+    {
+      "registry_id": "IATI:ZA-NPO-IT7504-1992-PMB",
+      "name": "ACCORD",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "8f9172234803f067e091d4f047e30d24a5e90d685e85bf2ff71d32dbb2e8e0ee"
+    },
+    {
+      "registry_id": "IATI:ZA-PBO-064-502",
+      "name": "Sonke Gender Justice",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "864bc2433e68cc50213a90fa94552f90d743df0f5e356aead78009a81f5e341a"
+    },
+    {
+      "registry_id": "IATI:ZA-PBO-930040668",
+      "name": "Orbis Africa",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "48a675f8dee04f84dcb002df08f328b9184c8721d677670d370c85452eb2d5dd"
+    },
+    {
+      "registry_id": "IATI:ZA-ROC-1999_05072_08",
+      "name": "Desmond Tutu HIV Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ZA",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "ed716b7fe5124514012e2ea5793a6f80c919725fbd299b6e260b746e72ea31e9"
+    }
+  ]
+}

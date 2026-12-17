@@ -1,0 +1,88 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "SL",
+  "admin1_state_province": "_NATIONAL",
+  "count": 4,
+  "organizations": [
+    {
+      "registry_id": "IATI:SL-NRA-1001562-8",
+      "name": "Medical Research Centre (MRC), Sierra Leone",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "30889560fe876227db638cbf3ea9766d679c98d03a14b94650058d90a3d5d86b"
+    },
+    {
+      "registry_id": "IATI:SL-NRA-1136607-8",
+      "name": "Institute of Gender and Children's Health Research",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "ce2ef43df04ee4b02ae4150ead7e0d383af1f2887e5134ebeeed83d3f66d3b8a"
+    },
+    {
+      "registry_id": "IATI:SL-OARG-1069356-4",
+      "name": "Sierra Leone Urban Research Centre (SLURC)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "a9802d857ba4494b109191187f7cfa115cbfd16cfdc60183a245e80287e098ec"
+    },
+    {
+      "registry_id": "IATI:SL-OARG-2420280",
+      "name": "Centre of Dialogue on Human Settlement and Poverty Alleviation (CODOHSAPA)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SL",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "b8ce78452b2311cc4da3346f0f3eacbf188427d96bd324ddd8f7bfbcf79f6046"
+    }
+  ]
+}

@@ -1,0 +1,548 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "BD",
+  "admin1_state_province": "_NATIONAL",
+  "count": 27,
+  "organizations": [
+    {
+      "registry_id": "IATI:BD-NAB-0004",
+      "name": "CARE Bangladesh",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "f9f8b341f586a056789fcd94fc98e996cd6fe32e8f1ac5998e02bdd16b90e05a"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-002",
+      "name": "BRAC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "74bc9c56af392a83b7ad3ecc63d42f89eb3d77e92c1e56a0c1d228e6f67c2864"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-0203",
+      "name": "Association for Prevention of Septic Abortion, Bangladesh (BAPSA)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "1e5fffe6edcada8389c5d8f3e529747f51152347a14097513079da377ee3730c"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-0210",
+      "name": "ActionAid Bangladesh",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "2c73703415d596600b6377cff1bdf4a63808067c54cee3fdaf76d62e58624153"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-0271",
+      "name": "Bangladesh Nari Progati Sangha",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "4d6b501dadef10892aa9fd7885967d4d89070d7c210cff79a183cd27224f798e"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-051",
+      "name": "YWCA of Bangladesh",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "b8b69ac605ef8c1999343ad473710eab374c317c0aadf446d532f6a204965f82"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-0577",
+      "name": "Dushtha Shasthya Kendra",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "8673a22a812e97631edcf267ebf0fe9f0c65a66be6c02166703037c06f0aadf6"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-0682",
+      "name": "Development Organisation of the Rural Poor",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "1b71fa189eb5edeef274ce3300f1fd5ba1f1ed011a3f6130b2008816333ae758"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-0841",
+      "name": "Center for Natural Resource Studies (CNRS)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "e43b3f8bd8c90551f85381a9f636570d8f8ef4a027b6519e5e3fd9b72a51bb7e"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-0918",
+      "name": "Centre for Policy Dialogue",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "ab5e4167fd1ccfa67259ea82564c27ca0b0b2f421aa2578365eb67a7c186fc5d"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-1102",
+      "name": "Population Services and Training Centre (PSTC)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "7b9d247b2bfa55fdd9c70c8ea8bbfc49db949d5eadee6abbb66b3abb2149a0c9"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-1301",
+      "name": "Transparency International Bangladesh",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "ab1925b34c96219d85d5d38d667cb9e6d7f1fd58f10d2bc2a71907d98e4f790b"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-1748",
+      "name": "Friendship",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "70051f5ca061840977ae8e2170151a6df467e373e00e2fa9d6e893af83a2e8a2"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-2004",
+      "name": "Centre for Injury Prevention and Research, Bangladesh (CIPRB)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "a8a59519ae3f8b7bd5b361d9890876d319177bfeedf14b30e66f7a90890637f9"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-2686",
+      "name": "Bangladesh Youth Leadership Center",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "8d420105999baccc595cb1e226f0df9d344c1d3a0b8bc3b79009eadbc9d0fe43"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-2837",
+      "name": "ARK Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "42b284efa1b345a4dd310f68700d5a7970fe34c5360d72180560a2d65676b6c8"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-3183",
+      "name": "Child Health Research Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "2dd6773e9f4b6bcf6299df5237df31857f2f6a74438d50a6a79c903dc7b9ca86"
+    },
+    {
+      "registry_id": "IATI:BD-NAB-557",
+      "name": "The Hunger Project Bangladesh",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "095151224bf5f16a1e30c18f0718195073ebd74e332bae582d19faa50f10aae7"
+    },
+    {
+      "registry_id": "IATI:BD-ROC-C-107131",
+      "name": "Light Castle Partners",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "e986e32cbfce39d65863b716b36a6d7ceb359efff66725736dce25b81ca7e9eb"
+    },
+    {
+      "registry_id": "IATI:BD-ROC-C-107131-13",
+      "name": "SheSTEM",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "34d8add5f5fc123ba3096ec44a189ced4db750066aaa235563c4c61be17841f5"
+    },
+    {
+      "registry_id": "IATI:BD-ROC-C-150855",
+      "name": "YY Ventures",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "5ea642a756fce990fe35e24c1f5754b04189453aff1ea56c525e94e3b6a0d6ac"
+    },
+    {
+      "registry_id": "IATI:BD-ROC-S-12313",
+      "name": "Bangladesh Primary Care Respiratory Society",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "fb063776152b3fa650b943e15dd4966f3e9a33fbd04163a5e26eb2efa015945f"
+    },
+    {
+      "registry_id": "IATI:BD-ROC-S-5933",
+      "name": "University of Liberal Arts Bangladesh",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "63dd37a44654f5d946da31ad2554a98d5d89b52bc1bf5686350c255ace933572"
+    },
+    {
+      "registry_id": "IATI:XI-GRID-GRID_52681_38",
+      "name": "BRAC University",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "4826f2bbafb8d420be8280b739fc7a451f5aeb4344d7e465d143d262e9e8f15f"
+    },
+    {
+      "registry_id": "IATI:XI-IATI-BBDN",
+      "name": "Bangladesh Business and Disability Network",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "c9a35c1012c853282138bb415cacff99c5a2aefcc39e3943d6b1ce362ac03ca9"
+    },
+    {
+      "registry_id": "IATI:XM-OCHA-4438",
+      "name": "International Centre for Diarrhoeal Disease Research, Bangladesh (icddr,b)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "469fe42cf72dfe940b90020a6ce4d2609d79434ecf66200d9be783defd08ec94"
+    },
+    {
+      "registry_id": "OC:TEJAT",
+      "name": "Tejat Unikernel",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "BD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/tejat",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "3ad133ba226409b0338dd9798e7dcd8e93bd40db2f6a202866ba3a1cc3244d4e"
+    }
+  ]
+}

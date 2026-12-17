@@ -1,0 +1,108 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "AE",
+  "admin1_state_province": "_NATIONAL",
+  "count": 5,
+  "organizations": [
+    {
+      "registry_id": "IATI:AE-DMCC-23550",
+      "name": "ARK Group DMCC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "d2f75ff1181d11cc99da7a27ba9c2a821324e8af2d316cb4a71059c54388cc35"
+    },
+    {
+      "registry_id": "IATI:AE-HFZA-1526",
+      "name": "Altai Consulting",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "f7134a49ddc0380061d75b0fce31183d7c0479bc855f879984a0e212b705c089"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-576",
+      "name": "Ministry of Foreign Affairs - United Arab Emirates (UAE)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "0f1ca5a1c38ef1e3e7040076a4981c427cd43938f6506bfc7edea047c67ad49d"
+    },
+    {
+      "registry_id": "OC:ESFERASOFT-SOLUTIONS-DUBAI",
+      "name": "Esferasoft Solutions",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "AE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/esferasoft-solutions-dubai",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "f87ac55c7800c994ed18680fdfdeac1971dbf9d31437206cffcd13d7de7cf9c2"
+    },
+    {
+      "registry_id": "OC:KAMAGRA-ONLINE-DUBAII",
+      "name": "Kamagra Online Dubai",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "AE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/kamagra-online-dubaii",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "73eb7e452c9b9d3b6e73483e9867eb298cadf51ec98f8a33763be8caaba7cc75"
+    }
+  ]
+}

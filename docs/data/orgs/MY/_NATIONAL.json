@@ -1,0 +1,148 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "MY",
+  "admin1_state_province": "_NATIONAL",
+  "count": 7,
+  "organizations": [
+    {
+      "registry_id": "IATI:MY-SSM-1162174T",
+      "name": "Musawah Global Vision Berhad",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MY",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "515c4304b0bb65cd848f1fee1a63a77b4935b3b51cff5ceaca1e14a41460eedd"
+    },
+    {
+      "registry_id": "IATI:MY-SSM-1172311D",
+      "name": "Forever Sabah",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MY",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "1f173220c7b4458fa1447480f6c659f0e25c17d4d04096ade007d763813626cb"
+    },
+    {
+      "registry_id": "IATI:MY-SSM-199601006465",
+      "name": "International Women's Rights Action Watch Asia Pacific",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MY",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "5d153f0def6a485ce813415edb570dae2c44d969d28b828449cf03e034beb122"
+    },
+    {
+      "registry_id": "IATI:MY-SSM-256530H",
+      "name": "Asian-Pacific Resource and Research Centre for Women (ARROW)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MY",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "64b49dec126f632b05918781aa8bb7e50b44acfb35951736062bf48daf8f042d"
+    },
+    {
+      "registry_id": "IATI:XI-GRID-GRID_10347_31",
+      "name": "Universiti Malaya",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MY",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "9eeb8aecda3af66219a018fe45bfd6a08782314f3bc2b100e341bda63a9025f9"
+    },
+    {
+      "registry_id": "IATI:XI-GRID-GRID_11142_37",
+      "name": "University Putra Malaysia",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MY",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "d939167bed81a7f05fd6dba27e7c89acf40c0b3a57297418cdae0dd2c11b4755"
+    },
+    {
+      "registry_id": "OC:KOPERASI-TAPAH-BERHAD",
+      "name": "Koperasi Tapah Berhad",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "MY",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/koperasi-tapah-berhad",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "57943efc75728de56d0f5a17742a6aec134bf1e0ac0f1ec7dbc977bf3ffad536"
+    }
+  ]
+}

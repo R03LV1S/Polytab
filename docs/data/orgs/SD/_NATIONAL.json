@@ -1,0 +1,68 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "SD",
+  "admin1_state_province": "_NATIONAL",
+  "count": 3,
+  "organizations": [
+    {
+      "registry_id": "IATI:XI-IATI-3435",
+      "name": "SOS Sahel Sudan",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "c156a5a55a3d2a3c00fd42f33b21c1e7d2e80d1d52bee1506b273a4c9496a455"
+    },
+    {
+      "registry_id": "IATI:XI-IATI-SYN",
+      "name": "Sudanese Youth Network for Ending the War and Establishing a Democratic Civil Transformation (SYN)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "07fa04e303049da46d72c86da4833030e5a7d2fcbda04c9aad500c3cce1cf897"
+    },
+    {
+      "registry_id": "IATI:XM-OCHA-HPC8568",
+      "name": "CARE international foundation Switzerland in Sudan",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "e7d23d08ffd85ca07b3f70e1f1e866c2b9d5f732ff5e9cac294f9ea5a7a29910"
+    }
+  ]
+}

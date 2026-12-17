@@ -1,0 +1,428 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "FR",
+  "admin1_state_province": "_NATIONAL",
+  "count": 21,
+  "organizations": [
+    {
+      "registry_id": "IATI:FR-3",
+      "name": "Agence Française de Développement",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "9d73762fd14c61d6db4f090c37967d0ee64e8de59e460f599bf60624f84d17d4"
+    },
+    {
+      "registry_id": "IATI:FR-6",
+      "name": "France - Ministry for Europe and Foreign Affairs",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "b7c69553d2004aebc624f5925162e2a9c28096f7e58a843618a1ed3c1f176b78"
+    },
+    {
+      "registry_id": "IATI:FR-INSEE-31827645800037",
+      "name": "Association de solidarité internationale, Agriculteurs français et développement international (Afdi) France",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "56d673897aeeb683a807c400a942821643e70ca1a0fe6533075438c6ad03a7a1"
+    },
+    {
+      "registry_id": "IATI:FR-INSEE-32101874900127",
+      "name": "Medecins du Monde France",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "8f15b270ef8aeb513751340a4e79fe47662e846d68db7f0b97b00896c686e88f"
+    },
+    {
+      "registry_id": "IATI:FR-INSEE-93282389100019",
+      "name": "piermarc",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "f1380bfc3fbe70f8371efaa0fbb126624f8958f5326987b46bfe1b7e6ef1978d"
+    },
+    {
+      "registry_id": "IATI:FR-RCS-31899089200065",
+      "name": "Action Contre la Faim",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "a2b2a8d0fb567f511c63496b0792a824cabf9d6b0693db77df6b96109bfa2245"
+    },
+    {
+      "registry_id": "IATI:FR-RCS-389515180",
+      "name": "Solidarites International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "5e95c92e2ea828e6f5ca9540979381e66fdd31cdd6856f2e5671b50af29e13fa"
+    },
+    {
+      "registry_id": "IATI:FR-RCS-40885667200030",
+      "name": "Triangle Génération Humanitaire",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "c3bdb261688f93304cae4b223a5edd1f0a8d59aeb6608eaa4bd4c43934797b79"
+    },
+    {
+      "registry_id": "IATI:FR-RCS-42956525200054",
+      "name": "Relief International France",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "217120e9e1b9d0b1d5005e8058f2ab76a32987484d6a9fd7fe228eda259f2f04"
+    },
+    {
+      "registry_id": "IATI:FR-RCS-49962201700014",
+      "name": "Bibliothèques Sans Frontières",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "915343c0a63c8b5270694b77ea69aebe1faa80564a45b0b780570340e24d95bd"
+    },
+    {
+      "registry_id": "IATI:FR-RCS-519655997",
+      "name": "Handicap International Federation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "6675f3645fb2cc58e9ac368d4d596ca796f8c23b1ee5a0e25585d85d570b833a"
+    },
+    {
+      "registry_id": "IATI:FR-RCS-53119997400027",
+      "name": "Première Urgence Internationale",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "bfa0c8e892cc8f816c9fbb472797e1ddd01d8b6b701209dde6ac8dbda911303a"
+    },
+    {
+      "registry_id": "IATI:FR-RCS-78049888700022",
+      "name": "Centre International de Développement et de Recherche",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "41757481263990a6322b37fcfd1e3c7f88fecb12bf88e39ec395241ed2c5d742"
+    },
+    {
+      "registry_id": "IATI:FR-RCS-83162039800030",
+      "name": "The Alliance for International Medical Action (ALIMA)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "ad38448ed6116c1ad03c01f275d0cf8e2803ce25449ddfdabef5883e229fd74b"
+    },
+    {
+      "registry_id": "IATI:FR-RCS-83764263600018",
+      "name": "Syrian Center for Media and Freedom of Expression",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "df9695dfcbab6f2ea670102fca509b820ba7bdfae75a375db3d53b5d530783ef"
+    },
+    {
+      "registry_id": "IATI:FR-RCS-92460256800025",
+      "name": "Le Fonds International pour les Medias dInteret Public (IFPIM)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "971d789a71ad3419532e630380d2f19d22ba0c1be94abb183bdbc23377146dc4"
+    },
+    {
+      "registry_id": "IATI:FR-SIRET-4028868160030",
+      "name": "ACTED",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "04506679b208a6e107023260f48e033f2f80af0de80f4eba7bb51b0591e4085a"
+    },
+    {
+      "registry_id": "IATI:FR-SIRET-77566669600015",
+      "name": "Secours Catholique - Caritas France",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "ca140fe62acfce95b33c58d48cc0c13e04d03b0024768c509bdc2bbe2bba7c41"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-41304",
+      "name": "United Nations Educational, Scientific and Cultural Organization (UNESCO)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "228fa31ece642743a5270fc72c764798a997c943507be761a9897f6403af538d"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-47015",
+      "name": "CGIAR",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "0ec53739b1ff9557addb6e8b60452f8df7a188d59f49ed3b7e4a47d95ec63954"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-47080",
+      "name": "OECD",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "FR",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "74f3024f6af3017cb15ecba7e2731c3c9fc4c91b895893bfdf8118ffda435e30"
+    }
+  ]
+}

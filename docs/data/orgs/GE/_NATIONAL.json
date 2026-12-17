@@ -1,0 +1,68 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "GE",
+  "admin1_state_province": "_NATIONAL",
+  "count": 3,
+  "organizations": [
+    {
+      "registry_id": "IATI:GE-NAPR-204861970",
+      "name": "Ilia State University",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "b26fd2a35d10832940919905089a39166f92e84509f6992aab448467a9e47a19"
+    },
+    {
+      "registry_id": "IATI:GE-NAPR-367",
+      "name": "Curatio International Foundation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "ed2621bd4a7c348f31d9693505714f3145bfa83f345b4fd4023aabf9147c9af6"
+    },
+    {
+      "registry_id": "IATI:GE-RS-406061513",
+      "name": "Center for Participation and Development",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "GE",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "a75bb50d32f24e6f02b39ca065121bb78bfc16017bd8573f39278cf57b3aa42d"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "MM",
+  "admin1_state_province": "_NATIONAL",
+  "count": 4,
+  "organizations": [
+    {
+      "registry_id": "IATI:MM-MHA-0004-1951",
+      "name": "Myanmar Baptist Churches Union",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MM",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "26f652f84dfac226c63e27c80f591e01d706d2318def64b032546abb11dfc6fb"
+    },
+    {
+      "registry_id": "IATI:MM-MHA-0072-2022",
+      "name": "AGE Myanmar",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MM",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "77af97771c900d8c2b41dc0294d5c034db9fbfc2751b8e439e65a596b99a7328"
+    },
+    {
+      "registry_id": "IATI:MM-MHA-1_LOCAL_0047",
+      "name": "Karuna Mission Social Solidarity - KMSS",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MM",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "0486ccf3be3dc3bb1f6c8d975d14dd9bf32c59445ff74c0353bdb68c9038f3e1"
+    },
+    {
+      "registry_id": "OC:PAINGHMUHTET",
+      "name": "painghmuhtet",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "MM",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/painghmuhtet",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "018c5d69c1b94029bc835eab6b86c2d7aeef2c23698575c96945937d92858cc2"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "CD",
+  "admin1_state_province": "_NATIONAL",
+  "count": 6,
+  "organizations": [
+    {
+      "registry_id": "IATI:XI-BRIDGE-8021642277",
+      "name": "Centre de Recherche sur l'Anti-Corruption (CERC)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "CD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "6a2c5f5aaec4dc92b60f4966aaaa42e8aff157db7b23daa7be604c7febeb3829"
+    },
+    {
+      "registry_id": "IATI:XI-GRID-GRID_9783_5",
+      "name": "University of Kinshasa",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "CD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "7ef6ed6aa77da7263d4c4202009a4c9d9f5b857c04a4447339ea55489b8b68c5"
+    },
+    {
+      "registry_id": "IATI:XI-IATI-DKTDRC",
+      "name": "DKT RD Congo",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "CD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "91c1f7bc0e49177cf4ce3ed0a366aefa97fd885b8c22503f7c6458a297c04a18"
+    },
+    {
+      "registry_id": "IATI:XI-IATI-LPI",
+      "name": "living peace institute",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "CD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "61df375af5ec008391231167bc8c45035a62a7875dc02504893aaf17291314b0"
+    },
+    {
+      "registry_id": "IATI:XI-IATI-SPR",
+      "name": "Synergie des Femmes pour la Paix et la Réconciliation des Peuples des Grands Lacs d'Afrique",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "CD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "97c99c0f8431fa5d8b53128c4e72996cb749f4369b50c2aada7ceff6111b895b"
+    },
+    {
+      "registry_id": "IATI:XI-IATI-WVDRC",
+      "name": "World Vision Democratic Republic of Congo",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "CD",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "c58d5ca50915944ad841d3c5256be15c47a54458df76399427f9a7508484eb22"
+    }
+  ]
+}

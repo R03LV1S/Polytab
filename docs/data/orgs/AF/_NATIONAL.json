@@ -1,0 +1,168 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "AF",
+  "admin1_state_province": "_NATIONAL",
+  "count": 8,
+  "organizations": [
+    {
+      "registry_id": "IATI:AF-MOE-118",
+      "name": "Swedish Committee for Afghanistan",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AF",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "5f5722d6f0c99c3e05ca0d5782cd02d306981f2eeb1225b02e1b867c483e68fa"
+    },
+    {
+      "registry_id": "IATI:AF-MOE-1212",
+      "name": "Afghanistan Public Policy Research Organization (APPRO)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AF",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "757736173db99d7172db2bf942c29aa64493818a7cdcfc29c6899b1ee8ea36e4"
+    },
+    {
+      "registry_id": "IATI:AF-MOE-138",
+      "name": "Aga Khan Foundation Afghanistan",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AF",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "516ad8514e97de5e82273d6b48d4ebfaa2ca7ba5a2891143541ba36fb576c208"
+    },
+    {
+      "registry_id": "IATI:AF-MOE-22",
+      "name": "CARE International Afghanistan",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AF",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.934Z",
+      "integrity_sha256": "12710d3e8292c71225a5faa1ba5358f6ced0e9f48008b8e0bfe95f92c30c0d8d"
+    },
+    {
+      "registry_id": "IATI:AF-MOE-5798",
+      "name": "Afghanistan Bridging Initiative",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AF",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "d2852a7947a33fd5d37fbb3be2a9b05bca6bee83fdbfc8d677e7cecdc007e5c6"
+    },
+    {
+      "registry_id": "IATI:AF-MOE-611",
+      "name": "The Liaison Office",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AF",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "a97343bcc75b3ca3de95ca524b12a8bbf942317ef430e05bb13aa08c5d57f16e"
+    },
+    {
+      "registry_id": "IATI:AF-MOE-947",
+      "name": "Human Rights Research and Advocacy Consortium",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AF",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "a2c65f1229cede5a840e51daab7cfa37217b9190382bada41fe3d8e158505548"
+    },
+    {
+      "registry_id": "IATI:AF-MOE-956",
+      "name": "Accessibility Organization for Afghan Disabled",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AF",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "e2126f2825054ba680371f9dba58301c3025894635a9a689acbe7d6715861176"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "RS",
+  "admin1_state_province": "_NATIONAL",
+  "count": 4,
+  "organizations": [
+    {
+      "registry_id": "IATI:RS-APR-17742523",
+      "name": "IUCN ECARO",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "RS",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "0c08c70bf8cd0554cb79eed5cf036205dc018ac57f6ea56997d34db064e980cf"
+    },
+    {
+      "registry_id": "IATI:RS-PIB-105917159",
+      "name": "Partneri za demokratske promene Srbija (Partneri Srbija)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "RS",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "93007711ea74d52b59b19a928d287804e4db46651b56350c9605d6eac2e51d3f"
+    },
+    {
+      "registry_id": "OC:IVANOVICS",
+      "name": "Ivanovics",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "RS",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/ivanovics",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "d8cff7e2d678a8100554d65c16cb1d0eba78708ed305020b65b3c4bb95672c3b"
+    },
+    {
+      "registry_id": "OC:KUPIT-MEFEDRON-BELGRAD",
+      "name": "Купить мефедрон Белград - ГАЙД 2027",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "RS",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://trustzakaz.com/",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "f7ac5803ede373137e25edeb6f9ef7e9fc1612db8d604c5d0d1cdc3738c4db00"
+    }
+  ]
+}

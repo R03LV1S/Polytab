@@ -1,0 +1,108 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "MX",
+  "admin1_state_province": "_NATIONAL",
+  "count": 5,
+  "organizations": [
+    {
+      "registry_id": "IATI:MX-RFC-ICM160118IZ1",
+      "name": "Iniciativa Climatica de Mexico",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MX",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "2a2bec39e90c8be1acad76178568e30cfe33ca9a9fe9b03f9a94ec96ef2bc54e"
+    },
+    {
+      "registry_id": "IATI:MX-RFC-IIN920701G55",
+      "name": "IDOM INGENIERIA",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MX",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "c8feeafbebe2f2d770bc1bf0d65694c1d782358d93d29da77bf5ffe2634ecd95"
+    },
+    {
+      "registry_id": "IATI:MX-RFC-SLP1412039F3",
+      "name": "Soluciones en Legislación y Política Ambiental AC",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MX",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "1d31f7d951d7fa0bc552194d2c0a55f62d97773b8f660c8ce0cdde2310289759"
+    },
+    {
+      "registry_id": "IATI:MX-RFC-UAQ510111MQ9",
+      "name": "Universidad Autonoma de Queretaro",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "MX",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.938Z",
+      "integrity_sha256": "2de408bbef98b8a5d60eeed00e9c2ad0b57bfe95ab5ea0c10e7835a838e43f87"
+    },
+    {
+      "registry_id": "OC:CONTROLLEDINSANITY",
+      "name": "controlled insanity",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "MX",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/controlledinsanity",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "63ee36a4debf1a0580e663c79faab9b61ba74f0c9d111779f72933f55b13abfa"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "AT",
+  "admin1_state_province": "_NATIONAL",
+  "count": 5,
+  "organizations": [
+    {
+      "registry_id": "IATI:AT-UID-U74408937",
+      "name": "Ground Truth Solutions",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AT",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "8b6fc2a53a8791f036f151b8f6b1eebd75bb1ffd8a77eecfdc13bf2cd72dd0e5"
+    },
+    {
+      "registry_id": "IATI:AT-ZVR-315688676",
+      "name": "Light for the World International",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AT",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "c78281496e679a894c90a1af8e29ea9025de65d7eb76d4c4a4835188c6d20ac0"
+    },
+    {
+      "registry_id": "IATI:AT-ZVR-482616437",
+      "name": "HOPE'87 - Hundreds of Original Projects for Employment",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AT",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "319891cbb73f0d82d75b62cec07c720d7cca6dfc77300043d64fd33a8bfd2f94"
+    },
+    {
+      "registry_id": "IATI:XI-IATI-OFID",
+      "name": "The OPEC Fund for International Development (OFID)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AT",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "86e16d286441ced369f832ff07633c94707698f52e4aaa57524ea1e7f8b58388"
+    },
+    {
+      "registry_id": "IATI:XM-OCHA-585",
+      "name": "International Centre for Migration Policy Development (ICMPD)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "AT",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "04e3ed6ccb2069cd5b8e9529b7764952c42619350345dc9818cb8e84c0f2e373"
+    }
+  ]
+}

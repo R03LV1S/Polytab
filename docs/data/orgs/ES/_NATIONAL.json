@@ -1,0 +1,128 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "ES",
+  "admin1_state_province": "_NATIONAL",
+  "count": 6,
+  "organizations": [
+    {
+      "registry_id": "IATI:ES-CIF-G-8236803",
+      "name": "Oxfam Intermón",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ES",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "5e5dd80d206e0c22ee669a03c5c5432e5d67b32cc335230e88ffb0152228c285"
+    },
+    {
+      "registry_id": "IATI:ES-CIF-G81164105",
+      "name": "ACTION AGAINST HUNGER SPAIN",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ES",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "fc8b6e7735cfece9c2db62c47a0358f79f1541d14b77ee6cb8f99e24a08312b9"
+    },
+    {
+      "registry_id": "IATI:ES-DIR3-E04585801",
+      "name": "Spain - Ministry of Foreign Affairs and Cooperation",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ES",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "2d239c619aa391bfa1dff62c1b0166a2968a91cfb267727311c808510fb56549"
+    },
+    {
+      "registry_id": "IATI:ES-NIF-G79408852",
+      "name": "Medicos del Mundo",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ES",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.936Z",
+      "integrity_sha256": "fcc7f9a72e72eba001809e20786b8331f6dadf4a1b33f632a82a0fbcd54c7550"
+    },
+    {
+      "registry_id": "IATI:XM-DAC-50-21",
+      "name": "Spanish Agency for International Development Cooperation (AECID)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "ES",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "698ba8dc83872aa3e515356886c381439869001c0111fe8386bfe28da61e3546"
+    },
+    {
+      "registry_id": "OC:YDALGO",
+      "name": "Ydalgo",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "OPENCOLLECTIVE_TRANSPARENT_COLLECTIVE"
+      ],
+      "location": {
+        "country_iso2": "ES",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://opencollective.com/ydalgo",
+      "source_authority": "Open Collective (public transparent collectives, free)",
+      "last_verified_utc": "2026-12-15T15:07:23.939Z",
+      "integrity_sha256": "e0093b2e50bc6a083a9689f64f85974f2ca36dc435134ab989508830d801b36b"
+    }
+  ]
+}

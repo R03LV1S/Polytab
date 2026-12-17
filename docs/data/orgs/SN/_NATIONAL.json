@@ -1,0 +1,108 @@
+{
+  "schema_version": "3.0.0",
+  "country_iso2": "SN",
+  "admin1_state_province": "_NATIONAL",
+  "count": 5,
+  "organizations": [
+    {
+      "registry_id": "IATI:SN-NINEA-004487121",
+      "name": "Amref health Africa in Senegal",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SN",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.933Z",
+      "integrity_sha256": "fc294a4577cbb925cff3852d92347ff040f1c4a9c95be1effcf825625759b3a7"
+    },
+    {
+      "registry_id": "IATI:SN-NINEA-25374070V",
+      "name": "Réseau Africain pour l'Education, la Santé et la Citoyenneté (RAES)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SN",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "5d6daff2f89770ddab8d036d5dfda2275433d15de48f5f4649d85c6505f4c7db"
+    },
+    {
+      "registry_id": "IATI:SN-NINEA-40684420VO",
+      "name": "Innovation Environnement et Développement en Afrique",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SN",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "fac83155f6786719287f5cb0acab8f0359274e8aac388de1523cde4209a0855c"
+    },
+    {
+      "registry_id": "IATI:SN-NINEA-50255162X2",
+      "name": "Nadji.Bi Sénégal SUARL",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SN",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.937Z",
+      "integrity_sha256": "02487b9cce078af5a5ee456d65b7787ecab36602d0b37423c0b3eb38f89d42d7"
+    },
+    {
+      "registry_id": "IATI:SN-NINEA-621108990A0",
+      "name": "Panos Institute West Africa (PIWA)",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_OPEN_DATA_PUBLISHER"
+      ],
+      "location": {
+        "country_iso2": "SN",
+        "admin1_state_province": null,
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "IATI Registry (Open Data, keyless)",
+      "last_verified_utc": "2026-12-15T15:07:23.935Z",
+      "integrity_sha256": "2b6ed65c06dbd86fffe11607272830958f1f93cfddf2318d39925c2daec50e2b"
+    }
+  ]
+}
