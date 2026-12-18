@@ -30,6 +30,8 @@
  * - CORS allowlist, basic IP rate limiting (best-effort), strict input validation
  */
 
+import { keccak256 as jsKeccak256 } from "./lib/sha3-keccak.mjs";
+
 const PROVIDERS = {
   github: {
     authUrl: "https://github.com/login/oauth/authorize",
@@ -153,36 +155,19 @@ async function hmacSha256Hex(secret, message) {
   return Array.from(new Uint8Array(sig)).map(b => b.toString(16).padStart(2, "0")).join("");
 }
 
-// --- Minimal keccak256 + secp256k1 ecrecover for EIP-191 personal_sign verification (no deps) ---
-function _k256_rotr(n,x){return (x>>>n)|(x<<(32-n));}
-function _k256_keccakF1600(s){
-  const RC=[1,0,32898,0,32906,2147483648,2147516416,2147483648,32907,0,2147483649,0,2147516545,2147483648,32777,2147483648,138,0,136,0,2147516425,0,2147483658,0,2147516555,0,139,2147483648,32905,2147483648,32771,2147483648,32770,2147483648,128,2147483648,32778,0,2147483658,2147483648,2147516545,2147483648,32896,2147483648,2147483649,0,2147516424,2147483648];
-  for(let rnd=0;rnd<24;rnd++){
-    let C0=s[0]^s[10]^s[20]^s[30]^s[40],C1=s[1]^s[11]^s[21]^s[31]^s[41],C2=s[2]^s[12]^s[22]^s[32]^s[42],C3=s[3]^s[13]^s[23]^s[33]^s[43],C4=s[4]^s[14]^s[24]^s[34]^s[44];
-    let C5=s[5]^s[15]^s[25]^s[35]^s[45],C6=s[6]^s[16]^s[26]^s[36]^s[46],C7=s[7]^s[17]^s[27]^s[37]^s[47],C8=s[8]^s[18]^s[28]^s[38]^s[48],C9=s[9]^s[19]^s[29]^s[39]^s[49];
-    let D0=C8^(C2<<1|C3>>>31),D1=C9^(C3<<1|C2>>>31),D2=C0^(C4<<1|C5>>>31),D3=C1^(C5<<1|C4>>>31),D4=C2^(C6<<1|C7>>>31),D5=C3^(C7<<1|C6>>>31),D6=C4^(C8<<1|C9>>>31),D7=C5^(C9<<1|C8>>>31),D8=C6^(C0<<1|C1>>>31),D9=C7^(C1<<1|C0>>>31);
-    for(let i=0;i<50;i+=10){s[i]^=D0;s[i+1]^=D1;s[i+2]^=D2;s[i+3]^=D3;s[i+4]^=D4;s[i+5]^=D5;s[i+6]^=D6;s[i+7]^=D7;s[i+8]^=D8;s[i+9]^=D9;}
-    let b0=s[2],b1=s[3],t;b0=(b0<<1|b1>>>31);b1=(b1<<1|b0>>>31);t=s[10];s[10]=b0;s[2]=t;t=s[11];s[11]=b1;s[3]=t;
-    b0=s[12];b1=s[13];b0=(b0<<10|b1>>>22);b1=(b1<<10|b0>>>22);t=s[6];s[6]=b0;s[12]=t;t=s[7];s[7]=b1;s[13]=t;
-    b0=s[18];b1=s[19];b0=(b0<<20|b1>>>12);b1=(b1<<20|b0>>>12);t=s[44];s[44]=b0;s[18]=t;t=s[45];s[45]=b1;s[19]=t;
-    b0=s[40];b1=s[41];b0=(b0<<21|b1>>>11);b1=(b1<<21|b0>>>11);t=s[28];s[28]=b0;s[40]=t;t=s[29];s[29]=b1;s[41]=t;
-    b0=s[24];b1=s[25];b0=(b0<<7|b1>>>25);b1=(b1<<7|b0>>>25);t=s[38];s[38]=b0;s[24]=t;t=s[39];s[39]=b1;s[25]=t;
-    b0=s[4];b1=s[5];b0=(b0<<12|b1>>>20);b1=(b1<<12|b0>>>20);t=s[32];s[32]=b0;s[4]=t;t=s[33];s[33]=b1;s[5]=t;
-    b0=s[8];b1=s[9];b0=(b0<<11|b1>>>21);b1=(b1<<11|b0>>>21);t=s[16];s[16]=b0;s[8]=t;t=s[17];s[17]=b1;s[9]=t;
-    b0=s[14];b1=s[15];b0=(b0<<4|b1>>>28);b1=(b1<<4|b0>>>28);t=s[20];s[20]=b0;s[14]=t;t=s[21];s[21]=b1;s[15]=t;
-    b0=s[26];b1=s[27];b0=(b0<<14|b1>>>18);b1=(b1<<14|b0>>>18);t=s[30];s[30]=b0;s[26]=t;t=s[31];s[31]=b1;s[27]=t;
-    b0=s[42];b1=s[43];b0=(b0<<2|b1>>>30);b1=(b1<<2|b0>>>30);t=s[46];s[46]=b0;s[42]=t;t=s[47];s[47]=b1;s[43]=t;
-    b0=s[48];b1=s[49];b0=(b0<<3|b1>>>29);b1=(b1<<3|b0>>>29);t=s[36];s[36]=b0;s[48]=t;t=s[37];s[37]=b1;s[49]=t;
-    b0=s[34];b1=s[35];b0=(b0<<6|b1>>>26);b1=(b1<<6|b0>>>26);t=s[22];s[22]=b0;s[34]=t;t=s[23];s[23]=b1;s[35]=t;
-    for(let i=0;i<50;i+=10){const b0a=s[i],b1a=s[i+1],b2=s[i+2],b3=s[i+3],b4=s[i+4],b5=s[i+5],b6=s[i+6],b7=s[i+7],b8=s[i+8],b9=s[i+9];s[i]=b0a^(~b2&b4);s[i+1]=b1a^(~b3&b5);s[i+2]=b2^(~b4&b6);s[i+3]=b3^(~b5&b7);s[i+4]=b4^(~b6&b8);s[i+5]=b5^(~b7&b9);s[i+6]=b6^(~b8&b0a);s[i+7]=b7^(~b9&b1a);s[i+8]=b8^(~b0a&b2);s[i+9]=b9^(~b1a&b3);}
-    s[0]^=RC[rnd*2];s[1]^=RC[rnd*2+1];
-  }
-}
+// --- Keccak-256 (vendored js-sha3, MIT) + secp256k1 ecrecover for EIP-191 personal_sign ---
+// 2026-12-18 FIX (Cycle #1 audit): the previous hand-rolled keccak256 was mathematically wrong
+// (failed standard KAT vectors), so every genuine EIP-191 wallet signature was rejected with
+// signature_wallet_mismatch - the first real creator claim would have failed silently at wallet
+// proof. Replaced with vendored js-sha3 (MIT, (c) emn178, build/sha3.mjs) at lib/sha3-keccak.mjs.
+// Known-answer tested: keccak256("") / keccak256("abc") standard vectors; hashPersonalMessage ==
+// ethers.hashMessage; recoverPersonalSignAddress recovers ethers-generated signers and rejects
+// tampered signatures. Evidence: docs/egm/reports/2026-12-18_REVIEW_first-real-claim-journey.md
 function keccak256(bytes){
-  const s=new Uint32Array(50); const rate=136; let off=0;
-  for(let i=0;i<bytes.length;i++){s[off>>2]^=bytes[i]<<((off&3)*8); off++; if(off===rate){_k256_keccakF1600(s); off=0;}}
-  s[off>>2]^=0x01<<((off&3)*8); s[(rate-1)>>2]^=0x80<<(((rate-1)&3)*8); _k256_keccakF1600(s);
-  const out=new Uint8Array(32); for(let i=0;i<32;i++) out[i]=(s[i>>2]>>>((i&3)*8))&255; return out;
+  const hex = String(jsKeccak256(bytes));
+  const out = new Uint8Array(32);
+  for (let i = 0; i < 32; i++) out[i] = parseInt(hex.substr(i * 2, 2), 16);
+  return out;
 }
 function _hexToBytes(hex){hex=String(hex||"").replace(/^0x/,""); if(hex.length%2) hex="0"+hex; const out=new Uint8Array(hex.length/2); for(let i=0;i<out.length;i++) out[i]=parseInt(hex.slice(i*2,i*2+2),16); return out;}
 function _bytesToHex0x(b){return "0x"+Array.from(b).map(x=>x.toString(16).padStart(2,"0")).join("");}
@@ -430,7 +415,13 @@ async function handleCreatorClaim(request, env) {
     if (existing && String(existing.blinded_user_hash || "") && String(existing.blinded_user_hash || "") !== blinded) {
       return json({ error: "claim_exists_for_different_identity", detail: "This project already has a verified creator claim from a different verified identity. Contact support@polytab.store." }, 409, headers);
     }
-  } catch (_) {}
+  } catch (_) {
+    // Fail CLOSED (Cycle #1 audit fix): a DB read error here used to skip the
+    // identity-conflict check, leaving a window where a second verified identity
+    // could overwrite an existing claim. If we cannot read existing claims, we
+    // cannot safely record one.
+    return json({ error: "db_error" }, 500, headers);
+  }
   try {
     await env.DB.prepare(
       `INSERT INTO creator_claims (project_id, provider, blinded_user_hash, account_label, account_url, wallet, signature, signed_message, status, created_at, updated_at)
