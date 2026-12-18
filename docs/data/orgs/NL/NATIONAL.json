@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "NL",
   "admin1_state_province": "NATIONAL",
-  "count": 5660,
+  "count": 5666,
   "organizations": [
     {
       "registry_id": "IATI-NL:MM-MHA-0295",
@@ -770,7 +770,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-11-22T19:44:40.004Z",
+      "last_verified_utc": "2026-12-18T16:55:18.155Z",
       "integrity_sha256": "5e61391c4e9f0d42de1cb46e86190626d47803780f8c54a8fa3096795d3bd734"
     },
     {
@@ -1704,7 +1704,8 @@
       "audit_signals": [
         "IATI_STANDARD_OPEN_DATA_PUBLISHER",
         "IATI_ORG_TYPE_80",
-        "IATI_DATASETS_PUBLISHED_2"
+        "IATI_DATASETS_PUBLISHED_2",
+        "IATI_ORG_TYPE_60"
       ],
       "location": {
         "country_iso2": "NL",
@@ -1714,7 +1715,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-11-18T00:24:43.358Z",
+      "last_verified_utc": "2026-12-18T16:55:18.152Z",
       "integrity_sha256": "373f695e896580410d80cad146617008a0fc7dbc582f1b4f6366f31994b96dc1"
     },
     {
@@ -3198,7 +3199,8 @@
       "audit_signals": [
         "IATI_STANDARD_OPEN_DATA_PUBLISHER",
         "IATI_ORG_TYPE_22",
-        "IATI_DATASETS_PUBLISHED_11"
+        "IATI_DATASETS_PUBLISHED_11",
+        "IATI_DATASETS_PUBLISHED_12"
       ],
       "location": {
         "country_iso2": "NL",
@@ -3208,7 +3210,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-11-18T00:24:43.360Z",
+      "last_verified_utc": "2026-12-18T16:55:18.154Z",
       "integrity_sha256": "bd071ed59e12c1b75829c647b54e0b8721ca8e8ed3389db98d893e3da330a92c"
     },
     {
@@ -10641,7 +10643,7 @@
     },
     {
       "registry_id": "NL-RSIN:002527029",
-      "name": "Stichting Wywonen",
+      "name": "Stichting Door&amp;door",
       "status": "ACTIVE",
       "verification_tier": "TIER_1_AUDITED",
       "audit_verified": true,
@@ -10656,8 +10658,8 @@
       },
       "website": null,
       "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
-      "last_verified_utc": "2026-11-17T07:58:59.574Z",
-      "integrity_sha256": "60e595b526dabc3dbdf4620456320fe603e826b7165d00118bcd4f70df2c1ceb"
+      "last_verified_utc": "2026-12-18T16:55:13.827Z",
+      "integrity_sha256": "1c4b834c8146810b0d50aa30737d62108fb087b352aa5048fce2b649592cdefa"
     },
     {
       "registry_id": "NL-RSIN:002527315",
@@ -16761,7 +16763,7 @@
     },
     {
       "registry_id": "NL-RSIN:002569966",
-      "name": "Vereniging Tot Het Verstrekken Van Kleuter- En Basisonderwijs Op Gere- Formeerde Grondslag Scherpenzeel",
+      "name": "Vereniging Tot Het Verstrekken Van Basisonderwijs Op Gereformeerde Grondslag",
       "status": "ACTIVE",
       "verification_tier": "TIER_1_AUDITED",
       "audit_verified": true,
@@ -16776,8 +16778,8 @@
       },
       "website": null,
       "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
-      "last_verified_utc": "2026-11-17T07:58:59.575Z",
-      "integrity_sha256": "63dd8e86752f4518d428f35655fefa5d23576c1c0a21783ecb95707d0eee2323"
+      "last_verified_utc": "2026-12-18T16:55:13.828Z",
+      "integrity_sha256": "33a39f37ffea79cfc1b8188c76f0a8b790918a7214c38e2e986ea0ea148620c5"
     },
     {
       "registry_id": "NL-RSIN:002570038",
@@ -39161,7 +39163,7 @@
     },
     {
       "registry_id": "NL-RSIN:002821667",
-      "name": "St. Congregatie Van De Heilige Geest",
+      "name": "Stichting Congregatie Van De Heilige Geest",
       "status": "ACTIVE",
       "verification_tier": "TIER_1_AUDITED",
       "audit_verified": true,
@@ -39176,8 +39178,8 @@
       },
       "website": null,
       "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
-      "last_verified_utc": "2026-11-17T07:58:59.579Z",
-      "integrity_sha256": "4be01b0ce8e2e1e0454a6cc3a8a4333a0aa3ac301f74c476832793ec63a3dd82"
+      "last_verified_utc": "2026-12-18T16:55:13.831Z",
+      "integrity_sha256": "19967db089ceb3c1b0e06c2385aa9d718435a76d34fbf719db323028beb3cfc5"
     },
     {
       "registry_id": "NL-RSIN:002821680",
@@ -49261,7 +49263,7 @@
     },
     {
       "registry_id": "NL-RSIN:002960680",
-      "name": "Stichting Wijkcentrum D??oude Stadt",
+      "name": "Stichting Wijkcentrum D'oude Stadt",
       "status": "ACTIVE",
       "verification_tier": "TIER_1_AUDITED",
       "audit_verified": true,
@@ -49276,8 +49278,8 @@
       },
       "website": null,
       "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
-      "last_verified_utc": "2026-11-17T07:58:59.581Z",
-      "integrity_sha256": "09879102949708e1379fc6309a0406f66a23a13e179b0407bc097c0e9a489c76"
+      "last_verified_utc": "2026-12-18T16:55:13.833Z",
+      "integrity_sha256": "de33e69afa0360071d2fcdc7b4a7eb1a000aa79d4a97682faf28973c329284e2"
     },
     {
       "registry_id": "NL-RSIN:002960801",
@@ -49401,7 +49403,7 @@
     },
     {
       "registry_id": "NL-RSIN:002961593",
-      "name": "Stichting Wijkcentrum De Pijp",
+      "name": "Stichting Netwerk De Pijp",
       "status": "ACTIVE",
       "verification_tier": "TIER_1_AUDITED",
       "audit_verified": true,
@@ -49416,8 +49418,8 @@
       },
       "website": null,
       "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
-      "last_verified_utc": "2026-11-17T07:58:59.581Z",
-      "integrity_sha256": "4dd772396c0d513f6057b31f25f61f5ffdd45acc69715c19b8f8be995bbba4f5"
+      "last_verified_utc": "2026-12-18T16:55:13.833Z",
+      "integrity_sha256": "008657b60287505c53cdd5746c30b96cec22bc784ab3ff1d3a65f6809a54d863"
     },
     {
       "registry_id": "NL-RSIN:002961702",
@@ -51981,7 +51983,7 @@
     },
     {
       "registry_id": "NL-RSIN:003000308",
-      "name": "Ver. Scholen M.d. Bijbel V. Basisond. Ouddorp",
+      "name": "Vereniging Tot Stichting En Instandhouding Van Scholen Met De Bijbel Voor Basisonderwijs Op Gerefo",
       "status": "ACTIVE",
       "verification_tier": "TIER_1_AUDITED",
       "audit_verified": true,
@@ -51996,8 +51998,8 @@
       },
       "website": null,
       "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
-      "last_verified_utc": "2026-11-17T07:58:59.582Z",
-      "integrity_sha256": "f77f11942f75f49eb51200f1c4546919c7fbf3187c92e6533beb571cec52e317"
+      "last_verified_utc": "2026-12-18T16:55:13.833Z",
+      "integrity_sha256": "225eb6e378e2d9c0e191d7384bb01ae3b95ef391c3d90e7c448f5081132f017c"
     },
     {
       "registry_id": "NL-RSIN:003001775",
@@ -104421,7 +104423,7 @@
     },
     {
       "registry_id": "NL-RSIN:800213695",
-      "name": "Stichting Fotografie Noorderlicht",
+      "name": "Stichting Noorderlicht",
       "status": "ACTIVE",
       "verification_tier": "TIER_1_AUDITED",
       "audit_verified": true,
@@ -104436,8 +104438,8 @@
       },
       "website": null,
       "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
-      "last_verified_utc": "2026-11-17T07:58:59.592Z",
-      "integrity_sha256": "cd70561a8eaa2b5decccfea0eebedc8d84ce9df0290d7e1bf6d7289330a28a95"
+      "last_verified_utc": "2026-12-18T16:55:13.840Z",
+      "integrity_sha256": "4073462679a4d2be425826e8bfa57b4b24983344de1684c4225939b8e3b012f2"
     },
     {
       "registry_id": "NL-RSIN:800216295",
@@ -113578,6 +113580,126 @@
       "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
       "last_verified_utc": "2026-11-17T07:58:59.594Z",
       "integrity_sha256": "455afb6617423d9ceff6e56649b7adc971565a6e6842c11785dff4cdd17c5e64"
+    },
+    {
+      "registry_id": "NL-RSIN:801461546",
+      "name": "Stichting \"ender\"",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "NL_BELASTINGDIENST_ANBI_TAX_EXEMPT_DECISION"
+      ],
+      "location": {
+        "country_iso2": "NL",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
+      "last_verified_utc": "2026-12-18T16:55:13.842Z",
+      "integrity_sha256": "a4d95efff992ed4fe43191778541675d2ef1ad060b494e59b3202a3e06d262a7"
+    },
+    {
+      "registry_id": "NL-RSIN:801463166",
+      "name": "Stichting Boerboom-den Daas",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "NL_BELASTINGDIENST_ANBI_TAX_EXEMPT_DECISION"
+      ],
+      "location": {
+        "country_iso2": "NL",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
+      "last_verified_utc": "2026-12-18T16:55:13.842Z",
+      "integrity_sha256": "653a53eeabf992787f0f6b05931e9f2d09632487dd458dbb341027de1446e226"
+    },
+    {
+      "registry_id": "NL-RSIN:801465746",
+      "name": "Stichting Zo-nws",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "NL_BELASTINGDIENST_ANBI_TAX_EXEMPT_DECISION"
+      ],
+      "location": {
+        "country_iso2": "NL",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
+      "last_verified_utc": "2026-12-18T16:55:13.842Z",
+      "integrity_sha256": "835f30d3aaee44a8c659b6a2007edbfa459a6fcbe0265a6490d62eff519f093d"
+    },
+    {
+      "registry_id": "NL-RSIN:801466155",
+      "name": "Stichting Algemeen Dierenverzor- Gings Centrum Midden Nederland",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "NL_BELASTINGDIENST_ANBI_TAX_EXEMPT_DECISION"
+      ],
+      "location": {
+        "country_iso2": "NL",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
+      "last_verified_utc": "2026-12-18T16:55:13.842Z",
+      "integrity_sha256": "bf8d64ea90482f41df19d5a38b31c666c2612afd62b0bb2161f330b632b492e2"
+    },
+    {
+      "registry_id": "NL-RSIN:801469703",
+      "name": "Stichting Valburg Centraal Dorpsplatform",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "NL_BELASTINGDIENST_ANBI_TAX_EXEMPT_DECISION"
+      ],
+      "location": {
+        "country_iso2": "NL",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
+      "last_verified_utc": "2026-12-18T16:55:13.842Z",
+      "integrity_sha256": "2880b5cbe48d69c0f0754a742df44c5453b48e6fc1c2b3a3687d1f714fa478c0"
+    },
+    {
+      "registry_id": "NL-RSIN:801471205",
+      "name": "Stichting De Wieger",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "NL_BELASTINGDIENST_ANBI_TAX_EXEMPT_DECISION"
+      ],
+      "location": {
+        "country_iso2": "NL",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "Belastingdienst Netherlands ANBI Register (CC0 1.0)",
+      "last_verified_utc": "2026-12-18T16:55:13.842Z",
+      "integrity_sha256": "fed7aa60ebe7947f6b1ab6cc8a3e612615188aa995f9e657ef077448743abbe6"
     }
   ]
 }

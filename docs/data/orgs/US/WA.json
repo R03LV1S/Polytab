@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "US",
   "admin1_state_province": "WA",
-  "count": 325,
+  "count": 324,
   "organizations": [
     {
       "registry_id": "US-EIN:020596124",
@@ -3468,26 +3468,6 @@
       "asset_amt": 130236,
       "income_amt": 1444718,
       "integrity_sha256": "0ef7873221c30f968ac08c243a1addec6f7a09775c077d35d3d33144cbd6099e"
-    },
-    {
-      "registry_id": "US-EIN:883537669",
-      "name": "Hearts & Horses For Health",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "PROPUBLICA_NONPROFIT_EXPLORER_990"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "WA",
-        "admin2_county_district": null,
-        "locality_city_town": "La Center"
-      },
-      "website": null,
-      "source_authority": "ProPublica Nonprofit Explorer (IRS 990 data, free)",
-      "last_verified_utc": "2026-12-15T15:05:54.325Z",
-      "integrity_sha256": "ee364466794b8fca80ea41a49db703172369c3fdae950a59824e56c7c584029e"
     },
     {
       "registry_id": "US-EIN:884054882",

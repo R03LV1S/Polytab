@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "US",
   "admin1_state_province": "CT",
-  "count": 321,
+  "count": 320,
   "organizations": [
     {
       "registry_id": "US-EIN:020684220",
@@ -9190,26 +9190,6 @@
       "asset_amt": 0,
       "income_amt": 0,
       "integrity_sha256": "20e234d902ecc8f95a8466cd6ffde25000899c4db852d61ee2fb32322354dd24"
-    },
-    {
-      "registry_id": "US-EIN:843135038",
-      "name": "Relief",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "PROPUBLICA_NONPROFIT_EXPLORER_990"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "CT",
-        "admin2_county_district": null,
-        "locality_city_town": "Bridgeport"
-      },
-      "website": null,
-      "source_authority": "ProPublica Nonprofit Explorer (IRS 990 data, free)",
-      "last_verified_utc": "2026-12-15T15:05:54.325Z",
-      "integrity_sha256": "218cde22940121e228a58992e0de33653f5f77a693ab6fa0e35d3ed7ff30b508"
     },
     {
       "registry_id": "US-EIN:850521893",

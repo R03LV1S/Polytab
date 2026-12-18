@@ -1,7 +1,7 @@
 {
   "name": "polytab",
   "version": "1.0.0",
-  "generated_at_utc": "2026-12-18T16:45:16.683Z",
+  "generated_at_utc": "2026-12-18T18:12:15.991Z",
   "generator": "scripts/build-ssot-manifest.js",
   "generator_version": "1.0.0",
   "canonical_docs_count": 7,
@@ -15,8 +15,8 @@
     {
       "path": "AGENT_HANDOFF.md",
       "role": "operational-register",
-      "sha256": "83aab6865525555ffcd6a332a4e5380f22a6232f6e0ba1a7376b656b5466e9d6",
-      "size_bytes": 38893
+      "sha256": "a9fd74bd20eb05453deb57997cf22fbd1ac0926e02cf1e45537cb08fc7b5b1ca",
+      "size_bytes": 40115
     },
     {
       "path": "README.md",
@@ -49,7 +49,7 @@
       "size_bytes": 4081
     }
   ],
-  "merkle_root_sha256": "b45d7013474f761d545911da59f0968b25cebdc2bcbc37058a686ff1c40033e6",
+  "merkle_root_sha256": "88e4712f460901d38ffd7e5d4f550edda9640f8e9c8882d1d75888df159abe87",
   "data_ssot": {
     "note": "The data layer is merkle-locked separately by docs/data/orgs/manifest.json (S4) and is deliberately excluded here so the documentation registry does not churn with daily data commits.",
     "files": [

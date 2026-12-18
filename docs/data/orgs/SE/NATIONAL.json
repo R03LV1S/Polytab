@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "SE",
   "admin1_state_province": "NATIONAL",
-  "count": 86,
+  "count": 96,
   "organizations": [
     {
       "registry_id": "IATI-SE:SE-ON-202100-2817",
@@ -255,7 +255,8 @@
       "audit_signals": [
         "IATI_STANDARD_OPEN_DATA_PUBLISHER",
         "IATI_ORG_TYPE_22",
-        "IATI_DATASETS_PUBLISHED_2"
+        "IATI_DATASETS_PUBLISHED_2",
+        "IATI_DATASETS_PUBLISHED_1"
       ],
       "location": {
         "country_iso2": "SE",
@@ -265,7 +266,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-11-18T00:24:43.360Z",
+      "last_verified_utc": "2026-12-18T16:55:18.154Z",
       "integrity_sha256": "d5f1d20b4e746db4b696238036948b899b95ba3ed077569783264c490bd344f0"
     },
     {
@@ -311,6 +312,28 @@
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
       "last_verified_utc": "2026-11-18T00:24:43.363Z",
       "integrity_sha256": "4bd7536fcc66bbdb9ba254d5b24cf02c66b670a31a06dffc21d98b7aa9bb3ea2"
+    },
+    {
+      "registry_id": "IATI-SE:SE-ON-802006-2660",
+      "name": "Stockholm International Peace Research Institute",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_60",
+        "IATI_DATASETS_PUBLISHED_1"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-18T16:55:18.155Z",
+      "integrity_sha256": "071163f21885764d84ebbe79f663da770f12829e3c0c9773091c0d3db01e649c"
     },
     {
       "registry_id": "IATI-SE:SE-ON-802007-2446",
@@ -673,7 +696,8 @@
       "audit_signals": [
         "IATI_STANDARD_OPEN_DATA_PUBLISHER",
         "IATI_ORG_TYPE_21",
-        "IATI_DATASETS_PUBLISHED_2"
+        "IATI_DATASETS_PUBLISHED_2",
+        "IATI_DATASETS_PUBLISHED_1"
       ],
       "location": {
         "country_iso2": "SE",
@@ -683,7 +707,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-11-18T00:24:43.358Z",
+      "last_verified_utc": "2026-12-18T16:55:18.152Z",
       "integrity_sha256": "b45ff181d72f4c27cb289741383c94b19df81c2abfe71af857c4c0951554d72f"
     },
     {
@@ -717,7 +741,8 @@
       "audit_signals": [
         "IATI_STANDARD_OPEN_DATA_PUBLISHER",
         "IATI_ORG_TYPE_21",
-        "IATI_DATASETS_PUBLISHED_2"
+        "IATI_DATASETS_PUBLISHED_2",
+        "IATI_DATASETS_PUBLISHED_1"
       ],
       "location": {
         "country_iso2": "SE",
@@ -727,7 +752,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-11-18T00:24:43.361Z",
+      "last_verified_utc": "2026-12-18T16:55:18.155Z",
       "integrity_sha256": "67bb3ad2c2b77d08f03e867c0a2419bc02ef2910ff9773e60c096e7f94b4bc92"
     },
     {
@@ -930,6 +955,28 @@
       "integrity_sha256": "4036b684df8d1ed9ffca50406078ba8b53f0b8186c0b2fe1d9cac5554c1f592d"
     },
     {
+      "registry_id": "IATI-SE:SE-ON-802407-2160",
+      "name": "Män för Jämställdhet",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_22",
+        "IATI_DATASETS_PUBLISHED_2"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-18T16:55:18.154Z",
+      "integrity_sha256": "277847f11b83f714ab2bec59f7625b86cf54500d7966de77e787081ae621c67a"
+    },
+    {
       "registry_id": "IATI-SE:SE-ON-802407-6419",
       "name": "Swedish International Liberal Centre",
       "status": "ACTIVE",
@@ -1114,7 +1161,8 @@
       "audit_signals": [
         "IATI_STANDARD_OPEN_DATA_PUBLISHER",
         "IATI_ORG_TYPE_60",
-        "IATI_DATASETS_PUBLISHED_1"
+        "IATI_DATASETS_PUBLISHED_1",
+        "IATI_DATASETS_PUBLISHED_2"
       ],
       "location": {
         "country_iso2": "SE",
@@ -1124,7 +1172,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-11-18T00:24:43.358Z",
+      "last_verified_utc": "2026-12-18T16:55:18.153Z",
       "integrity_sha256": "3403583d214fe701d836ce17b9d458d29ae43989ed75704e4855b85dc8d253a9"
     },
     {
@@ -1173,6 +1221,28 @@
       "integrity_sha256": "13af9558f221a572ebdc206e589a3e674803f07a8091b4084e8ca87d73bcf9a8"
     },
     {
+      "registry_id": "IATI-SE:SE-ON-802433-6623",
+      "name": "Operation 1325",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_22",
+        "IATI_DATASETS_PUBLISHED_1"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-18T16:55:18.154Z",
+      "integrity_sha256": "10690c7cf6072370fe81d0801b96aa108cbeb1d7c5beeadb689f8e57626ba9c9"
+    },
+    {
       "registry_id": "IATI-SE:SE-ON-802435-6613",
       "name": "Save the Orangutan",
       "status": "ACTIVE",
@@ -1195,6 +1265,28 @@
       "integrity_sha256": "07aceacd41ce0a8f23fb8414d060d351e03a54d6284c1595e122b2ba5b77e10a"
     },
     {
+      "registry_id": "IATI-SE:SE-ON-802452-4681",
+      "name": "ALEF, Adult Learning and Empowerment Facilitators",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_22",
+        "IATI_DATASETS_PUBLISHED_1"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-18T16:55:18.151Z",
+      "integrity_sha256": "123f0833c755c55f88368137d66918fe2adcef576aa486ec8fe0bd174f7271c3"
+    },
+    {
       "registry_id": "IATI-SE:SE-ON-802452-8500",
       "name": "Regnskogsföreningen",
       "status": "ACTIVE",
@@ -1215,6 +1307,28 @@
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
       "last_verified_utc": "2026-11-18T00:24:43.361Z",
       "integrity_sha256": "4d0b1ca322ae8e71996a7a72ac8a00bfaacd93e6a987f944618e26d2d9d99b45"
+    },
+    {
+      "registry_id": "IATI-SE:SE-ON-802453-6503",
+      "name": "Listeners without Borders",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_21",
+        "IATI_DATASETS_PUBLISHED_1"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-18T16:55:18.154Z",
+      "integrity_sha256": "0804261f333777f7c08a83217e6fd6d47ede6a36bb104580ed3ec5035630a229"
     },
     {
       "registry_id": "IATI-SE:SE-ON-802457-8950",
@@ -1349,6 +1463,28 @@
       "integrity_sha256": "ee755f88734eef39609e207fcddedfa676262216ab54a6d98c0712ad43467fa2"
     },
     {
+      "registry_id": "IATI-SE:SE-ON-802479-5828",
+      "name": "Insamlingsstiftelsen War Child",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_21",
+        "IATI_DATASETS_PUBLISHED_1"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-18T16:55:18.156Z",
+      "integrity_sha256": "3d87ad6fa52b8e97bae821b05aee40fb21e2b481c0db73107ea995de07cfe55c"
+    },
+    {
       "registry_id": "IATI-SE:SE-ON-802481-2953",
       "name": "International Rescue Committee Sverige Insamlingsstiftelse",
       "status": "ACTIVE",
@@ -1371,14 +1507,14 @@
       "integrity_sha256": "2a4896e611d6440f76876cd5ec25323410015c3f306fca12a027ce98fee1a68b"
     },
     {
-      "registry_id": "IATI-SE:SE-ON-802489-3680",
-      "name": "Contribution to opportunities",
+      "registry_id": "IATI-SE:SE-ON-802482-4115",
+      "name": "Insamlingsstiftelsen Shared City Foundation",
       "status": "ACTIVE",
       "verification_tier": "TIER_1_AUDITED",
       "audit_verified": true,
       "audit_signals": [
         "IATI_STANDARD_OPEN_DATA_PUBLISHER",
-        "IATI_ORG_TYPE_21",
+        "IATI_ORG_TYPE_22",
         "IATI_DATASETS_PUBLISHED_1"
       ],
       "location": {
@@ -1389,7 +1525,30 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-11-18T00:24:43.358Z",
+      "last_verified_utc": "2026-12-18T16:55:18.155Z",
+      "integrity_sha256": "cce8702419a4d98e794aabe9cac279cf13650bb32b6e64c635a63f7a3968fce2"
+    },
+    {
+      "registry_id": "IATI-SE:SE-ON-802489-3680",
+      "name": "Contribution to opportunities",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_21",
+        "IATI_DATASETS_PUBLISHED_1",
+        "IATI_DATASETS_PUBLISHED_2"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-18T16:55:18.152Z",
       "integrity_sha256": "9246bf77399c57f1fec30d986c3378de76913e47646a728d0ab72fc2b22db092"
     },
     {
@@ -1435,6 +1594,28 @@
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
       "last_verified_utc": "2026-11-18T00:24:43.360Z",
       "integrity_sha256": "a29b359e6542ff935dfb6b702bb437d779d2140565c68310dc6cf7c54315bdeb"
+    },
+    {
+      "registry_id": "IATI-SE:SE-ON-802497-5123",
+      "name": "Global Idé ideell förening",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_22",
+        "IATI_DATASETS_PUBLISHED_1"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-18T16:55:18.153Z",
+      "integrity_sha256": "aa6fa63aa8533dd727ad860b787764b60ff4dedc415a114f327e7e581b74f403"
     },
     {
       "registry_id": "IATI-SE:SE-ON-802497-7434",
@@ -1489,7 +1670,8 @@
       "audit_signals": [
         "IATI_STANDARD_OPEN_DATA_PUBLISHER",
         "IATI_ORG_TYPE_24",
-        "IATI_DATASETS_PUBLISHED_1"
+        "IATI_DATASETS_PUBLISHED_1",
+        "IATI_ORG_TYPE_22"
       ],
       "location": {
         "country_iso2": "SE",
@@ -1499,7 +1681,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-11-18T00:24:43.361Z",
+      "last_verified_utc": "2026-12-18T16:55:18.154Z",
       "integrity_sha256": "107f44e145f181aea85cd4edb9fbbac7927410ea320ff19ca637db30e09800f2"
     },
     {
@@ -1679,6 +1861,28 @@
       "integrity_sha256": "47fe4d18bc09ede6d60c73a76ea30ff8146635fb123be4825c2c77ed84c6cd07"
     },
     {
+      "registry_id": "IATI-SE:SE-ON-845000-2921",
+      "name": "ABF Skåne",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_23",
+        "IATI_DATASETS_PUBLISHED_2"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-18T16:55:18.151Z",
+      "integrity_sha256": "43690b65fd36c94639ac14b51dcd0ac04865dd40e65598e2164aa8b4f0f95bc8"
+    },
+    {
       "registry_id": "IATI-SE:SE-ON-845000-4240",
       "name": "Föreningen Svalorna Indien Bangladesh",
       "status": "ACTIVE",
@@ -1731,7 +1935,8 @@
       "audit_signals": [
         "IATI_STANDARD_OPEN_DATA_PUBLISHER",
         "IATI_ORG_TYPE_22",
-        "IATI_DATASETS_PUBLISHED_2"
+        "IATI_DATASETS_PUBLISHED_2",
+        "IATI_DATASETS_PUBLISHED_1"
       ],
       "location": {
         "country_iso2": "SE",
@@ -1741,7 +1946,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-11-18T00:24:43.359Z",
+      "last_verified_utc": "2026-12-18T16:55:18.153Z",
       "integrity_sha256": "70ef10f30e738f354ae5c9bcd3077a66a0e5d1d882b424bc17cc37c88b72cf9a"
     },
     {
@@ -1811,15 +2016,15 @@
       "integrity_sha256": "f83fbefac83a0afd655ecedc899535b2c2b546f2bc2e4e8c5be66f77c8907386"
     },
     {
-      "registry_id": "IATI-SE:SE-ON-875003-0846",
-      "name": "Intacts Vänner",
+      "registry_id": "IATI-SE:SE-ON-875002-7800",
+      "name": "Insamlingsstiftelsen Ankaret (Ankarstiftelsen)",
       "status": "ACTIVE",
       "verification_tier": "TIER_1_AUDITED",
       "audit_verified": true,
       "audit_signals": [
         "IATI_STANDARD_OPEN_DATA_PUBLISHER",
-        "IATI_ORG_TYPE_22",
-        "IATI_DATASETS_PUBLISHED_1"
+        "IATI_ORG_TYPE_60",
+        "IATI_DATASETS_PUBLISHED_2"
       ],
       "location": {
         "country_iso2": "SE",
@@ -1829,7 +2034,30 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-11-18T00:24:43.359Z",
+      "last_verified_utc": "2026-12-18T16:55:18.155Z",
+      "integrity_sha256": "155fae2d2c558fd18e60c375a57be44b2fc51fe04aabdf450034ef4aa21440e1"
+    },
+    {
+      "registry_id": "IATI-SE:SE-ON-875003-0846",
+      "name": "Intacts Vänner",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_22",
+        "IATI_DATASETS_PUBLISHED_1",
+        "IATI_DATASETS_PUBLISHED_2"
+      ],
+      "location": {
+        "country_iso2": "SE",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-18T16:55:18.153Z",
       "integrity_sha256": "017ef46d2925807fa9c16e8193b403eb0d08b6c8d9d7fd07980ac35d7ee64669"
     },
     {
@@ -1841,7 +2069,8 @@
       "audit_signals": [
         "IATI_STANDARD_OPEN_DATA_PUBLISHER",
         "IATI_ORG_TYPE_80",
-        "IATI_DATASETS_PUBLISHED_1"
+        "IATI_DATASETS_PUBLISHED_1",
+        "IATI_DATASETS_PUBLISHED_2"
       ],
       "location": {
         "country_iso2": "SE",
@@ -1851,7 +2080,7 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-11-21T07:14:33.000Z",
+      "last_verified_utc": "2026-12-18T16:55:18.152Z",
       "integrity_sha256": "7ce04a4a0e52557f43d3dcf309243e778713a2a7f18757a7d34602fc0702ad06"
     },
     {

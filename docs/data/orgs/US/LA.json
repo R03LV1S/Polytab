@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "US",
   "admin1_state_province": "LA",
-  "count": 322,
+  "count": 321,
   "organizations": [
     {
       "registry_id": "US-EIN:030611599",
@@ -9708,26 +9708,6 @@
       "asset_amt": 24566409,
       "income_amt": 3741355,
       "integrity_sha256": "a0e528ac5e52b13d7a66493d5ec69c5ba83494e111d24cd0dd062a57167a111b"
-    },
-    {
-      "registry_id": "US-EIN:934662944",
-      "name": "Relief",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "PROPUBLICA_NONPROFIT_EXPLORER_990"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "LA",
-        "admin2_county_district": null,
-        "locality_city_town": "Avondale"
-      },
-      "website": null,
-      "source_authority": "ProPublica Nonprofit Explorer (IRS 990 data, free)",
-      "last_verified_utc": "2026-12-15T15:05:54.325Z",
-      "integrity_sha256": "c8206701bb2c5aa8dfb31c52e1abcf4cd096e8592c6c57cd5f28114f5dcbd1ff"
     },
     {
       "registry_id": "US-EIN:943422635",

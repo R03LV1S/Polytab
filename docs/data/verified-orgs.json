@@ -2,16 +2,113 @@
   "schema_version": "3.0.0",
   "sharded": true,
   "manifest_path": "docs/data/orgs/manifest.json",
-  "merkle_root_sha256": "ab8c2c3e6ab5c94b4c45df09fc216ba7d67021c6268902171507da5be303f03f",
-  "generated_at_utc": "2026-12-17T15:32:40.524Z",
+  "merkle_root_sha256": "f016bac36b660e8cac582d6e99f476f5bf09ecc6fc35dee945905aa680b15bf9",
+  "generated_at_utc": "2026-12-18T18:12:03.980Z",
   "cost_policy": "ZERO_COST_KEYLESS_PUBLIC_REGISTRIES_ONLY",
-  "total_verified_orgs": 32251,
+  "total_verified_orgs": 32315,
   "total_shards": 278,
   "summary_metrics": {
-    "source": "NIMD re-add as NL (owner decision #5, 2026-12-17)",
-    "note": "IATI mislabels NIMD with deprecated AN; evidence nimd.nl supports NL; ISO gate unchanged for future AN-coded copies"
+    "added_this_cycle": 75,
+    "updated_this_cycle": 365,
+    "irs_revoked_purged_this_cycle": 10
   },
   "organizations": [
+    {
+      "registry_id": "GB-CHC:206476",
+      "name": "CHARLES S FRENCH CHARITABLE TRUST",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "PO Box 5052"
+      },
+      "website": "https://www.csfct.org.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-18T16:55:12.123Z",
+      "integrity_sha256": "78f74239c01753c9dfe541c7bfc06c87b64c857538c940fafd1b8360c22021ba"
+    },
+    {
+      "registry_id": "GB-CHC:211307",
+      "name": "THE BAKER'S BENEVOLENT SOCIETY",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-02-28 00:00:00.0000000",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2026-02-28 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": "https://www.bakersbenevolent.co.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-18T16:55:12.126Z",
+      "integrity_sha256": "eab7584dd1e975769df8a396576c51bf818f25d928467ab0165da0ca1bcd9884"
+    },
+    {
+      "registry_id": "GB-CHC:212431",
+      "name": "LORD LEVERHULME'S CHARITABLE TRUST",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-04-05 00:00:00.0000000",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2026-04-05 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "MANOR ROAD"
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-18T16:55:12.126Z",
+      "integrity_sha256": "de2ce9d082b1c27f6a483d937a3bee613018c049d38dc415d972846817b7b619"
+    },
+    {
+      "registry_id": "GB-CHC:218873",
+      "name": "COIF CHARITIES INVESTMENT FUND",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2024-12-31 00:00:00.0000000",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2025-12-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "LONDON"
+      },
+      "website": "https://www.ccla.co.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-18T16:55:12.129Z",
+      "integrity_sha256": "5e5682fa61340a39a94463155a7f3212befbee375471d693de6df33d0671292d"
+    },
     {
       "registry_id": "GB-CHC:220218",
       "name": "FRIENDS OF WINCHESTER CATHEDRAL",
@@ -37,6 +134,30 @@
       "integrity_sha256": "a3f32cf5d15fdfd44ff313a75b886af70068a8fc4a14674d36d9160be0158a1d"
     },
     {
+      "registry_id": "GB-CHC:222522",
+      "name": "ST ALBANS OLD PEOPLE'S TRUST",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "BEDFORD"
+      },
+      "website": "https://oldpeoplestrust.org.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-18T16:55:12.130Z",
+      "integrity_sha256": "7bcd5be832b8d9417b759339f15c0286e7304fc3bf77d50edd80377875084fb1"
+    },
+    {
       "registry_id": "GB-CHC:222798",
       "name": "BRADBURY FIELDS SERVICES FOR BLIND AND PARTIALLY SIGHTED PEOPLE",
       "status": "ACTIVE",
@@ -59,6 +180,102 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-17T01:06:58.191Z",
       "integrity_sha256": "d73f30a9484b3ab6d7859affbe2d01dad8efc4d3057fc63d3c845d137af9a0d9"
+    },
+    {
+      "registry_id": "GB-CHC:227151",
+      "name": "NEWBY TRUST LIMITED",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-04-05 00:00:00.0000000",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2026-04-05 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "KINGSBRIDGE"
+      },
+      "website": "https://www.newby-trust.org.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-18T16:55:12.132Z",
+      "integrity_sha256": "6c801a7bb81998a2a72c7180fde69dbacd4859df15faef8c8a1121c30eb22540"
+    },
+    {
+      "registry_id": "GB-CHC:229336",
+      "name": "YORK CIVIC TRUST",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-01-31 00:00:00.0000000",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2026-01-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "Castlegate"
+      },
+      "website": "https://www.yorkcivictrust.co.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-18T16:55:12.132Z",
+      "integrity_sha256": "36e1a140f5de77e734b068a8b78921d91bf73556a6ba92bd20fa5590022fde87"
+    },
+    {
+      "registry_id": "GB-CHC:229947",
+      "name": "WATFORD SHELTERED WORKSHOP LIMITED",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "DALTON WAY"
+      },
+      "website": "https://www.watfordworkshop.co.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-18T16:55:12.133Z",
+      "integrity_sha256": "ba1633a44fac0778acb9d1f45248e3979183a889e3b58911a96a5d220455afa1"
+    },
+    {
+      "registry_id": "GB-CHC:233277",
+      "name": "EDITH BESSIE GIBSON TRUST",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-04-05 00:00:00.0000000",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2026-04-05 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "NORWICH"
+      },
+      "website": "https://www.quidenhamcarmel.org.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-18T16:55:12.134Z",
+      "integrity_sha256": "a2c399d221ca1bd0bbe72a9d952b33ce0b99205b776bc6fe7f40b4178ef0c0f8"
     },
     {
       "registry_id": "GB-CHC:250797",
@@ -77211,285 +77428,6 @@
       "asset_amt": 64816832,
       "income_amt": 71216984,
       "integrity_sha256": "192e40a43c69c78fb650b6a134f377b84e1f81c1d83719dc7a32c7592862b5ac"
-    },
-    {
-      "registry_id": "US-EIN:237098404",
-      "name": "UNIVERSITY OF IDAHO FOUNDATION INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "IRS_BMF_NTEE_B110",
-        "IRS_BMF_REVENUE_REPORTED",
-        "IRS_BMF_ASSETS_REPORTED"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "ID",
-        "admin2_county_district": null,
-        "locality_city_town": "MOSCOW"
-      },
-      "website": null,
-      "source_authority": "IRS EO BMF (eo_id.csv)",
-      "last_verified_utc": "2026-11-23T16:15:10.496Z",
-      "ein": "237098404",
-      "ntee_code": "B110",
-      "subsection_code": 3,
-      "ruling_date": "1971-02-01",
-      "revenue_amt": 61212791,
-      "asset_amt": 565089456,
-      "income_amt": 189933122,
-      "integrity_sha256": "b620daf9d6dd8065e8a18e55aa29eaecae6f062a68170c7a3163e68c405fe41e"
-    },
-    {
-      "registry_id": "US-EIN:237098532",
-      "name": "SARAH BUSH LINCOLN HEALTH CENTER",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "IRS_BMF_NTEE_E220",
-        "IRS_BMF_REVENUE_REPORTED",
-        "IRS_BMF_ASSETS_REPORTED"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "IL",
-        "admin2_county_district": null,
-        "locality_city_town": "MATTOON"
-      },
-      "website": null,
-      "source_authority": "IRS EO BMF (eo_il.csv)",
-      "last_verified_utc": "2026-11-23T16:15:10.751Z",
-      "ein": "237098532",
-      "ntee_code": "E220",
-      "subsection_code": 3,
-      "ruling_date": "1971-03-01",
-      "revenue_amt": 841506291,
-      "asset_amt": 1575282648,
-      "income_amt": 1193753688,
-      "integrity_sha256": "673c53dc0301a6ce18819556d79384e32ce450d389911157b3f5d2fa404ada5e"
-    },
-    {
-      "registry_id": "US-EIN:237099105",
-      "name": "MAINE COAST HERITAGE TRUST",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "IRS_BMF_NTEE_C340",
-        "IRS_BMF_REVENUE_REPORTED",
-        "IRS_BMF_ASSETS_REPORTED"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "ME",
-        "admin2_county_district": null,
-        "locality_city_town": "TOPSHAM"
-      },
-      "website": null,
-      "source_authority": "IRS EO BMF (eo_me.csv)",
-      "last_verified_utc": "2026-11-23T16:15:13.189Z",
-      "ein": "237099105",
-      "ntee_code": "C340",
-      "subsection_code": 3,
-      "ruling_date": "1971-01-01",
-      "revenue_amt": 21977989,
-      "asset_amt": 312200748,
-      "income_amt": 23273937,
-      "integrity_sha256": "eaa52ac29c3046636201d692def847d502b6d7f7f6e193dca16c3f4d0ad39142"
-    },
-    {
-      "registry_id": "US-EIN:237099149",
-      "name": "ST LUKES FOUNDATION INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "IRS_BMF_NTEE_B250",
-        "IRS_BMF_REVENUE_REPORTED",
-        "IRS_BMF_ASSETS_REPORTED"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "CT",
-        "admin2_county_district": null,
-        "locality_city_town": "NEW CANAAN"
-      },
-      "website": null,
-      "source_authority": "IRS EO BMF (eo_ct.csv)",
-      "last_verified_utc": "2026-11-23T16:15:08.518Z",
-      "ein": "237099149",
-      "ntee_code": "B250",
-      "subsection_code": 3,
-      "ruling_date": "1971-01-01",
-      "revenue_amt": 38526979,
-      "asset_amt": 144019567,
-      "income_amt": 39852264,
-      "integrity_sha256": "9af1a622b2ca76e601272199b29123032643e098536b086970e576e6ae0e691a"
-    },
-    {
-      "registry_id": "US-EIN:237100517",
-      "name": "LEWIS TOWNSHIP FIRE AND RESCUE",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "IRS_BMF_NTEE_M24",
-        "IRS_BMF_REVENUE_REPORTED",
-        "IRS_BMF_ASSETS_REPORTED"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "IA",
-        "admin2_county_district": null,
-        "locality_city_town": "COUNCIL BLFS"
-      },
-      "website": null,
-      "source_authority": "IRS EO BMF (eo_ia.csv)",
-      "last_verified_utc": "2026-11-23T16:15:11.868Z",
-      "ein": "237100517",
-      "ntee_code": "M24",
-      "subsection_code": 3,
-      "ruling_date": "2012-09-01",
-      "revenue_amt": 534979,
-      "asset_amt": 357216,
-      "income_amt": 534979,
-      "integrity_sha256": "12551479d813114dca8b92e50b6ff33630e8774420512a4b044abd37a81b1a39"
-    },
-    {
-      "registry_id": "US-EIN:237100704",
-      "name": "LOUISIANA BAR FOUNDATION",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "IRS_BMF_NTEE_I128",
-        "IRS_BMF_REVENUE_REPORTED",
-        "IRS_BMF_ASSETS_REPORTED"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "LA",
-        "admin2_county_district": null,
-        "locality_city_town": "NEW ORLEANS"
-      },
-      "website": null,
-      "source_authority": "IRS EO BMF (eo_la.csv)",
-      "last_verified_utc": "2026-11-23T16:15:12.937Z",
-      "ein": "237100704",
-      "ntee_code": "I128",
-      "subsection_code": 3,
-      "ruling_date": "1971-03-01",
-      "revenue_amt": 30547181,
-      "asset_amt": 54775199,
-      "income_amt": 32147606,
-      "integrity_sha256": "b49c4ff84a3ae6f0eec0cfb063525fa40857bce036aa8e802d441bbe12549007"
-    },
-    {
-      "registry_id": "US-EIN:237100847",
-      "name": "MISSISSIPPI ANIMAL RESCUE LEAGUE",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "IRS_BMF_NTEE_D200",
-        "IRS_BMF_REVENUE_REPORTED",
-        "IRS_BMF_ASSETS_REPORTED"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "MS",
-        "admin2_county_district": null,
-        "locality_city_town": "JACKSON"
-      },
-      "website": null,
-      "source_authority": "IRS EO BMF (eo_ms.csv)",
-      "last_verified_utc": "2026-11-23T16:15:14.724Z",
-      "ein": "237100847",
-      "ntee_code": "D200",
-      "subsection_code": 3,
-      "ruling_date": "1971-03-01",
-      "revenue_amt": 1213621,
-      "asset_amt": 3803922,
-      "income_amt": 1215153,
-      "integrity_sha256": "ba62c25c827ed6a7a9ee9743895525fff40a3b74f1ce2a5ecc6db289ce1ad193"
-    },
-    {
-      "registry_id": "US-EIN:237101054",
-      "name": "EAST RIVER LEGAL SERVICES CORPORATION",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "IRS_BMF_NTEE_I83Z",
-        "IRS_BMF_REVENUE_REPORTED",
-        "IRS_BMF_ASSETS_REPORTED"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "SD",
-        "admin2_county_district": null,
-        "locality_city_town": "SIOUX FALLS"
-      },
-      "website": null,
-      "source_authority": "IRS EO BMF (eo_sd.csv)",
-      "last_verified_utc": "2026-11-23T16:15:22.529Z",
-      "ein": "237101054",
-      "ntee_code": "I83Z",
-      "subsection_code": 3,
-      "ruling_date": "1971-03-01",
-      "revenue_amt": 1963543,
-      "asset_amt": 1029228,
-      "income_amt": 1963543,
-      "integrity_sha256": "c69bb17726c1da50559ddb0b4eb16c89c9ef4c5fb41e3b023720981b0e87cd6e"
-    },
-    {
-      "registry_id": "US-EIN:237101191",
-      "name": "MIDPENN LEGAL SERVICES INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "IRS_BMF_NTEE_I800",
-        "IRS_BMF_REVENUE_REPORTED",
-        "IRS_BMF_ASSETS_REPORTED"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "PA",
-        "admin2_county_district": null,
-        "locality_city_town": "HARRISBURG"
-      },
-      "website": null,
-      "source_authority": "IRS EO BMF (eo_pa.csv)",
-      "last_verified_utc": "2026-11-23T16:15:21.271Z",
-      "ein": "237101191",
-      "ntee_code": "I800",
-      "subsection_code": 3,
-      "ruling_date": "1971-03-01",
-      "revenue_amt": 13956585,
-      "asset_amt": 16985288,
-      "income_amt": 13956585,
-      "integrity_sha256": "977f4626555e41b3f7277c9e426f24856d127272727277b81823315983789a96"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "US",
   "admin1_state_province": "SC",
-  "count": 321,
+  "count": 320,
   "organizations": [
     {
       "registry_id": "US-EIN:010793507",
@@ -9419,26 +9419,6 @@
       "asset_amt": 4036336,
       "income_amt": 6066803,
       "integrity_sha256": "44ab19fbccc6da6799fbf44906663c4ca6d2ce16576a11108d8e9b2b66c9eef9"
-    },
-    {
-      "registry_id": "US-EIN:883247107",
-      "name": "Healthy Hearts",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "PROPUBLICA_NONPROFIT_EXPLORER_990"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "SC",
-        "admin2_county_district": null,
-        "locality_city_town": "Lexington"
-      },
-      "website": null,
-      "source_authority": "ProPublica Nonprofit Explorer (IRS 990 data, free)",
-      "last_verified_utc": "2026-12-15T15:05:54.325Z",
-      "integrity_sha256": "b2e90928735e6fee718ec553220b652e304c45a61f428048c3f3d222a247f2c6"
     },
     {
       "registry_id": "US-EIN:883551533",

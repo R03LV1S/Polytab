@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "US",
   "admin1_state_province": "TX",
-  "count": 335,
+  "count": 331,
   "organizations": [
     {
       "registry_id": "US-EIN:010639602",
@@ -1230,26 +1230,6 @@
       "asset_amt": 972896956,
       "income_amt": 342488403,
       "integrity_sha256": "a83612e46fca22d611ecf45ccfa8ed2378e163ceac0d9f60391979f4469c14b2"
-    },
-    {
-      "registry_id": "US-EIN:274849313",
-      "name": "Relief",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "PROPUBLICA_NONPROFIT_EXPLORER_990"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "TX",
-        "admin2_county_district": null,
-        "locality_city_town": "Desoto"
-      },
-      "website": null,
-      "source_authority": "ProPublica Nonprofit Explorer (IRS 990 data, free)",
-      "last_verified_utc": "2026-12-15T15:05:54.325Z",
-      "integrity_sha256": "8d5707cf527f81b99bf02a4acd162cd989bef42c64895588342eee333bbbabd4"
     },
     {
       "registry_id": "US-EIN:311569428",
@@ -7648,26 +7628,6 @@
       "integrity_sha256": "a553a8db1b1999eab8b6dff42015f3fcce3b791dc0d0689310c6801ce82ee866"
     },
     {
-      "registry_id": "US-EIN:752911547",
-      "name": "Food Foundation",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "PROPUBLICA_NONPROFIT_EXPLORER_990"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "TX",
-        "admin2_county_district": null,
-        "locality_city_town": "Dallas"
-      },
-      "website": null,
-      "source_authority": "ProPublica Nonprofit Explorer (IRS 990 data, free)",
-      "last_verified_utc": "2026-12-15T15:05:54.325Z",
-      "integrity_sha256": "56fd5b973cc6ced39ccd33e7fb81435eeff07f99f255f082afa2b3b1572e93e7"
-    },
-    {
       "registry_id": "US-EIN:752999028",
       "name": "KIDS IN NEED OF DEVELOPMENT EDUCATION AND RELIEF KINDER-USA",
       "status": "ACTIVE",
@@ -8988,26 +8948,6 @@
       "integrity_sha256": "7fdadbd5a778f466610f550830d4a75b956361ca3e146b2eb452eca7d2c29aaf"
     },
     {
-      "registry_id": "US-EIN:815347515",
-      "name": "Military Healthy Hearts",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "PROPUBLICA_NONPROFIT_EXPLORER_990"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "TX",
-        "admin2_county_district": null,
-        "locality_city_town": "League City"
-      },
-      "website": null,
-      "source_authority": "ProPublica Nonprofit Explorer (IRS 990 data, free)",
-      "last_verified_utc": "2026-12-15T15:05:54.325Z",
-      "integrity_sha256": "3b0e370f066a8749dbf32ad71e5cb1aeaeb0391fcf2a9dacc32940c88c103eaa"
-    },
-    {
       "registry_id": "US-EIN:820551704",
       "name": "BAYLOR REGIONAL MEDICAL CENTER AT PLANO",
       "status": "ACTIVE",
@@ -9769,26 +9709,6 @@
       "asset_amt": 558747,
       "income_amt": 2784462,
       "integrity_sha256": "92b77a95bd0e583d9feadb15754a8bd0e7d2d6f8752e10fab42f79c3d026c458"
-    },
-    {
-      "registry_id": "US-EIN:871522121",
-      "name": "Soul Food Food Pantry",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "PROPUBLICA_NONPROFIT_EXPLORER_990"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "TX",
-        "admin2_county_district": null,
-        "locality_city_town": "Dallas"
-      },
-      "website": null,
-      "source_authority": "ProPublica Nonprofit Explorer (IRS 990 data, free)",
-      "last_verified_utc": "2026-12-15T15:05:54.325Z",
-      "integrity_sha256": "66ebb05622c30fc7a17b1ad220ba7a82487ef71bfb7e1dc7509e796ce2b2a1d6"
     },
     {
       "registry_id": "US-EIN:871569770",

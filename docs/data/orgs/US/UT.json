@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "US",
   "admin1_state_province": "UT",
-  "count": 321,
+  "count": 320,
   "organizations": [
     {
       "registry_id": "US-EIN:010674266",
@@ -3749,37 +3749,6 @@
       "asset_amt": 1000928013,
       "income_amt": 620120481,
       "integrity_sha256": "1b737329b8d0e5b4b88cf224ad677cb6cacd8b78270090ea6a5994555ad964bf"
-    },
-    {
-      "registry_id": "US-EIN:810587644",
-      "name": "BEAR LAKE COMMUNITY HEALTH CENTER INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "IRS_BMF_NTEE_E30",
-        "IRS_BMF_REVENUE_REPORTED",
-        "IRS_BMF_ASSETS_REPORTED"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "UT",
-        "admin2_county_district": null,
-        "locality_city_town": "PROVIDENCE"
-      },
-      "website": null,
-      "source_authority": "IRS EO BMF (eo_ut.csv)",
-      "last_verified_utc": "2026-11-23T16:15:24.515Z",
-      "ein": "810587644",
-      "ntee_code": "E30",
-      "subsection_code": 3,
-      "ruling_date": "2003-09-01",
-      "revenue_amt": 16951311,
-      "asset_amt": 17481775,
-      "income_amt": 19160896,
-      "integrity_sha256": "b2047f232e8ccdb136bc45b51cebd6431d2c78c84c46ecaa51535eab77fa01a0"
     },
     {
       "registry_id": "US-EIN:810625490",

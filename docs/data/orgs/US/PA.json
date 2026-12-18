@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "US",
   "admin1_state_province": "PA",
-  "count": 323,
+  "count": 322,
   "organizations": [
     {
       "registry_id": "US-EIN:043467254",
@@ -8183,26 +8183,6 @@
       "asset_amt": 5536785,
       "income_amt": 4585093,
       "integrity_sha256": "a389e11cd0e60ed02b6b669d33d0f1c396241fc1a29da43852a25d20d0423438"
-    },
-    {
-      "registry_id": "US-EIN:270656350",
-      "name": "Fair Food",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "PROPUBLICA_NONPROFIT_EXPLORER_990"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "PA",
-        "admin2_county_district": null,
-        "locality_city_town": "Philadelphia"
-      },
-      "website": null,
-      "source_authority": "ProPublica Nonprofit Explorer (IRS 990 data, free)",
-      "last_verified_utc": "2026-12-15T15:05:54.325Z",
-      "integrity_sha256": "8ba5582fd981a897d7eeb3f8863aa406386a1ed29084973f21858fbdd6c7cb6a"
     },
     {
       "registry_id": "US-EIN:270887311",

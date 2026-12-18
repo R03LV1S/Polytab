@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "NP",
   "admin1_state_province": "NATIONAL",
-  "count": 25,
+  "count": 26,
   "organizations": [
     {
       "registry_id": "IATI-NP:NP-CRO-1158-065-066",
@@ -27,14 +27,14 @@
       "integrity_sha256": "7f01aefb86161432e5af330e51143e42c3d85163e47e78ef9b7228bd95d9aa98"
     },
     {
-      "registry_id": "IATI-NP:NP-CRO-45995_063_064",
-      "name": "Young Innovations Pvt. Ltd",
+      "registry_id": "IATI-NP:NP-CRO-177439-074-075",
+      "name": "Youth Innovation Lab Nepal",
       "status": "ACTIVE",
       "verification_tier": "TIER_1_AUDITED",
       "audit_verified": true,
       "audit_signals": [
         "IATI_STANDARD_OPEN_DATA_PUBLISHER",
-        "IATI_ORG_TYPE_70",
+        "IATI_ORG_TYPE_22",
         "IATI_DATASETS_PUBLISHED_1"
       ],
       "location": {
@@ -45,7 +45,30 @@
       },
       "website": null,
       "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
-      "last_verified_utc": "2026-11-18T00:24:43.363Z",
+      "last_verified_utc": "2026-12-18T16:55:18.156Z",
+      "integrity_sha256": "724d91a636d0485173fdd699f1b06ff97072cd241521544bc4eca15ba0e9d384"
+    },
+    {
+      "registry_id": "IATI-NP:NP-CRO-45995_063_064",
+      "name": "Young Innovations Pvt. Ltd",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "IATI_STANDARD_OPEN_DATA_PUBLISHER",
+        "IATI_ORG_TYPE_70",
+        "IATI_DATASETS_PUBLISHED_1",
+        "IATI_DATASETS_PUBLISHED_2"
+      ],
+      "location": {
+        "country_iso2": "NP",
+        "admin1_state_province": "_NATIONAL",
+        "admin2_county_district": null,
+        "locality_city_town": null
+      },
+      "website": null,
+      "source_authority": "International Aid Transparency Initiative (IATI Registry Open Data)",
+      "last_verified_utc": "2026-12-18T16:55:18.156Z",
       "integrity_sha256": "3c17f7e59b6369e10c36f79cd29aa3fc18ec0b5748ef38e1498119b5c6057d06"
     },
     {

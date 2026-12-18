@@ -12,8 +12,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { createRequire } from 'node:module';
 import { createZipFirstEntryStream, streamLines, streamXmlRecords } from './lib/stream-zip-xml.js';
 import { loadShardedMasterMap, commitShardedDataset } from './lib/shard-store.js';
+
+// ISO-3166-1 validation (shared with scripts/verify-integrity.js, S5).
+// Live sources (IATI/HDX) still emit deprecated codes like AN (Netherlands Antilles);
+// those records are WITHHELD at canonicalization instead of recreating invalid shard dirs.
+const { ISO_CODES } = createRequire(import.meta.url)('./verify-integrity.js');
 
 const DATA_DIR = path.resolve(process.cwd(), 'docs/data');
 
@@ -529,10 +535,21 @@ async function main() {
       const rawRecords = await src.fn();
       let added = 0;
       let updated = 0;
+      let withheld = 0;
+      const withheldSamples = [];
 
       for (const raw of rawRecords) {
         if (!raw.name || !raw.registration_number) continue;
         const record = computeVerificationRecord(raw);
+        // ISO gate (shared with verify-integrity S5): skip records whose country_iso2
+        // is not a valid ISO-3166-1 alpha-2 code (AN/invalid withheld, GLOBAL allowed)
+        // so deprecated-code records never recreate invalid shard dirs.
+        const cc = String(record.location.country_iso2 || '').toUpperCase();
+        if (cc && cc !== 'GLOBAL' && !ISO_CODES.has(cc)) {
+          withheld++;
+          if (withheldSamples.length < 5) withheldSamples.push(`${record.registry_id} (country=${cc})`);
+          continue;
+        }
         const existing = masterMap.get(record.registry_id);
 
         if (!existing) {
@@ -565,10 +582,14 @@ async function main() {
         fetched: rawRecords.length,
         added,
         updated,
+        withheld_iso: withheld,
         duration_ms: Date.now() - t0,
       };
       sourceMetrics.push(metric);
-      console.log(`[SOURCE] ${src.name}: fetched=${metric.fetched}, added=${added}, updated=${updated} (${metric.duration_ms}ms)`);
+      if (withheld) {
+        console.warn(`[WARN] ${src.name}: ISO gate withheld ${withheld} record(s) - invalid ISO-3166-1 country code: ${withheldSamples.join(', ')}${withheld > 5 ? ' ...' : ''}`);
+      }
+      console.log(`[SOURCE] ${src.name}: fetched=${metric.fetched}, added=${added}, updated=${updated}, withheld=${withheld} (${metric.duration_ms}ms)`);
     } catch (err) {
       sourceMetrics.push({
         source: src.name,
