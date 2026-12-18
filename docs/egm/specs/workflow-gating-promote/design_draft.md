@@ -56,5 +56,9 @@ Goldfish pass per `docs/egm/goldfish_review_checklist.md` required BEFORE approv
 
 ## 8. Open questions for owner
 
-- Should the 7 ungated workflows be gated in one push or one-per-push (safer, slower)?
-- Confirm --promote should stay manual-flag-only (never automatic in cron)?
+- Should the 7 ungated workflows be gated in one push or one-per-push (safer, slower)? (Owner approved the whole plan; implemented as one push per phase.)
+- Confirm --promote should stay manual-flag-only (never automatic in cron)? (Stays manual-flag-only; cron cycles use the guarded path.)
+
+## 9. Post-implementation note (2026-12-18)
+
+Implemented in three gated pushes: f365965 (gate helpers), f245414 (10 workflows), 09a2125 + cb46783 (race guard + orchestrator + CI adaptation). The first dispatched gated run (50285722691) **fail-closed in the wild** and exposed a composition error the plan missed: the identity guard's G1/G3 checks cannot pass on a fresh CI runner, so gate-check now runs the identity guard only outside CI (CI gates data integrity; owner-machine/orchestrator gates identity + data). Re-dispatched run 50286769872: green, `GATE: PASS` after all six suites. Race guard verified: stale `--confirm` prefix refuses in <1s (exit 1, RACE-GUARD message); real prefix passes and dry-run completes without writes (verifier PASS afterwards = no drift). Rollback paths: per-workflow one-line gate-step removal; `--confirm` arg removal restores prior promote behavior.
