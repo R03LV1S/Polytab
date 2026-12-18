@@ -7,10 +7,12 @@ $ErrorActionPreference = "Stop"
 $repo = Split-Path -Parent $PSScriptRoot
 if (-not $repo) { $repo = (Get-Location).Path }
 
-$steps = @(
-    @("identity-guard", @("scripts/check-git-identity.js")),
-    @("verifier", @("scripts/verify-integrity.js"))
-)
+$steps = @()
+if ($env:GITHUB_ACTIONS -ne "true") {
+    # identity guard is owner-machine-only (G1/G3 can't pass on fresh CI runners)
+    $steps += ,@("identity-guard", @("scripts/check-git-identity.js"))
+}
+$steps += ,@("verifier", @("scripts/verify-integrity.js"))
 foreach ($s in @("event-radar", "feeds", "markets", "bounty-id", "integrity", "campaign-schema")) {
     $steps += ,@("test:$s", @("tests/$s.test.js"))
 }

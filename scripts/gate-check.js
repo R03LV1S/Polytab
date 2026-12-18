@@ -4,6 +4,10 @@
  *
  * Runs, in order, FAIL-FAST (first failure stops everything, exit non-zero):
  *   1. identity guard    scripts/check-git-identity.js   (INV-IDENTITY-01)
+ *      OWNER-MACHINE ONLY: skipped when GITHUB_ACTIONS=true - G1/G3 check the
+ *      local repo identity + push credential, which never exist on a fresh CI
+ *      runner (bot pushes use GITHUB_TOKEN under repo governance). CI gates on
+ *      data integrity; owner-machine runs gate on identity + data.
  *   2. data verifier     scripts/verify-integrity.js     (S1-S10 spine)
  *   3. six test suites   tests/<name>.test.js            (INV-VERIFY-01)
  *
@@ -31,7 +35,9 @@ const SUITES = [
 ];
 
 const STEPS = [
-  ["identity-guard", ["scripts/check-git-identity.js"]],
+  ...(process.env.GITHUB_ACTIONS === "true"
+    ? [] // CI: identity guard is owner-machine-only (G1/G3 can't pass on fresh runners)
+    : [["identity-guard", ["scripts/check-git-identity.js"]]]),
   ["verifier", ["scripts/verify-integrity.js"]],
   ...SUITES.map((s) => [`test:${s}`, [`tests/${s}.test.js`]]),
 ];
