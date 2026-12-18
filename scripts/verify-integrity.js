@@ -241,7 +241,7 @@ function runAll(opts = {}) {
       for (const e of reg) {
         const p = path.join(ROOT, e.path);
         if (!fs.existsSync(p)) { fails.push({ id: "S11", msg: `registry file MISSING on disk: ${e.path}` }); continue; }
-        const buf = fs.readFileSync(p);
+        const buf = Buffer.from(fs.readFileSync(p, "utf8").replace(/\r\n/g, "\n"), "utf8");
         if (buf.length !== e.size_bytes) fails.push({ id: "S11", msg: `${e.path} size drifted (${e.size_bytes} -> ${buf.length}) - rebuild manifest` });
         if (sha256(buf) !== e.sha256) fails.push({ id: "S11", msg: `${e.path} sha256 mismatch - rebuild manifest` });
       }

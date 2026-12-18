@@ -46,12 +46,20 @@ const CANONICAL = [
 
 function sha256(s) { return crypto.createHash("sha256").update(s).digest("hex"); }
 
+// CRLF-safe by convention (same fix as S4 merkle hashing): normalize line
+// endings BEFORE hashing - my working copy and the CI checkout disagree on
+// physical bytes (CRLF vs LF), so hashes must run on normalized content.
+function normalizedBuffer(p) {
+  const buf = fs.readFileSync(p);
+  return Buffer.from(buf.toString("utf8").replace(/\r\n/g, "\n"), "utf8");
+}
+
 const registry = [];
 const missing = [];
 for (const entry of CANONICAL) {
   const p = path.join(ROOT, entry.path);
   if (!fs.existsSync(p)) { missing.push(entry.path); continue; }
-  const buf = fs.readFileSync(p);
+  const buf = normalizedBuffer(p);
   registry.push({
     path: entry.path,
     role: entry.role,
