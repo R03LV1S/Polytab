@@ -56,20 +56,12 @@ jobs:
             echo "::warning title=Cloudflare preflight FAILED (HTTP $code)::CLOUDFLARE_API_TOKEN cannot read Workers for CLOUDFLARE_ACCOUNT_ID (HTTP $code). Deploys SKIPPED - nothing deployed. OWNER ACTION: set a token with Workers Scripts:Edit for this account and/or fix CLOUDFLARE_ACCOUNT_ID."
           fi
 
-      - name: Deploy event-radar
-        if: env.CLOUDFLARE_API_TOKEN != '' && steps.cf_preflight.outputs.ok == 'true'
-        working-directory: workers
-        run: npx --yes wrangler@3 deploy --config wrangler.event-radar.toml
-
-      - name: Deploy org-discovery
-        if: env.CLOUDFLARE_API_TOKEN != '' && steps.cf_preflight.outputs.ok == 'true'
-        working-directory: workers
-        run: npx --yes wrangler@3 deploy --config wrangler.org-discovery.toml
-
-      - name: Deploy market-oracle
-        if: env.CLOUDFLARE_API_TOKEN != '' && steps.cf_preflight.outputs.ok == 'true'
-        working-directory: workers
-        run: npx --yes wrangler@3 deploy --config wrangler.market-oracle.toml
+      # 2026-12-18 decommission (worker surface audit, owner-approved): event-radar,
+      # org-discovery and market-oracle were deployed with zero consumers, wildcard
+      # CORS and (for two of three) no auth; steps removed so CI cannot recreate them.
+      # Repo source remains in workers/ as history; rebuild with origin allowlist +
+      # auth from day one if a feature returns. Remaining deploys: like-guard +
+      # endorsement-ledger (both consumed by the live site).
 
       - name: Deploy like-guard (stateless; no D1/secrets required)
         if: env.CLOUDFLARE_API_TOKEN != '' && steps.cf_preflight.outputs.ok == 'true'
