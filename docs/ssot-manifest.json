@@ -1,0 +1,60 @@
+{
+  "name": "polytab",
+  "version": "1.0.0",
+  "generated_at_utc": "2026-12-18T16:41:21.514Z",
+  "generator": "scripts/build-ssot-manifest.js",
+  "generator_version": "1.0.0",
+  "canonical_docs_count": 7,
+  "registry": [
+    {
+      "path": "AGENTS.md",
+      "role": "governance",
+      "sha256": "f00ea47ae3246d249023283aef1e18b3269f6be0e5e8a528fed7867be1e510fd",
+      "size_bytes": 6886
+    },
+    {
+      "path": "AGENT_HANDOFF.md",
+      "role": "operational-register",
+      "sha256": "83aab6865525555ffcd6a332a4e5380f22a6232f6e0ba1a7376b656b5466e9d6",
+      "size_bytes": 38893
+    },
+    {
+      "path": "README.md",
+      "role": "product-overview",
+      "sha256": "89c76562ba28eab09aebbdf7ab92d836a919eddac99263f577fd63997e5b0e83",
+      "size_bytes": 2360
+    },
+    {
+      "path": "docs/CAMPAIGN_FRAMEWORK.md",
+      "role": "product-rules",
+      "sha256": "228d557f1742eca0d655ade332476a545582e59338a526c3932855471f784bbe",
+      "size_bytes": 7569
+    },
+    {
+      "path": "docs/RUNBOOK-first-real-claim.md",
+      "role": "runbook",
+      "sha256": "c993bd34166a64d83fe711f19ff5003dd1a7adf3b17dcd08c51dde03b1a2518e",
+      "size_bytes": 4186
+    },
+    {
+      "path": "docs/egm/OWNER_GUIDE.md",
+      "role": "owner-guide",
+      "sha256": "d9bb0babb9d6c98201d1f7e44fd2ddca155f5cef5edff54bc2b3ce93479d9485",
+      "size_bytes": 3633
+    },
+    {
+      "path": "docs/egm/README.md",
+      "role": "process-ssot",
+      "sha256": "b13fab28f2cf2abb88e9112d0bf7d688807433da50889a54b16b5f7152893d61",
+      "size_bytes": 4081
+    }
+  ],
+  "merkle_root_sha256": "f1fb24aa1bf128a8a0141460e7bd1d5dd4b3821da879a55c6adc03887272939a",
+  "data_ssot": {
+    "note": "The data layer is merkle-locked separately by docs/data/orgs/manifest.json (S4) and is deliberately excluded here so the documentation registry does not churn with daily data commits.",
+    "files": [
+      "docs/data/verified-orgs.json",
+      "docs/data/orgs/manifest.json"
+    ]
+  }
+}

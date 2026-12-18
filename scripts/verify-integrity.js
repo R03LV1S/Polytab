@@ -14,6 +14,8 @@
  *   S8  feed freshness      : feed.json updated_at not older than orgs manifest generated_at (WARN)
  *   S9  US-EIN located      : every US-EIN:* org carries location.country_iso2 (no GLOBAL fallback for US orgs)
  *   S10 duplicate registry  : no registry_id appears in more than one shard file
+ *   S11 canonical-docs SSOT : docs/ssot-manifest.json present, every registry file exists,
+ *                             per-file sha256 + size match, merkle recomputation matches
  *
  * Exit code: 0 = pass (warnings allowed), 1 = any FAIL. --json for machine output.
  * Usage: node scripts/verify-integrity.js [--json]
@@ -226,6 +228,29 @@ function runAll(opts = {}) {
   }
   info.duplicateRegistryIds = dupCount;
   if (dupCount) fails.push({ id: "S10", msg: `${dupCount} duplicate registry_id occurrence(s) across shards (dedup hides them at load): ${dupSamples.join(" | ")}` });
+
+  // S11 canonical-docs SSOT registry (docs/ssot-manifest.json)
+  const SSOT_MANIFEST = path.join(ROOT, "docs", "ssot-manifest.json");
+  let ssot = null;
+  try { ssot = readJson(SSOT_MANIFEST); } catch (e) { fails.push({ id: "S11", msg: `docs/ssot-manifest.json missing/unreadable: ${e.message} - run: node scripts/build-ssot-manifest.js` }); }
+  if (ssot) {
+    const reg = Array.isArray(ssot.registry) ? ssot.registry : null;
+    if (!reg) {
+      fails.push({ id: "S11", msg: "docs/ssot-manifest.json has no registry[]" });
+    } else {
+      for (const e of reg) {
+        const p = path.join(ROOT, e.path);
+        if (!fs.existsSync(p)) { fails.push({ id: "S11", msg: `registry file MISSING on disk: ${e.path}` }); continue; }
+        const buf = fs.readFileSync(p);
+        if (buf.length !== e.size_bytes) fails.push({ id: "S11", msg: `${e.path} size drifted (${e.size_bytes} -> ${buf.length}) - rebuild manifest` });
+        if (sha256(buf) !== e.sha256) fails.push({ id: "S11", msg: `${e.path} sha256 mismatch - rebuild manifest` });
+      }
+      const merkleInput = reg.slice().sort((a, b) => (a.path < b.path ? -1 : a.path > b.path ? 1 : 0)).map((r) => `${r.path}|${r.sha256}|${r.size_bytes}`).join("\n");
+      const merkle = sha256(merkleInput);
+      if (ssot.merkle_root_sha256 !== merkle) fails.push({ id: "S11", msg: `merkle mismatch (recorded ${String(ssot.merkle_root_sha256).slice(0, 16)}..., computed ${merkle.slice(0, 16)}...) - rebuild manifest` });
+    }
+  }
+  info.ssotRegistryDocs = Array.isArray(ssot && ssot.registry) ? ssot.registry.length : 0;
 
   info.uniqueRegistryIds = ridWhere.size;
   return { fails, warns, info };
