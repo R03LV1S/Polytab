@@ -3,6 +3,31 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "703",
+      "title": "Magnitude 7.1 earthquake — East of Hokkaido, Japan",
+      "category": "Environmental",
+      "organization": "Verification Pending",
+      "location": "East of Hokkaido, Japan",
+      "summary": "Community Radar current event: \"Magnitude 7.1 earthquake — East of Hokkaido, Japan\" (USGS Significant Earthquakes, 2026-12-18). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
+      "plainSummary": "• Cause: Magnitude 7.1 earthquake — East of Hokkaido, Japan\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "USGS Significant Earthquakes",
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+        "publishedAt": "2026-12-18T12:54:45.853Z",
+        "discoveredAt": "2026-12-18T21:38:42.323Z",
+        "proposedPairing": null,
+        "dedupeHash": "aad258bce80002468ce3e622f682c6747b8581b73218a000441392de7681046f"
+      }
+    },
+    {
       "id": "702",
       "title": "Flood — SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO — (DR)",
       "category": "Environmental",
@@ -1672,35 +1697,6 @@
         "proposedPairing": null,
         "dedupeHash": "70d50cf100bd02e51dd0c199c4978824332393cd1935a3b251642bdc45c0f6a7"
       }
-    },
-    {
-      "id": "644",
-      "title": "FDA Approves Upadacitinib as First Systemic Therapy for Nonsegmental Vitiligo",
-      "category": "Accessibility & Universal Design",
-      "organization": "Polytab Community — Policy & Governance Votes",
-      "location": "United States",
-      "summary": "Community Radar current event: \"FDA Approves Upadacitinib as First Systemic Therapy for Nonsegmental Vitiligo\" (GDELT (pharmacytimes.com), 2026-11-24). Proposed pairing with verified organization Polytab Community — Policy & Governance Votes (Projects bounty #93005) — pending governance verification.",
-      "plainSummary": "• Cause: FDA Approves Upadacitinib as First Systemic Therapy for Nonsegmental Vitiligo\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.pharmacytimes.com/view/fda-approves-upadacitinib-as-first-systemic-therapy-for-nonsegmental-vitiligo (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (pharmacytimes.com)",
-        "sourceUrl": "https://www.pharmacytimes.com/view/fda-approves-upadacitinib-as-first-systemic-therapy-for-nonsegmental-vitiligo",
-        "publishedAt": "2026-11-24T22:15:00.000Z",
-        "discoveredAt": "2026-11-25T01:55:45.448Z",
-        "proposedPairing": {
-          "bountyId": "93005",
-          "organization": "Polytab Community — Policy & Governance Votes",
-          "keywordMatches": 3
-        },
-        "dedupeHash": "6c5787c06d97e13ad247b42fca26a10ad490b16bba488c07a5992930101a7048"
-      }
     }
   ],
   "processedHashes": [
@@ -1805,7 +1801,8 @@
     "20c7e99c4d007da5e31225890a1a1593dcefda349c9b4f417dcc0d61c2c59a3a",
     "729caf9880f637505dea93e8f16b8f6cc9e9806dbcf8108ad594e26cc4424276",
     "28c2ed23574511975baeac930670725a41234a45b8e2afb5779b0f32429c7a93",
-    "662dacee1daa5e5829a9eb242269af22f319552b306accf74cb96b3ec94f6d7a"
+    "662dacee1daa5e5829a9eb242269af22f319552b306accf74cb96b3ec94f6d7a",
+    "aad258bce80002468ce3e622f682c6747b8581b73218a000441392de7681046f"
   ],
-  "nextId": 703
+  "nextId": 704
 }
