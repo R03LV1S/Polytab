@@ -31,6 +31,8 @@ jobs:
         run: node scripts/generate-feeds.js
       - name: Build search index (slim, deploy-time artifact - not committed)
         run: node scripts/build-search-index.js
+      - name: Build feed chunks (deploy-time artifact - not committed)
+        run: node scripts/build-feed-chunks.js
       - uses: actions/configure-pages@v5
         with:
           enablement: true

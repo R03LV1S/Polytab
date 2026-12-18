@@ -21,3 +21,7 @@ apply_*.ps1
 # deploy-time artifact (built by scripts/build-search-index.js in the Pages workflow;
 # never committed - 32MB regenerated daily would explode git history)
 docs/data/feed-search.json
+# deploy-time artifacts (built by scripts/build-feed-chunks.js in the Pages workflow;
+# never committed - 37MB + 356KB regenerated every deploy)
+docs/data/feed-chunk-map.json
+docs/data/feed-chunks/

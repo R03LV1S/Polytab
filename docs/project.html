@@ -648,11 +648,33 @@
         } catch (_) {}
         try {
           const c = new AbortController(); const t = setTimeout(()=>c.abort(), 5000);
-          const res = await fetch("./feed.json", { signal: c.signal });
+          // Single-item lookup via the deploy-time chunk map (scripts/build-feed-chunks.js):
+          // project pages fetch one ~300KB-on-disk chunk (~15-30KB wire) instead of the
+          // full shelf. Falls back to the full feed only if the map or its chunk fails
+          // (rare), preserving prior behavior. Artifacts are gitignored deploy-time builds.
+          let items = null;
+          try {
+            const mRes = await fetch("./data/feed-chunk-map.json", { signal: c.signal, cache: "no-store" });
+            if (mRes.ok) {
+              const mJson = await mRes.json();
+              const idx = (mJson && mJson.byId) ? mJson.byId[String(wantId)] : undefined;
+              if (idx !== undefined && Number.isFinite(Number(idx))) {
+                const name = "chunk-" + String(idx).padStart(3, "0") + ".json";
+                const cRes = await fetch("./data/feed-chunks/" + name, { signal: c.signal, cache: "no-store" });
+                if (cRes.ok) {
+                  const cJson = await cRes.json();
+                  if (Array.isArray(cJson.items)) items = cJson.items;
+                }
+              }
+            }
+          } catch (_) { items = null; }
+          if (!items) {
+            const res = await fetch("./feed.json", { signal: c.signal });
+            if (!res.ok) throw new Error("feed not available");
+            const feed = await res.json();
+            items = Array.isArray(feed.items) ? feed.items : [];
+          }
           clearTimeout(t);
-          if (!res.ok) throw new Error("feed not available");
-          const feed = await res.json();
-          const items = Array.isArray(feed.items) ? feed.items : [];
           const raw = items.find(it => String(it.id) === wantId);
           if (!raw){ statusMsg.textContent = "Project not found (ID: " + wantId + "). It may have been moved or removed."; return; }
           const m = raw._polytab || {};
