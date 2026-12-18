@@ -16,6 +16,26 @@ import { createZipFirstEntryStream, streamLines, streamXmlRecords } from './lib/
 import { loadShardedMasterMap, commitShardedDataset } from './lib/shard-store.js';
 
 const DATA_DIR = path.resolve(process.cwd(), 'docs/data');
+
+// --- Race guard (Cycle #1 phase 3, approved 2026-12-18) --------------------------
+// The orchestrator passes --confirm <merkle-prefix> captured at cycle start. If the
+// on-disk manifest merkle no longer starts with that prefix (a concurrent cron cycle
+// committed mid-run), refuse to commit/promote: fail closed, no writes.
+const CONFIRM_PREFIX = (() => {
+  const i = process.argv.indexOf("--confirm");
+  return i > -1 && process.argv[i + 1] ? String(process.argv[i + 1]).trim() : "";
+})();
+const MERKLE_INDEX_FILE = path.join(DATA_DIR, "verified-orgs.json");
+function assertManifestUnchanged(where) {
+  if (!CONFIRM_PREFIX) return;
+  let current = "";
+  try { current = JSON.parse(fs.readFileSync(MERKLE_INDEX_FILE, "utf8")).merkle_root_sha256 || ""; } catch (_) { current = ""; }
+  if (!current.startsWith(CONFIRM_PREFIX)) {
+    console.error(`[RACE-GUARD] refusing to ${where}: manifest merkle changed mid-cycle (expected ${CONFIRM_PREFIX.slice(0, 8)}..., found ${current.slice(0, 8) || "none"}). A concurrent run committed; re-run the cycle.`);
+    process.exit(1);
+  }
+}
+assertManifestUnchanged("start ingest");
 const INDEX_FILE = path.join(DATA_DIR, 'verified-orgs.json');
 const AUDIT_LOG_FILE = path.join(DATA_DIR, 'ingest-audit-log.json');
 
@@ -571,6 +591,7 @@ async function main() {
     return;
   }
 
+  assertManifestUnchanged("commit/promote");
   // 5. Commit Country/State Shards, Merkle Manifest, and Legacy Index
   const { merkleRoot, totalShards } = commitShardedDataset(masterMap, DATA_DIR, INDEX_FILE, summaryMetrics);
 

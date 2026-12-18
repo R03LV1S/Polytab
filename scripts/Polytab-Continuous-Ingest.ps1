@@ -190,7 +190,7 @@ if (-not (Get-Command git -ErrorAction SilentlyContinue)) { Write-Error "git is 
 
 Log "Polytab continuous ingest starting (repo=$RepoPath, interval=${IntervalHours}h, promote=$(-not $NoPromote), enrich=$(-not $NoEnrich), push=$(-not $NoPush), once=$Once)"
 Log "Cost safety: local run (no Actions minutes). Uses free public sources only. No Cloudflare Workers deployed."
-Log "Integrity gate: verify-integrity.js + tests/integrity.test.js must pass before commit/push (added 2026-12-17)."
+Log "Integrity gate: gate-check (identity guard + verifier + 6 suites) must pass before commit/push (extended 2026-12-18, Cycle #1)."
 
 while ($true) {
   try {
@@ -213,8 +213,17 @@ while ($true) {
     } else {
       # 1) Ingest evidence-backed registry records (and optionally promote to shelf)
       $promoteFlag = if ($NoPromote) { "" } else { "--promote" }
-      Log "Ingesting verified orgs $promoteFlag ..."
-      if ($promoteFlag -ne "") { node scripts/ingest-global-verified-orgs.js --promote 2>&1 | ForEach-Object { Write-Host $_ } }
+      # Race guard (Cycle #1 phase 3): capture the manifest merkle at cycle start and
+      # pass it to the promote run; the ingest script refuses to commit if a concurrent
+      # cycle changed the manifest mid-run (fail closed, no writes).
+      $confirmPrefix = ""
+      if ($promoteFlag -ne "") {
+        $manPath = Join-Path $RepoPath "docs/data/verified-orgs.json"
+        if (Test-Path $manPath) { $confirmPrefix = (Get-Content $manPath -Raw | ConvertFrom-Json).merkle_root_sha256 }
+        if ($confirmPrefix) { $confirmPrefix = $confirmPrefix.Substring(0, [Math]::Min(16, $confirmPrefix.Length)) }
+      }
+      Log "Ingesting verified orgs $promoteFlag (race-guard confirm: $(if ($confirmPrefix) { $confirmPrefix.Substring(0,8) + '...' } else { 'off' })) ..."
+      if ($promoteFlag -ne "") { node scripts/ingest-global-verified-orgs.js --promote --confirm $confirmPrefix 2>&1 | ForEach-Object { Write-Host $_ } }
       else { node scripts/ingest-global-verified-orgs.js 2>&1 | ForEach-Object { Write-Host $_ } }
 
       # 2) Enrich official websites & social media links ($0, free public sources)
@@ -233,14 +242,9 @@ while ($true) {
       #      ISO validation, honest-zero (INV-DATA-01), zero-coordinates (INV-DATA-02),
       #      feed freshness, US-EIN location, duplicate registry_ids.
       $gateOk = $true
-      Log "Integrity gate: verify-integrity.js ..."
-      & node scripts/verify-integrity.js 2>&1 | ForEach-Object { Write-Host $_ }
+      Log "Integrity gate: gate-check (identity guard + verifier + 6 suites, fail-fast) ..."
+      & node scripts/gate-check.js 2>&1 | ForEach-Object { Write-Host $_ }
       if ($LASTEXITCODE -ne 0) { $gateOk = $false }
-      if ($gateOk) {
-        Log "Integrity gate: tests/integrity.test.js ..."
-        & node tests/integrity.test.js 2>&1 | ForEach-Object { Write-Host $_ }
-        if ($LASTEXITCODE -ne 0) { $gateOk = $false }
-      }
       if (-not $gateOk) {
         Log "Integrity gate FAILED; skipping commit/push this cycle. Nothing staged, nothing published."
         Log "Diagnose: node scripts/verify-integrity.js --json"
