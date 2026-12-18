@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T05:59:30.440Z",
+  "updated_at": "2026-12-18T13:29:09.258Z",
   "description": "Polytab verified charity master list. Captured from free public sources (ProPublica Nonprofit Explorer / IRS filings). Evidence-backed; no fabricated ratings. No coordinates or personal data.",
   "counts": {
-    "total": 152,
-    "with_recent_filing": 152
+    "total": 213,
+    "with_recent_filing": 213
   },
   "progress": {
-    "query_index": 7,
+    "query_index": 15,
     "pages": {
       "children disability": 0,
       "pediatric cancer": 0,
@@ -15,7 +15,16 @@
       "childhood leukemia": 0,
       "orphan children": 0,
       "foster children": 0,
-      "special needs children": 0
+      "special needs children": 0,
+      "autism children": 0,
+      "blind children": 0,
+      "deaf children": 0,
+      "wheelchair children": 0,
+      "rare disease children": 0,
+      "sick children": 0,
+      "hospice children": 0,
+      "disability accessibility": 0,
+      "assistive technology": 1
     }
   },
   "orgs": [
@@ -185,6 +194,171 @@
       "captured_at": "2026-12-18T05:59:23.028Z"
     },
     {
+      "ein": "770634034",
+      "name": "All Blind Children Of Texas",
+      "city": "Austin",
+      "state": "TX",
+      "ntee_code": "P86",
+      "subsection_code": 3,
+      "ruling_date": "2004-09-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 142440,
+      "income_amount": 46715,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F770634034_202412_990_2026020223880074.pdf",
+        "total_revenue": 46715,
+        "total_expenses": 41556,
+        "total_assets_eoy": 142440,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/770634034",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:27:48.355Z"
+    },
+    {
+      "ein": "521192529",
+      "name": "American Brotherhood For The Blind Dba Blind Children And Adults",
+      "city": "Baltimore",
+      "state": "MD",
+      "ntee_code": "P860",
+      "subsection_code": 3,
+      "ruling_date": "1944-04-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 47070574,
+      "income_amount": 13993917,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F521192529_202412_990_2025073023613544.pdf",
+        "total_revenue": 8332594,
+        "total_expenses": 3933352,
+        "total_assets_eoy": 42632918,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/521192529",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:27:52.885Z"
+    },
+    {
+      "ein": "112594746",
+      "name": "American Friends Of The Shemaya School For Deaf Children In Isreal",
+      "city": "Brooklyn",
+      "state": "NY",
+      "ntee_code": "T11",
+      "subsection_code": 3,
+      "ruling_date": "1982-04-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 206089,
+      "income_amount": 279190,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F112594746_202410_990EZ_2025041023343279.pdf",
+        "total_revenue": 83319,
+        "total_expenses": 101245,
+        "total_assets_eoy": 52317,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/112594746",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:32.242Z"
+    },
+    {
+      "ein": "521297104",
+      "name": "American Society For Deaf Children Inc",
+      "city": "Woodbine",
+      "state": "MD",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1984-01-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 2015386,
+      "income_amount": 932983,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F521297104_202412_990_2026020923902146.pdf",
+        "total_revenue": 657955,
+        "total_expenses": 680305,
+        "total_assets_eoy": 2015386,
+        "reported_program_spend": 286566,
+        "program_expense_ratio": 0.421
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/521297104",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:19.484Z"
+    },
+    {
+      "ein": "861763469",
+      "name": "Appalachian Assistive Technology Loan Fund Inc",
+      "city": "Morehead",
+      "state": "KY",
+      "ntee_code": "P80",
+      "subsection_code": 3,
+      "ruling_date": "2021-11-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 4154252,
+      "income_amount": 747964,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F861763469_202406_990_2025042323382356.pdf",
+        "total_revenue": 527702,
+        "total_expenses": 218732,
+        "total_assets_eoy": 3155395,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/861763469",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:29:05.354Z"
+    },
+    {
       "ein": "860468850",
       "name": "Arizona Friends Of Foster Children Foundation",
       "city": "Phoenix",
@@ -350,6 +524,138 @@
       "captured_at": "2026-12-17T13:50:52.693Z"
     },
     {
+      "ein": "300366475",
+      "name": "Assistive Technology For Missourians",
+      "city": "Blue Springs",
+      "state": "MO",
+      "ntee_code": "P20",
+      "subsection_code": 3,
+      "ruling_date": "2006-10-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 10993,
+      "income_amount": 1020,
+      "latest_filing": {
+        "tax_year": 2018,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=08_2019_prefixes_27-31%2F300366475_201806_990EZ_2019082016581820.pdf",
+        "total_revenue": 1020,
+        "total_expenses": 0,
+        "total_assets_eoy": 10993,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/300366475",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2018)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:57.188Z"
+    },
+    {
+      "ein": "920150945",
+      "name": "Assistive Technology Library Of Ala Ska",
+      "city": "Anchorage",
+      "state": "AK",
+      "ntee_code": "E60",
+      "subsection_code": 3,
+      "ruling_date": "2026-06-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 1261490,
+      "income_amount": 1629514,
+      "latest_filing": {
+        "tax_year": 2021,
+        "form_type": "0",
+        "pdf_url": null,
+        "total_revenue": 1259001,
+        "total_expenses": 1110120,
+        "total_assets_eoy": 491624,
+        "reported_program_spend": 266984,
+        "program_expense_ratio": 0.241
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/920150945",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2021)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:29:07.784Z"
+    },
+    {
+      "ein": "943267103",
+      "name": "Assistive Technology Resource Centers Of Hawaii",
+      "city": "Honolulu",
+      "state": "HI",
+      "ntee_code": "J30",
+      "subsection_code": 3,
+      "ruling_date": "1997-10-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 1051022,
+      "income_amount": 450688,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F943267103_202412_990_2026012023852554.pdf",
+        "total_revenue": 956223,
+        "total_expenses": 960798,
+        "total_assets_eoy": 1237426,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/943267103",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:29:05.821Z"
+    },
+    {
+      "ein": "203310936",
+      "name": "Association Of Assistive Technology Act Programs",
+      "city": "Washington",
+      "state": "DC",
+      "ntee_code": "P50",
+      "subsection_code": 3,
+      "ruling_date": "2008-08-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 608028,
+      "income_amount": 936217,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F203310936_202408_990_2025041023347170.pdf",
+        "total_revenue": 995868,
+        "total_expenses": 995320,
+        "total_assets_eoy": 542898,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/203310936",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:29:04.888Z"
+    },
+    {
       "ein": "821868915",
       "name": "Autism Support And Childrens Service Fund Inc",
       "city": "Salem",
@@ -416,6 +722,138 @@
       "captured_at": "2026-12-17T13:50:55.293Z"
     },
     {
+      "ein": "581727548",
+      "name": "Beginnings For Parents Of Children Who Are Deaf Or Hard Of Hearing",
+      "city": "Raleigh",
+      "state": "NC",
+      "ntee_code": "G42Z",
+      "subsection_code": 3,
+      "ruling_date": "1987-07-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 43924,
+      "income_amount": 467301,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F581727548_202506_990_2026020223897353.pdf",
+        "total_revenue": 1782619,
+        "total_expenses": 1765843,
+        "total_assets_eoy": 529618,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/581727548",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:32.700Z"
+    },
+    {
+      "ein": "460605246",
+      "name": "Beginnings For Parents Of Children Who Are Deaf Or Hard Of Hearing-sc",
+      "city": "West Columbia",
+      "state": "SC",
+      "ntee_code": "G32",
+      "subsection_code": 3,
+      "ruling_date": "2014-01-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 95037,
+      "income_amount": 417515,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F460605246_202506_990_2026012023852880.pdf",
+        "total_revenue": 383035,
+        "total_expenses": 349971,
+        "total_assets_eoy": 120736,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/460605246",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:34.270Z"
+    },
+    {
+      "ein": "951656369",
+      "name": "Blind Childrens Center Inc",
+      "city": "Los Angeles",
+      "state": "CA",
+      "ntee_code": "B280",
+      "subsection_code": 3,
+      "ruling_date": "1959-12-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 16995634,
+      "income_amount": 4636424,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F951656369_202506_990_2026030623986439.pdf",
+        "total_revenue": 4636424,
+        "total_expenses": 4487254,
+        "total_assets_eoy": 16995634,
+        "reported_program_spend": 1208,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/951656369",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:27:37.267Z"
+    },
+    {
+      "ein": "912055728",
+      "name": "Blind Vietnamese Children Foundation",
+      "city": "San Francisco",
+      "state": "CA",
+      "ntee_code": "T30",
+      "subsection_code": 3,
+      "ruling_date": "2000-12-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 1255722,
+      "income_amount": 1323074,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F912055728_202503_990_2026011323844607.pdf",
+        "total_revenue": 796590,
+        "total_expenses": 726498,
+        "total_assets_eoy": 1145783,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/912055728",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:27:36.774Z"
+    },
+    {
       "ein": "131739922",
       "name": "Blythedale Childrens Hospital",
       "city": "Valhalla",
@@ -447,6 +885,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-17T13:51:21.643Z"
+    },
+    {
+      "ein": "42103910",
+      "name": "Boston Center For Blind Children",
+      "city": "Spencer",
+      "state": "MA",
+      "ntee_code": "P86",
+      "subsection_code": 3,
+      "ruling_date": "1942-10-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 5619440,
+      "income_amount": 388161,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F042103910_202506_990PF_2025112123779045.pdf",
+        "total_revenue": 158686,
+        "total_expenses": 277954,
+        "total_assets_eoy": 5191519,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/42103910",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:27:42.111Z"
     },
     {
       "ein": "300087852",
@@ -878,6 +1349,39 @@
       "captured_at": "2026-12-17T13:50:47.491Z"
     },
     {
+      "ein": "770239816",
+      "name": "Children Of Deaf Adults",
+      "city": "Fremont",
+      "state": "CA",
+      "ntee_code": "T70Z",
+      "subsection_code": 3,
+      "ruling_date": "1998-12-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 163566,
+      "income_amount": 199303,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F770239816_202412_990EZ_2026061024244282.pdf",
+        "total_revenue": 199303,
+        "total_expenses": 225250,
+        "total_assets_eoy": 163566,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/770239816",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:11.906Z"
+    },
+    {
       "ein": "300588518",
       "name": "Children With Autism Deserve Education",
       "city": "Eden Prairie",
@@ -909,6 +1413,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T05:59:22.368Z"
+    },
+    {
+      "ein": "464866068",
+      "name": "Childrens Assistive Technology Service",
+      "city": "Norfolk",
+      "state": "VA",
+      "ntee_code": "P30",
+      "subsection_code": 3,
+      "ruling_date": "2014-11-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 602321,
+      "income_amount": 2543169,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F464866068_202412_990_2025121623816482.pdf",
+        "total_revenue": 2611501,
+        "total_expenses": 2655563,
+        "total_assets_eoy": 995592,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/464866068",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:55.123Z"
     },
     {
       "ein": "203800479",
@@ -944,6 +1481,39 @@
       "captured_at": "2026-12-18T05:59:21.452Z"
     },
     {
+      "ein": "42103886",
+      "name": "Childrens Center For Communication Inc",
+      "city": "Beverly",
+      "state": "MA",
+      "ntee_code": "B280",
+      "subsection_code": 3,
+      "ruling_date": "1964-03-01",
+      "classification_codes": "2000",
+      "deductibility_code": 1,
+      "foundation_code": 11,
+      "asset_amount": 13979337,
+      "income_amount": 12852416,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F042103886_202506_990_2026030623984158.pdf",
+        "total_revenue": 12743287,
+        "total_expenses": 11840541,
+        "total_assets_eoy": 13979337,
+        "reported_program_spend": 12283972,
+        "program_expense_ratio": 1
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/42103886",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:34.905Z"
+    },
+    {
       "ein": "943089825",
       "name": "Childrens Hope Foster Family Agency",
       "city": "Gridley",
@@ -975,6 +1545,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T05:58:34.581Z"
+    },
+    {
+      "ein": "541248998",
+      "name": "Childrens Hospice International",
+      "city": "Alexandria",
+      "state": "VA",
+      "ntee_code": "P74Z",
+      "subsection_code": 3,
+      "ruling_date": "1984-07-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 32573,
+      "income_amount": 38575,
+      "latest_filing": {
+        "tax_year": 2023,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=download990pdf_01_2024_prefixes_54-56%2F541248998_202303_990_2024011722249291.pdf",
+        "total_revenue": 38575,
+        "total_expenses": 46661,
+        "total_assets_eoy": 32573,
+        "reported_program_spend": 163,
+        "program_expense_ratio": 0.003
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/541248998",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2023)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:47.898Z"
     },
     {
       "ein": "310537130",
@@ -1406,6 +2009,39 @@
       "captured_at": "2026-12-17T13:51:19.416Z"
     },
     {
+      "ein": "861179378",
+      "name": "Childrens Rare Disease Organization Inc",
+      "city": "Potomac",
+      "state": "MD",
+      "ntee_code": "H12",
+      "subsection_code": 3,
+      "ruling_date": "2021-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 290744,
+      "income_amount": 16012,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F861179378_202411_990_2025042523388831.pdf",
+        "total_revenue": 8409,
+        "total_expenses": 103864,
+        "total_assets_eoy": 277619,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/861179378",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:41.556Z"
+    },
+    {
       "ein": "455065271",
       "name": "Chips Nation Pediatric Cancer Foundation Inc",
       "city": "Mansfield",
@@ -1437,6 +2073,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-17T13:51:03.083Z"
+    },
+    {
+      "ein": "470405439",
+      "name": "Christian Record Services Inc",
+      "city": "Lincoln",
+      "state": "NE",
+      "ntee_code": "P200",
+      "subsection_code": 3,
+      "ruling_date": "1980-01-01",
+      "classification_codes": "2000",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 9139341,
+      "income_amount": 2835900,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F470405439_202412_990_2026030223956880.pdf",
+        "total_revenue": 2272639,
+        "total_expenses": 2621073,
+        "total_assets_eoy": 9613310,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/470405439",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:09.692Z"
     },
     {
       "ein": "200746202",
@@ -1569,6 +2238,105 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T05:58:58.502Z"
+    },
+    {
+      "ein": "870615673",
+      "name": "Deaf And Or Blind Childrens Fund",
+      "city": "St George",
+      "state": "UT",
+      "ntee_code": "P800",
+      "subsection_code": 3,
+      "ruling_date": "2000-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 78356,
+      "income_amount": 2806,
+      "latest_filing": {
+        "tax_year": 2018,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=07_2019_prefixes_82-88%2F870615673_201812_990EZ_2019073116533715.pdf",
+        "total_revenue": 2723,
+        "total_expenses": 8202,
+        "total_assets_eoy": 78827,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/870615673",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2018)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:27:52.395Z"
+    },
+    {
+      "ein": "42210741",
+      "name": "Dean Foundation For Little Children Inc",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1929-08-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 3023501,
+      "income_amount": 1072656,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F042210741_202412_990PF_2025091923739806.pdf",
+        "total_revenue": 333316,
+        "total_expenses": 216396,
+        "total_assets_eoy": 3161730,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/42210741",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:26.444Z"
+    },
+    {
+      "ein": "922280592",
+      "name": "Dion Foundation For Children With Rare Diseases Inc",
+      "city": "Marshfield",
+      "state": "MA",
+      "ntee_code": "H80",
+      "subsection_code": 3,
+      "ruling_date": "2023-03-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 173506,
+      "income_amount": 776008,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F922280592_202412_990_2026030223956468.pdf",
+        "total_revenue": 776008,
+        "total_expenses": 937344,
+        "total_assets_eoy": 173506,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/922280592",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:42.021Z"
     },
     {
       "ein": "113575035",
@@ -1769,6 +2537,39 @@
       "captured_at": "2026-12-18T05:59:03.832Z"
     },
     {
+      "ein": "593352342",
+      "name": "Florida Alliance For Assistive Service And Technology",
+      "city": "Tallahassee",
+      "state": "FL",
+      "ntee_code": "E60",
+      "subsection_code": 3,
+      "ruling_date": "1997-11-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 5689824,
+      "income_amount": 3036240,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F593352342_202409_990_2026012023851542.pdf",
+        "total_revenue": 1788857,
+        "total_expenses": 1965641,
+        "total_assets_eoy": 4240251,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/593352342",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:29:08.786Z"
+    },
+    {
       "ein": "630917517",
       "name": "Focal Inc",
       "city": "Huntsville",
@@ -1833,6 +2634,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-17T22:35:01.309Z"
+    },
+    {
+      "ein": "860129981",
+      "name": "Foundation For Blind Children",
+      "city": "Phoenix",
+      "state": "AZ",
+      "ntee_code": "G41Z",
+      "subsection_code": 3,
+      "ruling_date": "1968-03-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 31740829,
+      "income_amount": 15066966,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F860129981_202506_990_2026020923909247.pdf",
+        "total_revenue": 14616865,
+        "total_expenses": 13762622,
+        "total_assets_eoy": 31740829,
+        "reported_program_spend": 10074106,
+        "program_expense_ratio": 0.732
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/860129981",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:27:36.302Z"
     },
     {
       "ein": "133792348",
@@ -2066,6 +2900,72 @@
       "captured_at": "2026-12-18T05:58:51.445Z"
     },
     {
+      "ein": "20698149",
+      "name": "Friends Of Hebrew Institute For The Deaf And Exceptional Children Of B",
+      "city": "Neponsit",
+      "state": "NY",
+      "ntee_code": "P20",
+      "subsection_code": 3,
+      "ruling_date": "2003-10-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 746678,
+      "income_amount": 1532,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F020698149_202412_990PF_2026061824370279.pdf",
+        "total_revenue": 1532,
+        "total_expenses": 19408,
+        "total_assets_eoy": 746678,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/20698149",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:33.308Z"
+    },
+    {
+      "ein": "521432586",
+      "name": "Friends Of The Hospital For Sick Children Toronto Inc",
+      "city": "Washington",
+      "state": "DC",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1986-04-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 5614,
+      "income_amount": 685892,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F521432586_202503_990_2025081423661922.pdf",
+        "total_revenue": 638837,
+        "total_expenses": 638332,
+        "total_assets_eoy": 7574,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/521432586",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:46.226Z"
+    },
+    {
       "ein": "812965742",
       "name": "Golf For Special Needs Children Inc",
       "city": "Stratford",
@@ -2097,6 +2997,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T05:59:00.011Z"
+    },
+    {
+      "ein": "256071989",
+      "name": "Grace I Irwin Tr Fbo Western Pa School For Blind Children 0235972",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "2006-03-01",
+      "classification_codes": "1000",
+      "deductibility_code": 0,
+      "foundation_code": 4,
+      "asset_amount": 159644,
+      "income_amount": 92619,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F256071989_202412_990PF_2025091123721044.pdf",
+        "total_revenue": 8332,
+        "total_expenses": 11506,
+        "total_assets_eoy": 155743,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/256071989",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:07.907Z"
     },
     {
       "ein": "746063272",
@@ -2165,6 +3098,39 @@
       "captured_at": "2026-12-17T13:50:57.517Z"
     },
     {
+      "ein": "621741903",
+      "name": "Hands With Heart Foundation For Deaf Children Inc",
+      "city": "Nolensville",
+      "state": "TN",
+      "ntee_code": "O41",
+      "subsection_code": 3,
+      "ruling_date": "1998-09-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 0,
+      "income_amount": 0,
+      "latest_filing": {
+        "tax_year": 2020,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=download990pdf_09_2022_prefixes_47-94%2F621741903_202012_990EZ_2022090120316824.pdf",
+        "total_revenue": 3100,
+        "total_expenses": 966,
+        "total_assets_eoy": 15264,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/621741903",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2020)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:24.343Z"
+    },
+    {
       "ein": "882982107",
       "name": "Happy Children Resource Center Foster Family Agency Inc",
       "city": "Pomona",
@@ -2229,6 +3195,72 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T05:59:07.704Z"
+    },
+    {
+      "ein": "112035670",
+      "name": "Hebrew Institute For The Deaf & Exceptional Children",
+      "city": "Brooklyn",
+      "state": "NY",
+      "ntee_code": "B28Z",
+      "subsection_code": 3,
+      "ruling_date": "1964-01-01",
+      "classification_codes": "1270",
+      "deductibility_code": 1,
+      "foundation_code": 11,
+      "asset_amount": 2828961,
+      "income_amount": 6274920,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F112035670_202406_990_2025050523421312.pdf",
+        "total_revenue": 5875368,
+        "total_expenses": 5890452,
+        "total_assets_eoy": 2821582,
+        "reported_program_spend": 5134464,
+        "program_expense_ratio": 0.872
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/112035670",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:20.977Z"
+    },
+    {
+      "ein": "223233058",
+      "name": "Helen L Diller Vacation Home For Blind Children Inc",
+      "city": "Avalon",
+      "state": "NJ",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1993-11-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 2167716,
+      "income_amount": 293862,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F223233058_202412_990_2026030223961866.pdf",
+        "total_revenue": 293862,
+        "total_expenses": 127850,
+        "total_assets_eoy": 2167716,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/223233058",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:04.554Z"
     },
     {
       "ein": "851884574",
@@ -2363,6 +3395,105 @@
       "captured_at": "2026-12-17T22:34:54.504Z"
     },
     {
+      "ein": "874095664",
+      "name": "Hospice For Children Inc",
+      "city": "Lutherville",
+      "state": "MD",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "2022-02-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 530519,
+      "income_amount": 114116,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F874095664_202412_990_2026011323836864.pdf",
+        "total_revenue": 206581,
+        "total_expenses": 0,
+        "total_assets_eoy": 416403,
+        "reported_program_spend": 0,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/874095664",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:48.417Z"
+    },
+    {
+      "ein": "980183325",
+      "name": "Hospital For Sick Children Foundation",
+      "city": "Canada",
+      "state": null,
+      "ntee_code": "P34Z",
+      "subsection_code": 3,
+      "ruling_date": "1998-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 4,
+      "foundation_code": 15,
+      "asset_amount": 1659486206,
+      "income_amount": 852651472,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F980183325_202403_990_2025042523391309.pdf",
+        "total_revenue": 270353945,
+        "total_expenses": 236328655,
+        "total_assets_eoy": 1529593804,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/980183325",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:44.001Z"
+    },
+    {
+      "ein": "43777501",
+      "name": "Housing And Assistive Technology Inc",
+      "city": "Miami",
+      "state": "FL",
+      "ntee_code": "P80",
+      "subsection_code": 3,
+      "ruling_date": "2004-08-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 440167,
+      "income_amount": 391911,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F043777501_202509_990_2026030623975967.pdf",
+        "total_revenue": 391911,
+        "total_expenses": 348713,
+        "total_assets_eoy": 440167,
+        "reported_program_spend": 387462,
+        "program_expense_ratio": 1
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/43777501",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:29:01.666Z"
+    },
+    {
       "ein": "844609095",
       "name": "Idaho Pediatric Cancer Coalition Inc",
       "city": "Twin Falls",
@@ -2396,6 +3527,39 @@
       "captured_at": "2026-12-17T13:50:56.404Z"
     },
     {
+      "ein": "371290943",
+      "name": "Illinois Assistive Technology Program",
+      "city": "Springfield",
+      "state": "IL",
+      "ntee_code": "T99Z",
+      "subsection_code": 3,
+      "ruling_date": "1992-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 26864595,
+      "income_amount": 15620709,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F371290943_202406_990_2025042523391524.pdf",
+        "total_revenue": 13679914,
+        "total_expenses": 13062648,
+        "total_assets_eoy": 25826166,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/371290943",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:54.670Z"
+    },
+    {
       "ein": "923677659",
       "name": "Independent Children And Adults With Autism Network Inc",
       "city": "Metairie",
@@ -2427,6 +3591,72 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T05:59:29.495Z"
+    },
+    {
+      "ein": "351892005",
+      "name": "Indiana Blind Childrens Foundation Inc",
+      "city": "Indianapolis",
+      "state": "IN",
+      "ntee_code": "P30Z",
+      "subsection_code": 3,
+      "ruling_date": "1993-12-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 1297413,
+      "income_amount": 1028018,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F351892005_202412_990_2026020923915600.pdf",
+        "total_revenue": 737754,
+        "total_expenses": 628298,
+        "total_assets_eoy": 1297413,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/351892005",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:27:48.828Z"
+    },
+    {
+      "ein": "863964686",
+      "name": "Indiana Deaf Children Foundation Inc",
+      "city": "Indianapolis",
+      "state": "IN",
+      "ntee_code": "T12",
+      "subsection_code": 3,
+      "ruling_date": "2021-10-01",
+      "classification_codes": "1250",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 279605,
+      "income_amount": 106859,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F863964686_202506_990_2026012223873815.pdf",
+        "total_revenue": 106859,
+        "total_expenses": 11809,
+        "total_assets_eoy": 279605,
+        "reported_program_spend": 28843,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/863964686",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:12.449Z"
     },
     {
       "ein": "271176390",
@@ -2526,6 +3756,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T05:59:25.803Z"
+    },
+    {
+      "ein": "656389220",
+      "name": "John Maxwell Biasco National Found For Children With Autism Tr",
+      "city": "Fleming Isle",
+      "state": "FL",
+      "ntee_code": "N20",
+      "subsection_code": 3,
+      "ruling_date": "2002-09-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 3,
+      "asset_amount": 629,
+      "income_amount": 3624,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F656389220_202412_990PF_2026062524388636.pdf",
+        "total_revenue": 3624,
+        "total_expenses": 3656,
+        "total_assets_eoy": 629,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/656389220",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:27:32.855Z"
     },
     {
       "ein": "270904207",
@@ -2693,6 +3956,39 @@
       "captured_at": "2026-12-18T05:59:19.457Z"
     },
     {
+      "ein": "942847991",
+      "name": "Lions Of California Nevada Wilderness Camp For Deaf Children",
+      "city": "Roseville",
+      "state": "CA",
+      "ntee_code": "N20Z",
+      "subsection_code": 3,
+      "ruling_date": "1984-08-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 31922,
+      "income_amount": 107148,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F942847991_202409_990EZ_2026050724168083.pdf",
+        "total_revenue": 122442,
+        "total_expenses": 124128,
+        "total_assets_eoy": 21984,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/942847991",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:27.554Z"
+    },
+    {
       "ein": "364431739",
       "name": "Little Heroes Pediatric Cancer Reseach Foundation",
       "city": "Chicago",
@@ -2757,6 +4053,72 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T05:58:47.248Z"
+    },
+    {
+      "ein": "721281065",
+      "name": "Louisiana Assistive Technology Access Network",
+      "city": "Baton Rouge",
+      "state": "LA",
+      "ntee_code": "P80",
+      "subsection_code": 3,
+      "ruling_date": "1995-02-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 2570591,
+      "income_amount": 754426,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F721281065_202409_990_2026012023849191.pdf",
+        "total_revenue": 702304,
+        "total_expenses": 717688,
+        "total_assets_eoy": 1977503,
+        "reported_program_spend": 19959,
+        "program_expense_ratio": 0.028
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/721281065",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:29:01.070Z"
+    },
+    {
+      "ein": "800177592",
+      "name": "Loving Home Hospice For Children Incorporated",
+      "city": "Simi Valley",
+      "state": "CA",
+      "ntee_code": "E99",
+      "subsection_code": 3,
+      "ruling_date": "2009-01-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 0,
+      "income_amount": 0,
+      "latest_filing": {
+        "tax_year": 2023,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F800177592_202312_990_2026020223882242.pdf",
+        "total_revenue": 114637,
+        "total_expenses": 92928,
+        "total_assets_eoy": 29152,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/800177592",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2023)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:49.994Z"
     },
     {
       "ein": "752428911",
@@ -3089,6 +4451,72 @@
       "captured_at": "2026-12-18T05:58:39.973Z"
     },
     {
+      "ein": "204388240",
+      "name": "Nevada Blind Childrens Foundation",
+      "city": "Henderson",
+      "state": "NV",
+      "ntee_code": "P86",
+      "subsection_code": 3,
+      "ruling_date": "2006-12-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 3438002,
+      "income_amount": 619333,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F204388240_202506_990_2026020923912164.pdf",
+        "total_revenue": 1622539,
+        "total_expenses": 1246098,
+        "total_assets_eoy": 3758047,
+        "reported_program_spend": 54518,
+        "program_expense_ratio": 0.044
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/204388240",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:27:37.744Z"
+    },
+    {
+      "ein": "20488042",
+      "name": "New Hampshire Assistive Technology Center",
+      "city": "Greenfield",
+      "state": "NH",
+      "ntee_code": "P11",
+      "subsection_code": 3,
+      "ruling_date": "1997-10-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 0,
+      "income_amount": 0,
+      "latest_filing": {
+        "tax_year": 2021,
+        "form_type": "1",
+        "pdf_url": null,
+        "total_revenue": 0,
+        "total_expenses": 0,
+        "total_assets_eoy": 1,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/20488042",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2021)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:29:03.885Z"
+    },
+    {
       "ein": "954570304",
       "name": "New Hope Uganda Ministries Inc",
       "city": "Belle Fourche",
@@ -3120,6 +4548,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-17T22:34:59.207Z"
+    },
+    {
+      "ein": "226029317",
+      "name": "New Jersey Camp For Blind Children Inc",
+      "city": "Leonia",
+      "state": "NJ",
+      "ntee_code": "O99",
+      "subsection_code": 3,
+      "ruling_date": "2019-06-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 498082,
+      "income_amount": 305615,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F226029317_202406_990_2025052323453471.pdf",
+        "total_revenue": 110658,
+        "total_expenses": 341203,
+        "total_assets_eoy": 572410,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/226029317",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:27:53.810Z"
     },
     {
       "ein": "270363331",
@@ -3188,6 +4649,39 @@
       "captured_at": "2026-12-18T05:59:19.913Z"
     },
     {
+      "ein": "911073353",
+      "name": "Northwest School For Hearing Impaired Children",
+      "city": "Shoreline",
+      "state": "WA",
+      "ntee_code": "B28Z",
+      "subsection_code": 3,
+      "ruling_date": "1979-10-01",
+      "classification_codes": "2000",
+      "deductibility_code": 1,
+      "foundation_code": 11,
+      "asset_amount": 15752433,
+      "income_amount": 5340839,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F911073353_202406_990_2025120923810121.pdf",
+        "total_revenue": 3976856,
+        "total_expenses": 4012895,
+        "total_assets_eoy": 14528767,
+        "reported_program_spend": 2488840,
+        "program_expense_ratio": 0.62
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/911073353",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:35.658Z"
+    },
+    {
       "ein": "832335370",
       "name": "Ohio Lions Pediatric Cancer Foundation",
       "city": "Columbus",
@@ -3219,6 +4713,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-17T13:50:57.147Z"
+    },
+    {
+      "ein": "731611118",
+      "name": "Oklahoma Assistive Technology Foundation",
+      "city": "Stillwater",
+      "state": "OK",
+      "ntee_code": "P80",
+      "subsection_code": 3,
+      "ruling_date": "2001-12-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 2041967,
+      "income_amount": 150076,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F731611118_202506_990_2026020223883068.pdf",
+        "total_revenue": 112226,
+        "total_expenses": 308058,
+        "total_assets_eoy": 2041967,
+        "reported_program_spend": 375,
+        "program_expense_ratio": 0.001
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/731611118",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:29:00.004Z"
     },
     {
       "ein": "272454494",
@@ -3318,6 +4845,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-17T13:51:11.621Z"
+    },
+    {
+      "ein": "311561247",
+      "name": "Pacific Foundation For Blind Children",
+      "city": "Vancouver",
+      "state": "WA",
+      "ntee_code": "B112",
+      "subsection_code": 3,
+      "ruling_date": "1997-11-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 2492379,
+      "income_amount": 431116,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F311561247_202412_990_2025073023607630.pdf",
+        "total_revenue": 106472,
+        "total_expenses": 132470,
+        "total_assets_eoy": 2342756,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/311561247",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:27:44.641Z"
     },
     {
       "ein": "521230183",
@@ -3452,6 +5012,39 @@
       "captured_at": "2026-12-18T05:59:07.238Z"
     },
     {
+      "ein": "216011032",
+      "name": "Parkhill Memorial Trust For Crippled Children The Blind And In",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1972-08-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 576255,
+      "income_amount": 297872,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F216011032_202412_990PF_2025091923730779.pdf",
+        "total_revenue": 35618,
+        "total_expenses": 54996,
+        "total_assets_eoy": 550387,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/216011032",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:06.230Z"
+    },
+    {
       "ein": "464807923",
       "name": "Pediatric Cancer Action Network",
       "city": "Lincoln",
@@ -3582,6 +5175,72 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-17T13:50:51.207Z"
+    },
+    {
+      "ein": "232953796",
+      "name": "Pennsylvania Assistive Technology Foundation",
+      "city": "King Of Prussia",
+      "state": "PA",
+      "ntee_code": "T70",
+      "subsection_code": 3,
+      "ruling_date": "1998-08-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 3441306,
+      "income_amount": 2458282,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F232953796_202406_990_2025042323382398.pdf",
+        "total_revenue": 1496538,
+        "total_expenses": 2054093,
+        "total_assets_eoy": 3200976,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/232953796",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:55.604Z"
+    },
+    {
+      "ein": "381471325",
+      "name": "Penrickton Center For Blind Children",
+      "city": "Taylor",
+      "state": "MI",
+      "ntee_code": "G41Z",
+      "subsection_code": 3,
+      "ruling_date": "1956-09-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 11,
+      "asset_amount": 16052175,
+      "income_amount": 3822151,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F381471325_202408_990_2025081423658239.pdf",
+        "total_revenue": 3199562,
+        "total_expenses": 2579118,
+        "total_assets_eoy": 15237303,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/381471325",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:27:38.198Z"
     },
     {
       "ein": "860422559",
@@ -4277,6 +5936,39 @@
       "captured_at": "2026-12-17T22:34:20.124Z"
     },
     {
+      "ein": "330103202",
+      "name": "See Center For The Advancement Of Deaf Children",
+      "city": "Redwood City",
+      "state": "CA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1985-08-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 0,
+      "income_amount": 42916,
+      "latest_filing": {
+        "tax_year": 2022,
+        "form_type": "0",
+        "pdf_url": null,
+        "total_revenue": 42916,
+        "total_expenses": 42916,
+        "total_assets_eoy": 0,
+        "reported_program_spend": 9975,
+        "program_expense_ratio": 0.232
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/330103202",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2022)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:22.872Z"
+    },
+    {
       "ein": "464345066",
       "name": "Sheridan Foster Parent Exchange",
       "city": "Sheridan",
@@ -4442,6 +6134,72 @@
       "captured_at": "2026-12-17T22:34:52.074Z"
     },
     {
+      "ein": "223473606",
+      "name": "Sound Start Babies Foundation For Deaf And Hard Of Hearing Children",
+      "city": "Mountain Lks",
+      "state": "NJ",
+      "ntee_code": "B82Z",
+      "subsection_code": 3,
+      "ruling_date": "1997-03-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 2265268,
+      "income_amount": 2216201,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F223473606_202408_990_2025122923830593.pdf",
+        "total_revenue": 1072175,
+        "total_expenses": 899978,
+        "total_assets_eoy": 758882,
+        "reported_program_spend": 461775,
+        "program_expense_ratio": 0.513
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/223473606",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:31.785Z"
+    },
+    {
+      "ein": "833072850",
+      "name": "Southeast Children Of Deaf Adults",
+      "city": "Chelsea",
+      "state": "AL",
+      "ntee_code": "E01",
+      "subsection_code": 3,
+      "ruling_date": "2019-11-01",
+      "classification_codes": "1230",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 1,
+      "income_amount": 10703,
+      "latest_filing": {
+        "tax_year": 2023,
+        "form_type": "2",
+        "pdf_url": null,
+        "total_revenue": 7764,
+        "total_expenses": 9488,
+        "total_assets_eoy": 4103,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/833072850",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2023)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:12.914Z"
+    },
+    {
       "ein": "861041733",
       "name": "Southwest Institute For Families And Children With Special Needs",
       "city": "Phoenix",
@@ -4506,6 +6264,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T05:59:02.187Z"
+    },
+    {
+      "ein": "741143132",
+      "name": "Sunshine Cottage School For Deaf Children",
+      "city": "San Antonio",
+      "state": "TX",
+      "ntee_code": "B280",
+      "subsection_code": 3,
+      "ruling_date": "1949-05-01",
+      "classification_codes": "2000",
+      "deductibility_code": 1,
+      "foundation_code": 11,
+      "asset_amount": 25388363,
+      "income_amount": 2559052,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F741143132_202405_990_2025050523419962.pdf",
+        "total_revenue": 12006733,
+        "total_expenses": 13548371,
+        "total_assets_eoy": 22126107,
+        "reported_program_spend": 1101406,
+        "program_expense_ratio": 0.081
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/741143132",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:19.041Z"
     },
     {
       "ein": "993647015",
@@ -4640,6 +6431,72 @@
       "captured_at": "2026-12-18T05:58:48.357Z"
     },
     {
+      "ein": "840893509",
+      "name": "The Delta Gamma Anchor Center For Blind Children",
+      "city": "Denver",
+      "state": "CO",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1983-03-01",
+      "classification_codes": "2000",
+      "deductibility_code": 1,
+      "foundation_code": 11,
+      "asset_amount": 17852527,
+      "income_amount": 4303241,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F840893509_202506_990_2026021923935430.pdf",
+        "total_revenue": 3000185,
+        "total_expenses": 2562836,
+        "total_assets_eoy": 17852527,
+        "reported_program_spend": 156093,
+        "program_expense_ratio": 0.061
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/840893509",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:04.068Z"
+    },
+    {
+      "ein": "731339954",
+      "name": "The Oklahoma Foundation For The Education Of Deaf Children And",
+      "city": "Sulphur",
+      "state": "OK",
+      "ntee_code": "B28",
+      "subsection_code": 3,
+      "ruling_date": "2024-06-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 200142,
+      "income_amount": 44839,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F731339954_202506_990EZ_2026061624341194.pdf",
+        "total_revenue": 37112,
+        "total_expenses": 172882,
+        "total_assets_eoy": 200142,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/731339954",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:31.304Z"
+    },
+    {
       "ein": "471955469",
       "name": "Thinkbig Pediatric Cancer Fund Inc",
       "city": "Bloomsburg",
@@ -4739,6 +6596,39 @@
       "captured_at": "2026-12-18T05:59:05.193Z"
     },
     {
+      "ein": "256720752",
+      "name": "Trustee Under Irrevocable Joint Variable Trust Sgreement Of Vera &",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "ntee_code": "T22",
+      "subsection_code": 3,
+      "ruling_date": "2001-03-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 1059118,
+      "income_amount": 1036388,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F256720752_202412_990PF_2025091123724101.pdf",
+        "total_revenue": 51976,
+        "total_expenses": 62297,
+        "total_assets_eoy": 921599,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/256720752",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:10.181Z"
+    },
+    {
       "ein": "43745649",
       "name": "Uganda Aids Orphan Children Foundation",
       "city": "Los Angeles",
@@ -4803,6 +6693,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-17T13:50:56.034Z"
+    },
+    {
+      "ein": "870518823",
+      "name": "Utah Assistive Technology Foundation",
+      "city": "Logan",
+      "state": "UT",
+      "ntee_code": "P99Z",
+      "subsection_code": 3,
+      "ruling_date": "1994-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 2539058,
+      "income_amount": 480787,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F870518823_202412_990_2025073023620104.pdf",
+        "total_revenue": 134343,
+        "total_expenses": 130050,
+        "total_assets_eoy": 2405929,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/870518823",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:56.678Z"
     },
     {
       "ein": "941294954",
@@ -4935,6 +6858,105 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-17T13:51:01.596Z"
+    },
+    {
+      "ein": "251095385",
+      "name": "Western Pennsylvania School For Blind Children",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "ntee_code": "B280",
+      "subsection_code": 3,
+      "ruling_date": "1926-03-01",
+      "classification_codes": "2000",
+      "deductibility_code": 1,
+      "foundation_code": 11,
+      "asset_amount": 90022115,
+      "income_amount": 43973898,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F251095385_202406_990_2025122923821985.pdf",
+        "total_revenue": 38250359,
+        "total_expenses": 36781382,
+        "total_assets_eoy": 83452676,
+        "reported_program_spend": 26888869,
+        "program_expense_ratio": 0.731
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/251095385",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:27:49.760Z"
+    },
+    {
+      "ein": "842311959",
+      "name": "Western Pennsylvania School For Blind Children Foundation",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "ntee_code": "B11",
+      "subsection_code": 3,
+      "ruling_date": "2020-04-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 21,
+      "asset_amount": 369350227,
+      "income_amount": 119015637,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F842311959_202406_990_2025051623435381.pdf",
+        "total_revenue": 10895855,
+        "total_expenses": 8016440,
+        "total_assets_eoy": 344136717,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/842311959",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:27:53.339Z"
+    },
+    {
+      "ein": "300585272",
+      "name": "Wheelchair Angels Inc",
+      "city": "Helena",
+      "state": "MT",
+      "ntee_code": "Q30",
+      "subsection_code": 3,
+      "ruling_date": "2011-09-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 36491,
+      "income_amount": 27838,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F300585272_202412_990EZ_2026060324223824.pdf",
+        "total_revenue": 27838,
+        "total_expenses": 18535,
+        "total_assets_eoy": 36491,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/300585272",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T13:28:37.885Z"
     },
     {
       "ein": "474894726",
