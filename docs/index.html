@@ -1546,7 +1546,12 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
         if (state.fullFeedLoaded) return;
         state.fullFeedLoaded = true;
         try {
-          const res = await fetch("./feed.json");
+          // Slim search index (docs/data/feed-search.json, built by
+          // scripts/build-search-index.js from the full feed): same envelope as
+          // feed.json minus content_html and with summaries truncated, so first
+          // search no longer pulls the full ~45MB shelf. Source of truth remains
+          // docs/feed.json.
+          const res = await fetch("./data/feed-search.json");
           if (!res.ok) return;
           const feed = await res.json();
           const items = Array.isArray(feed.items) ? feed.items : [];
