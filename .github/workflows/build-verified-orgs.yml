@@ -32,7 +32,7 @@ jobs:
       - name: Generate feeds
         run: node scripts/generate-feeds.js
       - name: Integrity gate (fail closed - no commit on data drift)
-        run: node scripts/verify-integrity.js
+        run: node scripts/gate-check.js
       - name: Commit registry and feeds
         run: |
           git config user.name "polytab-bot"

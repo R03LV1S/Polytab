@@ -22,6 +22,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Integrity gate (identity guard + verifier + 6 suites - fail closed)
+        run: node scripts/gate-check.js
       - name: Update Location Index from free GeoNames dumps
         run: node scripts/build-location-index.js
       - name: Commit location index

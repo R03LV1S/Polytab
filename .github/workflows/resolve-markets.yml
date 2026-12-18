@@ -22,6 +22,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Integrity gate (identity guard + verifier + 6 suites - fail closed)
+        run: node scripts/gate-check.js
       - name: Check market resolutions (3-tier oracle)
         run: node scripts/resolve-markets.js
       - name: Commit settled markets
