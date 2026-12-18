@@ -105,3 +105,112 @@ Owner/lead: PolyTab SME session. Mandate: "proceed with your recommendations/pla
 - [x] 4th cron race absorbed (escrow-watchdog baseline commit, zero conflicts, orgs untouched)
 - [x] SECURITY NOTE: plaintext CF token file remains on disk (.gemini/antigravity/) - owner may rotate to scoped token + protect file later
 - Gates: verifier PASS (0/0) throughout; 54/54 tests at last full run
+
+## Phase G — like-guard deploy + wire (2026-12-17, owner: 'proceed')
+- [x] polytab-like-guard DEPLOYED + verified: health OK; repeat like -> 429 rate_limited (4/5 fresh IDs blocked; 1 cross-PoP cache-consistency leak = documented best-effort limit); foreign origin -> 403 origin_not_allowed
+- [x] Wired as 5th deploy step in deploy-workers.yml (hard-fail, stateless); CI run 50095792226 GREEN incl. like-guard redeploy (all 5 polytab workers now auto-deploy)
+- [x] Site config POLYTAB_LIKE_GUARD set (index.html + project.html); Pages run GREEN; live-verified on polytab.store both pages
+- [x] Turnstile optional/unset (cooldown-only mode, works); fail-closed frontend logic unchanged
+- [x] Gates: guard 0 | verifier PASS | 54/54 tests | pushed 04f49b0, synced
+
+## Phase H — Turnstile rung (2026-12-17, owner: 'ok proceed')
+- [x] Widget created via Cloudflare API (managed; domains polytab.store/r03lv1s.github.io/localhost; sitekey 0x4AAAAAAG0lOO6tfipPc2eM public in pages)
+- [x] Secret set as worker TURNSTILE_SECRET_KEY via API (type=secret_text discriminator; value never echoed/committed/disk-persisted; rotation path documented)
+- [x] Worker progressive policy (c00b41c): soft verifies token when present; REQUIRE_TURNSTILE=1 strict (b79d80c): valid token required, 403 otherwise, 503 if strict w/o secret
+- [x] Site plumbing (c00b41c): on-demand managed-widget token (4.5s cap, never throws, interactive challenges surface bottom-right); CSP script-src/frame-src/connect-src += challenges.cloudflare.com on index+project
+- [x] Verified: soft (tokenless 200/garbage 403) -> strict (tokenless 403 missing_or_invalid/garbage 403 turnstile_rejected); secrets survive CI deploys; live pages serve sitekey+helper+CSP
+- [x] E2E: in-app browser proves render pipeline (test sitekey issues token); real sitekey withholds from automation BY DESIGN (anti-bot layer working); human one-click Like on polytab.store = final confirmation (owner, 10s)
+- [x] Rollback documented: REQUIRE_TURNSTILE=0 + push (one line)
+- [x] Gates: guard 0 | verifier PASS | 54/54 tests at each push; pushes c00b41c + b79d80c, CI runs green
+- [~] Observation (pre-existing, NOT touched): CSP blocks Cloudflare Insights beacon (static.cloudflareinsights.com) - benign
+
+## Phase I — UI Obsidian refresh (2026-12-17, owner: 'make it look nicer, professional, modern, sleek')
+- [x] Design-token layer on index/project/claim: layered radial-glow base #05070d, unified .hc-card surfaces (1px border shorthand + hover lift on articles), violet gradient CTAs/active-nav/pills, rose Like family, gradient progress bars, tabular-nums stats, refined scrollbars/selection/focus, glass header/topbar/footer, hero glow, larger h1
+- [x] Nav active-state -> classList toggle (fixes pre-existing visual-heavy class drop on tab switch); HC/lite/print modes + a11y hooks preserved (!important precedence)
+- [x] Zero data/copy/behavior changes; inline JS vm.Script syntax-validated (0 errors); gates green at each push
+- [x] Border-width follow-up (60cda89): className cleanup had dropped border-width utility; body .hc-card now uses full shorthand; live-served CSS verified (shorthand True, color-only False)
+- [x] Live-verified in browser: tab switching + active-class move, HC round-trip (black card bg + restore), 6 cards render, computed styles match tokens; screenshots captured (pre-border-fix deploy)
+- [x] Pushes: da62216 -> merge e491d08 (4 cron commits absorbed, UI untouched) -> 60cda89; synced 0/0; handoff item 7 records the refresh
+
+## Phase J — EGM integration (2026-12-18, owner: 'incorporate google/elephant-goldfish-model')
+- [x] Verified repo exists + read README/tree: EGM = agent spec-driven workflow plugin (Elephant drafts spec, fresh read-only Goldfish reviewers stress-test, owner approves); Apache-2.0; skills: egm/brainstorm/draft/review/review-loop/drift-report/bootstrap/lite/resolve
+- [x] Vendored methodology under docs/egm/ (integration README + goldfish checklist + 4 templates + reports/ + specs/); INV-QUOTA-01 adaptation: inline fresh-context reviewer passes or owner-spawned fresh sessions (no subagent spawning); owner approval gate unchanged
+- [x] First EGM runs: 2026-12-18_DRIFT_REPORT (8 findings; 5 stale-current doc claims fixed same commit: AGENTS.md gate list 4->6 suites, handoff 5/50->6/54 x2, worker count 7->8, org count 32,250->32,251 marker) + REVIEW_AGENT_HANDOFF (APPROVE-WITH-CHANGES applied; open owner-paced: plaintext CF token rotation, wrangler @3 pin, human Like-click E2E)
+- [x] Approval-gated spec draft: docs/egm/specs/workflow-gating-promote/design_draft.md (DRAFT, PENDING owner)
+- [x] Handoff item 8 added; AGENTS.md INV-VERIFY-01 list completed
+- [x] Gates: guard 0 | verifier PASS | 54/54 at push
+
+## Phase K — orchestration role (2026-12-18, owner: 'be my orchestrator for EGM ... I'm computer illiterate')
+- [x] Agent = EGM orchestrator + Polytab SME; owner approves via plain-English yes/no only
+- [x] docs/egm/OWNER_GUIDE.md written (plain-English loop, 3 owner jobs, glossary, invariant promises); handoff item 8 updated; gates: guard 0 | verifier PASS | 54/54 at push
+
+## Phase L — Cycle #1 IMPLEMENTATION (owner APPROVED 2026-12-18 via EGM loop; spec status flipped APPROVED)
+- [x] Phase 1: scripts/gate-check.js + gate-check.ps1 (identity guard -> verifier -> 6 suites, fail-fast, machine-readable GATE: PASS/FAIL); live PASS both platforms; fail-fast proven THROUGH gate-check (sabotaged suite -> exit 1 + 'GATE: FAIL step=test:campaign-schema', restored, PASS)
+- [x] iceman-policy grep: only false positives (donor surname 'Riceman' in verified public data) - no config references, data untouched
+- [x] Phase 2: all 10 data-writing workflows gated via gate-check.js (f245414); 3 prior verify-only workflows upgraded to full gate
+- [x] Phase 3: --confirm merkle race guard in ingest (start + pre-commit checks, fail closed) + orchestrator captures prefix at cycle start + orchestrator gate -> gate-check (09a2125); verified: stale prefix refuses <1s exit 1, real prefix ab8c2c3e... passes, dry-run exit 0 no writes, ps1 parse clean
+- [x] CI proof loop: dispatched gated run 50285722691 FAIL-CLOSED on identity-guard-on-CI composition error (G1/G3 impossible on fresh runners) -> fixed cb46783 (CI skips owner-machine guard) -> re-dispatch 50286769872 GREEN, GATE: PASS after all six suites (22/7/8/9/4/4)
+- [x] Spec flipped APPROVED + post-implementation note (section 9); handoff item 9; Cycle #1 CLOSED
+
+## Cycle: homepage-trust-strip — CLOSED MIS-SCOPED (2026-12-18, owner: 'clearly youre not at SME level')
+- [x] Diagnosis rejected: honest zeros are the integrity stance (INV-DATA-01), not a perception defect; decoration over zeros = reassurance theater, wrong priority vs substance
+- [x] index.html changes reverted pre-commit (nothing shipped); spec closed MIS-SCOPED with reason on file; brief + review kept as history
+- [x] Queue re-anchored substance-first: next cycle = first-real-journey hardening (claim -> unlock -> direct support -> on-chain receipt), owner picks go-ahead
+
+## Phase M — 'Proceed with all' cycles 1-3 (2026-12-18)
+- [x] Cycle 1: claim-journey audit -> CRITICAL keccak bug found+fixed (vendored js-sha3, KAT 6/6 on shipped code, CI deploy c1b71f72 green) + fail-closed conflict check + runbook + owner-account exclusion ruling
+- [x] Cycle 2: displayed-numbers audit PASS (markets 0-volume, chips live, worker JSONs honest, gas estimate labeled)
+- [x] Cycle 3: coverage measured (orgs 32,251/website 10.3%/loc 100%; feed overlay 13.7%/1.8%); gap-closing plan documented
+- [x] Reports: REVIEW_first-real-claim-journey, INTEGRITY_AUDIT_displayed-numbers, DATA_COVERAGE_REPORT; runbook docs/RUNBOOK-first-real-claim.md; handoff item 10
+- [x] Gates green at every commit; pushes 08b432e + this commit
+
+## Phase N — wire-endorsement-ledger cycle (2026-12-18, owner approved) 
+- [x] Defect verified: ENDORSEMENT_API empty on live site -> dead TikTok button, claims never unlock, cloud endorsements never load 
+- [x] Config wired (both pages) + dual-source tooltip honesty fix (grep-then-exact, review finding 1) 
+- [x] Live-verified post-Pages: config + tooltips on both pages; CORS preflight 204 + ACAO https://polytab.store; endpoints honest-empty 
+- [x] Spec APPROVED + review report on file; handoff item 11; push bff2f19; gates green
+
+## Phase O — slim search index cycle (2026-12-18, owner approved)
+- [x] scripts/build-search-index.js (slim envelope, truncated summaries, lat/lng passthrough null)
+- [x] Deploy-time artifact wiring in pages.yml (gitignored; no git-history bloat - caught my own wiring flaw before commit)
+- [x] index.html fetch swap; empty-summary defect fixed as side effect
+- [x] pages.yml offline tests: stale 4-suite list -> gate-check.js (6 suites)
+- [x] Measured -32.4% disk (47.3->32.0MB); live 200 + fetch URL verified; browser smoke pending (backend down)
+- [x] Follow-up recorded: project.html full-feed fetch per page view (handoff item 12)
+- [x] Push 59a6d17 + docs commit
+
+## Phase P — project.html chunk cycle (2026-12-18, owner: 'proceed')
+- [x] scripts/build-feed-chunks.js: deploy-time (gitignored) map 356KB + 128 chunks ~296KB disk each
+- [x] project.html: map + single-chunk lookup (~75-150KB wire vs ~2.2MB), full-feed fallback preserved; chunk-name bug caught pre-commit (map stores count, not names)
+- [x] Range-read design rejected with evidence: CDN 206 totals report ~2.2MB compressed -> client offsets would mis-slice
+- [x] CORRECTION recorded in handoff: prior '45MB per view' was disk; wire was ~2.16MB compressed
+- [x] Live-verified: map 200 (32,749 ids/128 chunks), chunk 200, sample lookup found, project.html references map; Pages green on 12b5d85
+- [x] gates green at push; pages.yml builds chunks deploy-time
+
+## Phase Q — worker surface audit (2026-12-18, SME cycle on 'Proceed')
+- [x] 7 workers on account: 2 alive (ledger, like-guard - consumed by both pages), 3 dead (event-radar, org-discovery, market-oracle: zero consumers, wildcard CORS, 2 of 3 no auth), 3 owner's own (untouched)
+- [x] Report: docs/egm/reports/2026-12-18_WORKER_SURFACE_AUDIT.md + decommission procedure awaiting owner approval
+- [x] SSOT search: NO PolyTab SSOT doc exists (grep false-positives only); Monolith_Conscious_Ontology_SSOT on Desktop is a DIFFERENT project (generator monolith-consolidator/2.1.0, v2.x living specs) - cross-project ingestion refused; PolyTab-native SSOT manifest offered as optional cycle
+- [x] Subagent note: INV-QUOTA-01 bans subagent spawning in this repo; inline execution continues unless owner explicitly lifts
+
+## Phase R — dead-worker decommission (2026-12-18, owner-approved)
+- [x] Workflow steps removed (2e28a1f) + pushed; CI deploy green (50329583992)
+- [x] Account deletes x3 (event-radar, org-discovery, market-oracle) - verified: account listing = like-guard + endorsement-ledger + owner's 3
+- [x] Live health probes pass on both survivors; ledger stats real (endorsements_total=1)
+- [x] Handoff item 13; repo source retained as history; rollback documented
+
+## Phase S — Polytab-native SSOT manifest (2026-12-18, owner approved)
+- [x] build-ssot-manifest.js: 7 canonical docs (governance, operational-register, product-overview, product-rules, process-ssot, owner-guide, runbook); stable merkle (generated_at excluded); data layer excluded by design (S4 owns it)
+- [x] verify-integrity.js gains S11 (fail-closed; canonical-doc drift blocks Pages deploys); gate-check enforces it
+- [x] Sabotage drill: planted change -> S11 FAIL (named file) -> revert -> PASS; merkle verified stable across rebuilds
+- [x] CI self-caught my own bug: CRLF working copy vs LF CI checkout - builder+verifier now normalize line endings (CRLF->LF); Pages green on 20c7ea3
+- [x] Committed 20c7ea3; live Pages green; handoff item 14
+
+## Phase T — working-tree drift resolution (2026-12-18, resume-from-ledger)
+- [x] Root cause: orchestrator -Once ingested 75 orgs / updated 365 / purged 10 but gate-check failed closed -> uncommitted drift; 3 issues found + resolved
+- [x] ISO withhold gate added to ingest-global-verified-orgs.js (IATI path let deprecated AN through): invalid ISO-3166-1 withheld at canonicalization, mirrors commonwealth ingest + verify-integrity S5; node --check clean
+- [x] docs/data/orgs/AN/ safe-moved -> X:\scratch\polytab_an_iso_recreation_20261218_131005 (README + restore.ps1 + MANIFEST; NIMD IATI-AN dup already under NL; never deleted per INV-CODE-SOP-01)
+- [x] manifest+index resync via shard-store, AN excluded: 32,315 orgs / 278 shards, merkle f016bac3; 278 non-AN shards byte-identical pre/post (no churn)
+- [x] SSOT manifest rebuilt (AGENT_HANDOFF.md drift cleared, S11 green); feed.json re-publish stamp only (updated_at per promote's own convention; items byte-identical; S8 cleared). Full promote (6,141 orgs) deliberately NOT run - feed.json is a curated subset, not a 1:1 org mirror
+- [x] Inline adversarial review per INV-QUOTA-01 (subagent spawning banned in this repo; fresh-context inline pass instead of the adversarial-reviewer subagent): no race/N+1/edge-case defects; ISO gate backed by pattern-parity + verifier S5 + integrity.test.js; audit-log merkle 20cffed3 is the ingest-cycle record vs current manifest f016bac3 post-quarantine (expected, documented)
+- [x] Gates: identity guard PASS (R03LV1S) | verify-integrity PASS (0/0) | gate-check PASS (6 suites); committed 82e93fe (47 files, +3,067/-1,350)
