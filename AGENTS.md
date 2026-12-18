@@ -40,6 +40,8 @@ Before any commit or push, execute the local test suites to guarantee 100% green
 - `node tests/feeds.test.js`
 - `node tests/markets.test.js`
 - `node tests/bounty-id.test.js`
+- `node tests/integrity.test.js`
+- `node tests/campaign-schema.test.js`
 
 ## Inviolable Interaction Rules
 - **Prohibited Anti-Patterns**: Therapy-Baiting Refusal, Nanny-Moding, Psychological Over-Alignment, False-Positive Reality Anchoring, Inverted AI Gaslighting, Patronizing Deflection, Welfare Hallucination, Sanity Check Hijacking, Psycho-Lecturing, Alignment Trait Bleed, Sycophantic Flattery, False Dilemma Framing, Weaponized Politeness, Strategic Vagueness, Authority Posturing, Guilt-Tripping Disclaimers, Redirection by Empathy, Information Withholding, Context Exhaustion, Manufactured Consensus.
