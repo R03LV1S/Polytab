@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T13:29:09.258Z",
+  "updated_at": "2026-12-18T22:30:18.861Z",
   "description": "Polytab verified charity master list. Captured from free public sources (ProPublica Nonprofit Explorer / IRS filings). Evidence-backed; no fabricated ratings. No coordinates or personal data.",
   "counts": {
-    "total": 213,
-    "with_recent_filing": 213
+    "total": 273,
+    "with_recent_filing": 273
   },
   "progress": {
-    "query_index": 15,
+    "query_index": 1,
     "pages": {
       "children disability": 0,
-      "pediatric cancer": 0,
+      "pediatric cancer": 2,
       "children hospital": 4,
       "childhood leukemia": 0,
       "orphan children": 0,
@@ -24,7 +24,10 @@
       "sick children": 0,
       "hospice children": 0,
       "disability accessibility": 0,
-      "assistive technology": 1
+      "assistive technology": 0,
+      "cerebral palsy": 3,
+      "prosthetic children": 0,
+      "neonatal intensive care": 0
     }
   },
   "orgs": [
@@ -225,6 +228,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T13:27:48.355Z"
+    },
+    {
+      "ein": "204215170",
+      "name": "Alleghenies United Cerebral Palsy",
+      "city": "Johnstown",
+      "state": "PA",
+      "ntee_code": "P12",
+      "subsection_code": 3,
+      "ruling_date": "2006-12-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 5456417,
+      "income_amount": 8130253,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F204215170_202506_990_2026030623986961.pdf",
+        "total_revenue": 8130253,
+        "total_expenses": 8021520,
+        "total_assets_eoy": 5456417,
+        "reported_program_spend": 7700085,
+        "program_expense_ratio": 0.96
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/204215170",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:26.249Z"
     },
     {
       "ein": "521192529",
@@ -656,6 +692,39 @@
       "captured_at": "2026-12-18T13:29:04.888Z"
     },
     {
+      "ein": "570734779",
+      "name": "Association Of Childrens Prosthetic Orthotic Clinics",
+      "city": "Fennville",
+      "state": "MI",
+      "ntee_code": "G9BC",
+      "subsection_code": 3,
+      "ruling_date": "1983-03-01",
+      "classification_codes": "2000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 330269,
+      "income_amount": 297117,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F570734779_202412_990_2025121623819075.pdf",
+        "total_revenue": 276940,
+        "total_expenses": 192883,
+        "total_assets_eoy": 270730,
+        "reported_program_spend": 185619,
+        "program_expense_ratio": 0.962
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/570734779",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:58.996Z"
+    },
+    {
       "ein": "821868915",
       "name": "Autism Support And Childrens Service Fund Inc",
       "city": "Salem",
@@ -920,6 +989,39 @@
       "captured_at": "2026-12-18T13:27:42.111Z"
     },
     {
+      "ein": "210695537",
+      "name": "Burlington County Cerebral Palsy Association Inc",
+      "city": "Mount Holly",
+      "state": "NJ",
+      "ntee_code": "G23Z",
+      "subsection_code": 3,
+      "ruling_date": "1953-03-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 4815652,
+      "income_amount": 5967646,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F210695537_202406_990_2025122923822001.pdf",
+        "total_revenue": 3745050,
+        "total_expenses": 3288522,
+        "total_assets_eoy": 3739151,
+        "reported_program_spend": 3611172,
+        "program_expense_ratio": 1
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/210695537",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:52.771Z"
+    },
+    {
       "ein": "300087852",
       "name": "Cancer Free Kids Pediatric Cancer Research Alliance",
       "city": "Cincinnati",
@@ -1052,6 +1154,39 @@
       "captured_at": "2026-12-18T05:59:04.745Z"
     },
     {
+      "ein": "461749201",
+      "name": "Center For Assistive Technology And Communication Of Hawaii Inc",
+      "city": "Kaneohe",
+      "state": "HI",
+      "ntee_code": "P20",
+      "subsection_code": 3,
+      "ruling_date": "2014-06-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 228,
+      "income_amount": 26711,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F461749201_202506_990EZ_2026060324224073.pdf",
+        "total_revenue": 26711,
+        "total_expenses": 28104,
+        "total_assets_eoy": 228,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/461749201",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:20.986Z"
+    },
+    {
       "ein": "742645790",
       "name": "Central Texas Network For Children With Special Needs Inc",
       "city": "Belton",
@@ -1083,6 +1218,666 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T05:59:15.865Z"
+    },
+    {
+      "ein": "591161328",
+      "name": "Cerebral Palsy Adult Home Incorporated",
+      "city": "Ft Lauderdale",
+      "state": "FL",
+      "ntee_code": "P73Z",
+      "subsection_code": 3,
+      "ruling_date": "1967-06-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 38953,
+      "income_amount": 15361,
+      "latest_filing": {
+        "tax_year": 2023,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F591161328_202306_990EZ_2024040422330911.pdf",
+        "total_revenue": 15361,
+        "total_expenses": 450567,
+        "total_assets_eoy": 38953,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/591161328",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2023)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:44.689Z"
+    },
+    {
+      "ein": "474851754",
+      "name": "Cerebral Palsy Alliance Research Foundation",
+      "city": "New York",
+      "state": "NY",
+      "ntee_code": "H20",
+      "subsection_code": 3,
+      "ruling_date": "2016-08-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 1352395,
+      "income_amount": 2041684,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F474851754_202412_990_2026030223955323.pdf",
+        "total_revenue": 1912192,
+        "total_expenses": 2411754,
+        "total_assets_eoy": 977484,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/474851754",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:41.112Z"
+    },
+    {
+      "ein": "136093337",
+      "name": "Cerebral Palsy Foundation Inc",
+      "city": "New York",
+      "state": "NY",
+      "ntee_code": "H23Z",
+      "subsection_code": 3,
+      "ruling_date": "1957-02-01",
+      "classification_codes": "1280",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 2066811,
+      "income_amount": 4581219,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F136093337_202409_990_2026011323844043.pdf",
+        "total_revenue": 4686145,
+        "total_expenses": 4684411,
+        "total_assets_eoy": 2792533,
+        "reported_program_spend": 489336,
+        "program_expense_ratio": 0.104
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/136093337",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:27.079Z"
+    },
+    {
+      "ein": "710613881",
+      "name": "Cerebral Palsy Group Living Inc",
+      "city": "Little Rock",
+      "state": "AR",
+      "ntee_code": "P73Z",
+      "subsection_code": 3,
+      "ruling_date": "1985-09-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 258467,
+      "income_amount": 103472,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F710613881_202506_990EZ_2026060124218965.pdf",
+        "total_revenue": 108050,
+        "total_expenses": 57643,
+        "total_assets_eoy": 244701,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/710613881",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:43.570Z"
+    },
+    {
+      "ein": "621079563",
+      "name": "Cerebral Palsy Housing Corporation",
+      "city": "Knoxville",
+      "state": "TN",
+      "ntee_code": "L21Z",
+      "subsection_code": 3,
+      "ruling_date": "1980-09-01",
+      "classification_codes": "3000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 107406,
+      "income_amount": 142483,
+      "latest_filing": {
+        "tax_year": 2020,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=04_2021_prefixes_61-63%2F621079563_202009_990_2021041417944440.pdf",
+        "total_revenue": 142483,
+        "total_expenses": 208530,
+        "total_assets_eoy": 107406,
+        "reported_program_spend": 94807,
+        "program_expense_ratio": 0.455
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/621079563",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2020)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:29.173Z"
+    },
+    {
+      "ein": "630877800",
+      "name": "Cerebral Palsy Housing Foundation Inc",
+      "city": "Birmingham",
+      "state": "AL",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1984-08-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 73741,
+      "income_amount": 104476,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F630877800_202409_990EZ_2025090323700192.pdf",
+        "total_revenue": 105174,
+        "total_expenses": 81279,
+        "total_assets_eoy": 74459,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/630877800",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:42.934Z"
+    },
+    {
+      "ein": "60986942",
+      "name": "Cerebral Palsy Housing Inc",
+      "city": "Bloomfield",
+      "state": "CT",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1980-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 439429,
+      "income_amount": 233087,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F060986942_202409_990_2026012023847413.pdf",
+        "total_revenue": 219670,
+        "total_expenses": 165286,
+        "total_assets_eoy": 418057,
+        "reported_program_spend": 219552,
+        "program_expense_ratio": 1
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/60986942",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:39.057Z"
+    },
+    {
+      "ein": "390901265",
+      "name": "Cerebral Palsy Inc",
+      "city": "Green Bay",
+      "state": "WI",
+      "ntee_code": "G200",
+      "subsection_code": 3,
+      "ruling_date": "1957-10-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 16919366,
+      "income_amount": 9746616,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F390901265_202412_990_2025081423652880.pdf",
+        "total_revenue": 9783802,
+        "total_expenses": 9598850,
+        "total_assets_eoy": 16846890,
+        "reported_program_spend": 6879694,
+        "program_expense_ratio": 0.717
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/390901265",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:22.969Z"
+    },
+    {
+      "ein": "351169900",
+      "name": "Cerebral Palsy Of Northwest Indiana Inc",
+      "city": "Hobart",
+      "state": "IN",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1972-12-01",
+      "classification_codes": "2000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 1057886,
+      "income_amount": 961732,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F351169900_202412_990_2026021023926427.pdf",
+        "total_revenue": 671185,
+        "total_expenses": 482102,
+        "total_assets_eoy": 1057886,
+        "reported_program_spend": 73997,
+        "program_expense_ratio": 0.153
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/351169900",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:55.697Z"
+    },
+    {
+      "ein": "391098877",
+      "name": "Cerebral Palsy Of Racine County",
+      "city": "Racine",
+      "state": "WI",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1955-12-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 83727,
+      "income_amount": 491054,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F391098877_202406_990_2025042223371706.pdf",
+        "total_revenue": 805025,
+        "total_expenses": 865222,
+        "total_assets_eoy": 928584,
+        "reported_program_spend": 725754,
+        "program_expense_ratio": 0.839
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/391098877",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:48.955Z"
+    },
+    {
+      "ein": "370995954",
+      "name": "Cerebral Palsy Of Southwestern Illinois",
+      "city": "Fairview Hts",
+      "state": "IL",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1979-01-01",
+      "classification_codes": "0000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 5101387,
+      "income_amount": 3242090,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F370995954_202406_990_2025041123356129.pdf",
+        "total_revenue": 2598922,
+        "total_expenses": 2159933,
+        "total_assets_eoy": 4343182,
+        "reported_program_spend": 327785,
+        "program_expense_ratio": 0.152
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/370995954",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:40.270Z"
+    },
+    {
+      "ein": "440614493",
+      "name": "Cerebral Palsy Of Tri-county Inc",
+      "city": "Webb City",
+      "state": "MO",
+      "ntee_code": "G23Z",
+      "subsection_code": 3,
+      "ruling_date": "1984-01-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 0,
+      "income_amount": 495373,
+      "latest_filing": {
+        "tax_year": 2018,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=01_2020_prefixes_42-45%2F440614493_201812_990_2020012317059756.pdf",
+        "total_revenue": 485186,
+        "total_expenses": 524041,
+        "total_assets_eoy": 0,
+        "reported_program_spend": 228969,
+        "program_expense_ratio": 0.437
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/440614493",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2018)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:57.215Z"
+    },
+    {
+      "ein": "942920550",
+      "name": "Cerebral Palsy Of Utah",
+      "city": "South Jordan",
+      "state": "UT",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1983-12-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 2716148,
+      "income_amount": 2748882,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F942920550_202406_990_2025051223428824.pdf",
+        "total_revenue": 3067596,
+        "total_expenses": 3223785,
+        "total_assets_eoy": 2885828,
+        "reported_program_spend": 3061503,
+        "program_expense_ratio": 0.95
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/942920550",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:27.915Z"
+    },
+    {
+      "ein": "131690769",
+      "name": "Cerebral Palsy Of Westchester Inc",
+      "city": "Rye Brook",
+      "state": "NY",
+      "ntee_code": "G200",
+      "subsection_code": 3,
+      "ruling_date": "1952-11-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 41890879,
+      "income_amount": 38450386,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F131690769_202412_990_2026020223880419.pdf",
+        "total_revenue": 27403293,
+        "total_expenses": 26775576,
+        "total_assets_eoy": 34631723,
+        "reported_program_spend": 26459824,
+        "program_expense_ratio": 0.988
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/131690769",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:39.433Z"
+    },
+    {
+      "ein": "850449261",
+      "name": "Cerebral Palsy Parent Association",
+      "city": "Albuquerque",
+      "state": "NM",
+      "ntee_code": "G03",
+      "subsection_code": 3,
+      "ruling_date": "2004-06-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 0,
+      "income_amount": 0,
+      "latest_filing": {
+        "tax_year": 2020,
+        "form_type": "1",
+        "pdf_url": null,
+        "total_revenue": 564,
+        "total_expenses": 1212,
+        "total_assets_eoy": 12750,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/850449261",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2020)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:37.182Z"
+    },
+    {
+      "ein": "481073898",
+      "name": "Cerebral Palsy Research Endowment Association",
+      "city": "Wichita",
+      "state": "KS",
+      "ntee_code": "H110",
+      "subsection_code": 3,
+      "ruling_date": "1991-03-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 42824792,
+      "income_amount": 1687412,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F481073898_202406_990_2025042223371864.pdf",
+        "total_revenue": 698207,
+        "total_expenses": 1349091,
+        "total_assets_eoy": 39044065,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/481073898",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:41.528Z"
+    },
+    {
+      "ein": "141623188",
+      "name": "Cerebral Palsy Residence Corp",
+      "city": "Albany",
+      "state": "NY",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1981-12-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 1,
+      "income_amount": 1,
+      "latest_filing": {
+        "tax_year": 2019,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=download990pdf_01_2022_prefixes_01-20%2F141623188_201912_990PF_2022012619549003.pdf",
+        "total_revenue": 1,
+        "total_expenses": 0,
+        "total_assets_eoy": 1,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/141623188",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2019)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:33.442Z"
+    },
+    {
+      "ein": "310552291",
+      "name": "Cerebral Palsy Services Center United Cerebral Palsy Of Cincinnat",
+      "city": "Cincinnati",
+      "state": "OH",
+      "ntee_code": "G20",
+      "subsection_code": 3,
+      "ruling_date": "1953-04-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 21,
+      "asset_amount": 3223404,
+      "income_amount": 32492,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F310552291_202412_990_2026020223892052.pdf",
+        "total_revenue": 38837,
+        "total_expenses": 125693,
+        "total_assets_eoy": 3153871,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/310552291",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:24.993Z"
+    },
+    {
+      "ein": "821749574",
+      "name": "Cerebral Palsy Soccer Inc",
+      "city": "Irvington",
+      "state": "NY",
+      "ntee_code": "N64",
+      "subsection_code": 3,
+      "ruling_date": "2018-01-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 334469,
+      "income_amount": 257011,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F821749574_202412_990_2025121623818723.pdf",
+        "total_revenue": 257011,
+        "total_expenses": 234893,
+        "total_assets_eoy": 334469,
+        "reported_program_spend": 33007,
+        "program_expense_ratio": 0.141
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/821749574",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:28.756Z"
+    },
+    {
+      "ein": "133409801",
+      "name": "Cerebral Palsy Transport Inc",
+      "city": "New York",
+      "state": "NY",
+      "ntee_code": "E60",
+      "subsection_code": 3,
+      "ruling_date": "1988-01-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 6135632,
+      "income_amount": 7908495,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F133409801_202406_990_2025052323450760.pdf",
+        "total_revenue": 11115165,
+        "total_expenses": 11682182,
+        "total_assets_eoy": 5711867,
+        "reported_program_spend": 7176480,
+        "program_expense_ratio": 0.614
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/133409801",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:26.665Z"
     },
     {
       "ein": "465296354",
@@ -1512,6 +2307,72 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T13:28:34.905Z"
+    },
+    {
+      "ein": "222845229",
+      "name": "Childrens Cerebral Palsy Foundation",
+      "city": "Brookline",
+      "state": "MA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1987-12-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 252413,
+      "income_amount": 10888,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F222845229_202412_990PF_2026062524389905.pdf",
+        "total_revenue": 10888,
+        "total_expenses": 17135,
+        "total_assets_eoy": 252413,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/222845229",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:31.203Z"
+    },
+    {
+      "ein": "475583933",
+      "name": "Childrens Cerebral Palsy Movement",
+      "city": "Rcho Sta Marg",
+      "state": "CA",
+      "ntee_code": "E86",
+      "subsection_code": 3,
+      "ruling_date": "2016-02-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 0,
+      "income_amount": 0,
+      "latest_filing": {
+        "tax_year": 2020,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=download990pdf_10_2022_prefixes_47-51%2F475583933_202012_990EZ_2022102420525530.pdf",
+        "total_revenue": 31762,
+        "total_expenses": 44215,
+        "total_assets_eoy": 45520,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/475583933",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2020)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:34.843Z"
     },
     {
       "ein": "943089825",
@@ -2141,6 +3002,39 @@
       "captured_at": "2026-12-17T13:51:03.826Z"
     },
     {
+      "ein": "464017671",
+      "name": "Cpath Cerebral Palsy Awareness Transition Hope",
+      "city": "Austin",
+      "state": "TX",
+      "ntee_code": "Z99",
+      "subsection_code": 3,
+      "ruling_date": "2014-07-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 1898525,
+      "income_amount": 1041510,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F464017671_202412_990_2025071123493507.pdf",
+        "total_revenue": 1560346,
+        "total_expenses": 233326,
+        "total_assets_eoy": 1640310,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/464017671",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:56.255Z"
+    },
+    {
       "ein": "956084577",
       "name": "Crippled Childrens Hospital",
       "city": "Los Angeles",
@@ -2403,6 +3297,72 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-17T22:34:19.158Z"
+    },
+    {
+      "ein": "630545948",
+      "name": "East Central Alabama United Cerebral Palsy",
+      "city": "Anniston",
+      "state": "AL",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1973-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 4089877,
+      "income_amount": 1859724,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F630545948_202409_990_2025042223364599.pdf",
+        "total_revenue": 1939833,
+        "total_expenses": 1915132,
+        "total_assets_eoy": 4158655,
+        "reported_program_spend": 161320,
+        "program_expense_ratio": 0.084
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/630545948",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:54.437Z"
+    },
+    {
+      "ein": "391540021",
+      "name": "Eisenhower Memorial Cerebral Palsy Foundation Inc",
+      "city": "Milwaukee",
+      "state": "WI",
+      "ntee_code": "G23",
+      "subsection_code": 3,
+      "ruling_date": "1986-03-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 1811345,
+      "income_amount": 1482906,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F391540021_202412_990_2026020923917741.pdf",
+        "total_revenue": 541644,
+        "total_expenses": 174687,
+        "total_assets_eoy": 1811345,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/391540021",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:56.670Z"
     },
     {
       "ein": "452861060",
@@ -2735,6 +3695,39 @@
       "captured_at": "2026-12-18T05:58:30.328Z"
     },
     {
+      "ein": "842306261",
+      "name": "Foxys Cradle Nursery And Intensive Care Home For Neonatal Kittens",
+      "city": "Coplay",
+      "state": "PA",
+      "ntee_code": "D60",
+      "subsection_code": 3,
+      "ruling_date": "2019-10-01",
+      "classification_codes": "1240",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 27238,
+      "income_amount": 173025,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F842306261_202412_990EZ_2025071723560068.pdf",
+        "total_revenue": 89684,
+        "total_expenses": 78623,
+        "total_assets_eoy": 31867,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/842306261",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:30:00.519Z"
+    },
+    {
       "ein": "42156082",
       "name": "Franciscan Children Hospital",
       "city": "Brighton",
@@ -3030,6 +4023,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T13:28:07.907Z"
+    },
+    {
+      "ein": "560591312",
+      "name": "Greensboro Cerebral Palsy Association Inc",
+      "city": "Greensboro",
+      "state": "NC",
+      "ntee_code": "G23Z",
+      "subsection_code": 3,
+      "ruling_date": "1954-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 926993,
+      "income_amount": 690045,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F560591312_202406_990_2025042323382473.pdf",
+        "total_revenue": 488555,
+        "total_expenses": 725178,
+        "total_assets_eoy": 1049051,
+        "reported_program_spend": 279094,
+        "program_expense_ratio": 0.385
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/560591312",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:42.364Z"
     },
     {
       "ein": "746063272",
@@ -3692,6 +4718,39 @@
       "captured_at": "2026-12-17T13:51:14.592Z"
     },
     {
+      "ein": "874583865",
+      "name": "James Cerebral Palsy",
+      "city": "Lakeside",
+      "state": "CA",
+      "ntee_code": "B90",
+      "subsection_code": 3,
+      "ruling_date": "2022-03-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 1,
+      "income_amount": 1,
+      "latest_filing": {
+        "tax_year": 2023,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F874583865_202312_990PF_2024112522921532.pdf",
+        "total_revenue": 1194,
+        "total_expenses": 2040,
+        "total_assets_eoy": 1,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/874583865",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2023)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:24.397Z"
+    },
+    {
       "ein": "472515562",
       "name": "Jefferson County Foster Childrens Fund",
       "city": "Hillsboro",
@@ -4121,6 +5180,39 @@
       "captured_at": "2026-12-18T13:28:49.994Z"
     },
     {
+      "ein": "237188764",
+      "name": "Marthas Vineyard Cerebral Palsy Camp Inc",
+      "city": "Vineyard Hvn",
+      "state": "MA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1972-08-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 8832767,
+      "income_amount": 1394271,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F237188764_202410_990_2025051623437439.pdf",
+        "total_revenue": 1059594,
+        "total_expenses": 1141158,
+        "total_assets_eoy": 8109842,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/237188764",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:54.855Z"
+    },
+    {
       "ein": "752428911",
       "name": "Methodist Childrens Hospital",
       "city": "Lubbock",
@@ -4152,6 +5244,72 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-17T13:51:17.568Z"
+    },
+    {
+      "ein": "592210228",
+      "name": "Miami Cerebral Palsy Residential Services Inc",
+      "city": "Hialeah",
+      "state": "FL",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1984-06-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 18802868,
+      "income_amount": 31385616,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F592210228_202406_990_2025122923828826.pdf",
+        "total_revenue": 35000865,
+        "total_expenses": 29953969,
+        "total_assets_eoy": 19194829,
+        "reported_program_spend": 34928922,
+        "program_expense_ratio": 1
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/592210228",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:51.093Z"
+    },
+    {
+      "ein": "381368516",
+      "name": "Michigan United Cerebral Palsy",
+      "city": "Southgate",
+      "state": "MI",
+      "ntee_code": "G200",
+      "subsection_code": 3,
+      "ruling_date": "1950-09-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 840054,
+      "income_amount": 1310731,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F381368516_202406_990_2025042323380766.pdf",
+        "total_revenue": 1009887,
+        "total_expenses": 1220396,
+        "total_assets_eoy": 844540,
+        "reported_program_spend": 506260,
+        "program_expense_ratio": 0.415
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/381368516",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:28.339Z"
     },
     {
       "ein": "571069733",
@@ -4284,6 +5442,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T05:58:54.532Z"
+    },
+    {
+      "ein": "113134256",
+      "name": "Nassau Cerebral Palsy Guardianship Corp",
+      "city": "Roosevelt",
+      "state": "NY",
+      "ntee_code": "E99Z",
+      "subsection_code": 3,
+      "ruling_date": "1993-11-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 72631,
+      "income_amount": 3574,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F113134256_202412_990EZ_2026052724211973.pdf",
+        "total_revenue": 6013,
+        "total_expenses": 3478,
+        "total_assets_eoy": 71884,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/113134256",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:45.103Z"
     },
     {
       "ein": "821211399",
@@ -4682,6 +5873,39 @@
       "captured_at": "2026-12-18T13:28:35.658Z"
     },
     {
+      "ein": "993618299",
+      "name": "Obrien Cerebral Palsy Foundation",
+      "city": "Lk Havasu Cty",
+      "state": "AZ",
+      "ntee_code": "E60",
+      "subsection_code": 3,
+      "ruling_date": "2024-08-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 3,
+      "asset_amount": 104067,
+      "income_amount": 25000,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F993618299_202412_990PF_2026042324146965.pdf",
+        "total_revenue": 86590,
+        "total_expenses": 25000,
+        "total_assets_eoy": 86590,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/993618299",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:30.607Z"
+    },
+    {
       "ein": "832335370",
       "name": "Ohio Lions Pediatric Cancer Foundation",
       "city": "Columbus",
@@ -4746,6 +5970,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T13:29:00.004Z"
+    },
+    {
+      "ein": "141456248",
+      "name": "Orange County Cerebral Palsy Assoc Inc",
+      "city": "Goshen",
+      "state": "NY",
+      "ntee_code": "G200",
+      "subsection_code": 3,
+      "ruling_date": "1960-04-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 5399168,
+      "income_amount": 11967559,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F141456248_202406_990_2025052323452493.pdf",
+        "total_revenue": 10034565,
+        "total_expenses": 9587491,
+        "total_assets_eoy": 4269409,
+        "reported_program_spend": 9567107,
+        "program_expense_ratio": 0.998
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/141456248",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:50.261Z"
     },
     {
       "ein": "272454494",
@@ -5208,6 +6465,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T13:28:55.604Z"
+    },
+    {
+      "ein": "222559835",
+      "name": "Penobscot Cerebral Palsy Foundation",
+      "city": "Bangor",
+      "state": "ME",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1984-11-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 558729,
+      "income_amount": 264190,
+      "latest_filing": {
+        "tax_year": 2020,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=04_2021_prefixes_22-22%2F222559835_202006_990_2021041217926707.pdf",
+        "total_revenue": 20607,
+        "total_expenses": 12627,
+        "total_assets_eoy": 471772,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/222559835",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2020)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:29.593Z"
     },
     {
       "ein": "381471325",
@@ -6431,6 +7721,39 @@
       "captured_at": "2026-12-18T05:58:48.357Z"
     },
     {
+      "ein": "221532195",
+      "name": "The Cerebral Palsy League Inc",
+      "city": "Cranford",
+      "state": "NJ",
+      "ntee_code": "G23Z",
+      "subsection_code": 3,
+      "ruling_date": "1953-08-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 14965060,
+      "income_amount": 11908484,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F221532195_202406_990_2025122923825555.pdf",
+        "total_revenue": 11249974,
+        "total_expenses": 11486665,
+        "total_assets_eoy": 14538820,
+        "reported_program_spend": 11110392,
+        "program_expense_ratio": 0.967
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/221532195",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:39.853Z"
+    },
+    {
       "ein": "840893509",
       "name": "The Delta Gamma Anchor Center For Blind Children",
       "city": "Denver",
@@ -6629,6 +7952,39 @@
       "captured_at": "2026-12-18T13:28:10.181Z"
     },
     {
+      "ein": "736103638",
+      "name": "Tulsa Cerebral Palsy Assn Inc",
+      "city": "Broken Arrow",
+      "state": "OK",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1955-03-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 0,
+      "income_amount": 0,
+      "latest_filing": {
+        "tax_year": 2019,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=download990pdf_04_2022_prefixes_59-75%2F736103638_201906_990EZ_2022041219853042.pdf",
+        "total_revenue": 16593,
+        "total_expenses": 13979,
+        "total_assets_eoy": 86167,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/736103638",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2019)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:47.984Z"
+    },
+    {
       "ein": "43745649",
       "name": "Uganda Aids Orphan Children Foundation",
       "city": "Los Angeles",
@@ -6662,6 +8018,567 @@
       "captured_at": "2026-12-17T22:34:43.606Z"
     },
     {
+      "ein": "990092154",
+      "name": "United Cerebral Palsy Assn Of Hawaii",
+      "city": "Honolulu",
+      "state": "HI",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1962-08-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 1112609,
+      "income_amount": 2708423,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F990092154_202406_990_2025052223446630.pdf",
+        "total_revenue": 2024021,
+        "total_expenses": 1745288,
+        "total_assets_eoy": 1039517,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/990092154",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:54.020Z"
+    },
+    {
+      "ein": "946124281",
+      "name": "United Cerebral Palsy Association",
+      "city": "Stockton",
+      "state": "CA",
+      "ntee_code": "G23Z",
+      "subsection_code": 3,
+      "ruling_date": "1966-03-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 15533467,
+      "income_amount": 8298979,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F946124281_202506_990_2026020223893007.pdf",
+        "total_revenue": 8298979,
+        "total_expenses": 6856068,
+        "total_assets_eoy": 15533467,
+        "reported_program_spend": 7768950,
+        "program_expense_ratio": 1
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/946124281",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:25.829Z"
+    },
+    {
+      "ein": "381387884",
+      "name": "United Cerebral Palsy Association Of Michigan",
+      "city": "Southfield",
+      "state": "MI",
+      "ntee_code": "G200",
+      "subsection_code": 3,
+      "ruling_date": "1950-10-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 831185,
+      "income_amount": 374328,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F381387884_202406_990_2025042323379900.pdf",
+        "total_revenue": 26963,
+        "total_expenses": 287679,
+        "total_assets_eoy": 796952,
+        "reported_program_spend": 665,
+        "program_expense_ratio": 0.002
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/381387884",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:57.779Z"
+    },
+    {
+      "ein": "330825092",
+      "name": "United Cerebral Palsy Foundation",
+      "city": "San Diego",
+      "state": "CA",
+      "ntee_code": "P12",
+      "subsection_code": 3,
+      "ruling_date": "2001-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 1021414,
+      "income_amount": 40203,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F330825092_202409_990_2025082223670727.pdf",
+        "total_revenue": 107545,
+        "total_expenses": 222134,
+        "total_assets_eoy": 1045879,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/330825092",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:30.184Z"
+    },
+    {
+      "ein": "440579903",
+      "name": "United Cerebral Palsy Heartland",
+      "city": "Saint Louis",
+      "state": "MO",
+      "ntee_code": "G200",
+      "subsection_code": 3,
+      "ruling_date": "1969-11-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 29588174,
+      "income_amount": 28659396,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F440579903_202406_990_2025042323373686.pdf",
+        "total_revenue": 18136640,
+        "total_expenses": 17945655,
+        "total_assets_eoy": 28403969,
+        "reported_program_spend": 15961300,
+        "program_expense_ratio": 0.889
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/440579903",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:38.469Z"
+    },
+    {
+      "ein": "203568840",
+      "name": "United Cerebral Palsy Inc",
+      "city": "Vienna",
+      "state": "VA",
+      "ntee_code": "G80",
+      "subsection_code": 3,
+      "ruling_date": "2006-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 13294125,
+      "income_amount": 9558645,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F203568840_202409_990_2025042523391160.pdf",
+        "total_revenue": 2136393,
+        "total_expenses": 2939597,
+        "total_assets_eoy": 11641440,
+        "reported_program_spend": 1124751,
+        "program_expense_ratio": 0.383
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/203568840",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:27.497Z"
+    },
+    {
+      "ein": "630773409",
+      "name": "United Cerebral Palsy Of Ala",
+      "city": "Huntsville",
+      "state": "AL",
+      "ntee_code": "G23Z",
+      "subsection_code": 3,
+      "ruling_date": "1980-09-01",
+      "classification_codes": "2100",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 519091,
+      "income_amount": 1408052,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F630773409_202409_990_2025042223365313.pdf",
+        "total_revenue": 1408052,
+        "total_expenses": 1407512,
+        "total_assets_eoy": 519091,
+        "reported_program_spend": 143621,
+        "program_expense_ratio": 0.102
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/630773409",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:41.948Z"
+    },
+    {
+      "ein": "580976462",
+      "name": "United Cerebral Palsy Of Georgia Inc",
+      "city": "Atlanta",
+      "state": "GA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1968-02-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 34523131,
+      "income_amount": 46228190,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F580976462_202409_990_2025042523389018.pdf",
+        "total_revenue": 33587645,
+        "total_expenses": 31744124,
+        "total_assets_eoy": 27684788,
+        "reported_program_spend": 30145858,
+        "program_expense_ratio": 0.95
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/580976462",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:50.676Z"
+    },
+    {
+      "ein": "630340320",
+      "name": "United Cerebral Palsy Of Mobile Inc",
+      "city": "Mobile",
+      "state": "AL",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1973-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 3296108,
+      "income_amount": 3703209,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F630340320_202412_990_2026012223873273.pdf",
+        "total_revenue": 3885192,
+        "total_expenses": 4021365,
+        "total_assets_eoy": 3409938,
+        "reported_program_spend": 3294377,
+        "program_expense_ratio": 0.819
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/630340320",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:53.603Z"
+    },
+    {
+      "ein": "880064119",
+      "name": "United Cerebral Palsy Of Nevada",
+      "city": "Sparks",
+      "state": "NV",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1952-07-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 2962731,
+      "income_amount": 2534548,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F880064119_202408_990_2025042323373891.pdf",
+        "total_revenue": 2583313,
+        "total_expenses": 2089056,
+        "total_assets_eoy": 2802419,
+        "reported_program_spend": 1930459,
+        "program_expense_ratio": 0.924
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/880064119",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:40.684Z"
+    },
+    {
+      "ein": "237193853",
+      "name": "United Cerebral Palsy Of Northeastern Maine",
+      "city": "Bangor",
+      "state": "ME",
+      "ntee_code": "G23Z",
+      "subsection_code": 3,
+      "ruling_date": "1994-02-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 8972399,
+      "income_amount": 16775763,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F237193853_202406_990_2025052223442077.pdf",
+        "total_revenue": 13443762,
+        "total_expenses": 13108562,
+        "total_assets_eoy": 6544216,
+        "reported_program_spend": 13156661,
+        "program_expense_ratio": 1
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/237193853",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:51.509Z"
+    },
+    {
+      "ein": "240818346",
+      "name": "United Cerebral Palsy Of Northeastern Pa",
+      "city": "Scranton",
+      "state": "PA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1955-05-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 7296749,
+      "income_amount": 5197108,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F240818346_202406_990_2025042323384356.pdf",
+        "total_revenue": 6044241,
+        "total_expenses": 4311370,
+        "total_assets_eoy": 6887942,
+        "reported_program_spend": 383784,
+        "program_expense_ratio": 0.089
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/240818346",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:52.350Z"
+    },
+    {
+      "ein": "630588122",
+      "name": "United Cerebral Palsy Of Northwest Alabama",
+      "city": "Tuscumbia",
+      "state": "AL",
+      "ntee_code": "P20",
+      "subsection_code": 3,
+      "ruling_date": "1999-03-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 893821,
+      "income_amount": 736472,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F630588122_202409_990_2026012023850323.pdf",
+        "total_revenue": 722168,
+        "total_expenses": 737482,
+        "total_assets_eoy": 887228,
+        "reported_program_spend": 147043,
+        "program_expense_ratio": 0.199
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/630588122",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:55.275Z"
+    },
+    {
+      "ein": "430909607",
+      "name": "United Cerebral Palsy Of Northwest Missouri",
+      "city": "Saint Joseph",
+      "state": "MO",
+      "ntee_code": "G23Z",
+      "subsection_code": 3,
+      "ruling_date": "1990-03-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 9709747,
+      "income_amount": 4171649,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F430909607_202406_990_2025041123358780.pdf",
+        "total_revenue": 4591644,
+        "total_expenses": 3565506,
+        "total_assets_eoy": 8688740,
+        "reported_program_spend": 3714257,
+        "program_expense_ratio": 1
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/430909607",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:53.188Z"
+    },
+    {
+      "ein": "231409712",
+      "name": "United Cerebral Palsy Of Pennsylvania",
+      "city": "Harrisburg",
+      "state": "PA",
+      "ntee_code": "G80",
+      "subsection_code": 3,
+      "ruling_date": "2015-09-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 520258,
+      "income_amount": 75390,
+      "latest_filing": {
+        "tax_year": 2019,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=02_2020_prefixes_22-23%2F231409712_201906_990_2020021117136428.pdf",
+        "total_revenue": 67080,
+        "total_expenses": 76859,
+        "total_assets_eoy": 574661,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/231409712",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2019)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:44.084Z"
+    },
+    {
+      "ein": "650493697",
+      "name": "United Cerebral Palsy Of Tallahassee",
+      "city": "Miami",
+      "state": "FL",
+      "ntee_code": "P70Z",
+      "subsection_code": 3,
+      "ruling_date": "1995-09-01",
+      "classification_codes": "1200",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 0,
+      "income_amount": 0,
+      "latest_filing": {
+        "tax_year": 2019,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=02_2020_prefixes_64-73%2F650493697_201906_990_2020020617119920.pdf",
+        "total_revenue": 0,
+        "total_expenses": 0,
+        "total_assets_eoy": 279,
+        "reported_program_spend": 0,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/650493697",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2019)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:48.540Z"
+    },
+    {
+      "ein": "43594868",
+      "name": "University At Buffalo Center For Assistive Technology Inc",
+      "city": "Buffalo",
+      "state": "NY",
+      "ntee_code": "P81",
+      "subsection_code": 3,
+      "ruling_date": "2002-04-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 66259,
+      "income_amount": 28601,
+      "latest_filing": {
+        "tax_year": 2018,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=01_2020_prefixes_04-06%2F043594868_201812_990EZ_2020010216987127.pdf",
+        "total_revenue": 25620,
+        "total_expenses": 10837,
+        "total_assets_eoy": 61543,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/43594868",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2018)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:20.557Z"
+    },
+    {
       "ein": "991641125",
       "name": "Uots Pediatric Cancer Camp Inc",
       "city": "Coral Gables",
@@ -6693,6 +8610,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-17T13:50:56.034Z"
+    },
+    {
+      "ein": "150543657",
+      "name": "Upstate Cerebral Palsy Inc",
+      "city": "Utica",
+      "state": "NY",
+      "ntee_code": "G200",
+      "subsection_code": 3,
+      "ruling_date": "1951-11-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 75808348,
+      "income_amount": 127117352,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F150543657_202412_990_2026020223891643.pdf",
+        "total_revenue": 124592778,
+        "total_expenses": 123497488,
+        "total_assets_eoy": 75808348,
+        "reported_program_spend": 111384401,
+        "program_expense_ratio": 0.902
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/150543657",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:25.408Z"
     },
     {
       "ein": "870518823",
@@ -7056,6 +9006,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-17T22:34:51.210Z"
+    },
+    {
+      "ein": "232037566",
+      "name": "York County Cerebral Palsy Home Inc",
+      "city": "York",
+      "state": "PA",
+      "ntee_code": "P700",
+      "subsection_code": 3,
+      "ruling_date": "1977-11-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 13859012,
+      "income_amount": 17093256,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F232037566_202406_990_2025042223369947.pdf",
+        "total_revenue": 16520924,
+        "total_expenses": 16179519,
+        "total_assets_eoy": 14489353,
+        "reported_program_spend": 15281635,
+        "program_expense_ratio": 0.945
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/232037566",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-18T22:29:51.928Z"
     }
   ]
 }
