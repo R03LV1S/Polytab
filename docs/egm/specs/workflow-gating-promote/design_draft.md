@@ -1,7 +1,7 @@
-# Design Draft — Complete workflow gating + wire orchestrator --promote  (STATUS: DRAFT — NOT APPROVED)
+# Design Draft — Complete workflow gating + wire orchestrator --promote  (STATUS: APPROVED)
 
-- **Date:** 2026-12-18 · **Source:** ledger follow-up ("wire --promote (tested behavior change); gate remaining 7 workflows") · **Status:** DRAFT
-- **Approval:** PENDING — owner decision required before any implementation (EGM gate)
+- **Date:** 2026-12-18 · **Source:** ledger follow-up ("wire --promote (tested behavior change); gate remaining 7 workflows") · **Status:** APPROVED
+- **Approval:** APPROVED by owner 2026-12-18 via EGM orchestration loop (plain-English yes/no; "Approve — go ahead (Recommended)"). Implementation proceeds in the phased rollout order below; each phase gated and independently revertible.
 
 ## 1. Context & current state
 

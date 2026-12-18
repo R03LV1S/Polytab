@@ -1,0 +1,27 @@
+# Polytab integrity gate - Windows parity wrapper for scripts/gate-check.js.
+# Used by the versioned orchestrator (scripts/Polytab-Continuous-Ingest.ps1).
+# Same checks, same order, fail-fast; emits "GATE: PASS" / "GATE: FAIL step=<name>".
+# Keep in sync with scripts/gate-check.js (SUITES list) - INV-VERIFY-01 standing rule.
+$ErrorActionPreference = "Stop"
+$repo = Split-Path -Parent $PSScriptRoot
+if (-not $repo) { $repo = (Get-Location).Path }
+
+$steps = @(
+    @("identity-guard", @("scripts/check-git-identity.js")),
+    @("verifier", @("scripts/verify-integrity.js"))
+)
+foreach ($s in @("event-radar", "feeds", "markets", "bounty-id", "integrity", "campaign-schema")) {
+    $steps += ,@("test:$s", @("tests/$s.test.js"))
+}
+
+foreach ($step in $steps) {
+    $name = $step[0]
+    $script = $step[1][0]
+    & node (Join-Path $repo $script)
+    if ($LASTEXITCODE -ne 0) {
+        Write-Host "GATE: FAIL step=$name"
+        exit 1
+    }
+}
+Write-Host "GATE: PASS"
+exit 0
