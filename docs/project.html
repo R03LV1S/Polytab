@@ -202,7 +202,7 @@
   <script>
     // Cloud endorsement backend (optional): set to your Cloudflare Worker URL, e.g. "https://polytab-endorsement-ledger.<subdomain>.workers.dev"
     // Leave empty "" to keep using GitHub-issue endorsements only.
-    window.POLYTAB_ENDORSEMENT_API = window.POLYTAB_ENDORSEMENT_API || "";
+    window.POLYTAB_ENDORSEMENT_API = window.POLYTAB_ENDORSEMENT_API || "https://polytab-endorsement-ledger.roelvis35.workers.dev";
     // Basic like deterrence gate ($0-safe stateless Cloudflare Worker; per-IP + per-project
     // cooldown, 1/day default). Leave empty "" to disable. Best-effort deterrence only;
     // global endorsement counts remain authoritative from aggregated snapshots.
@@ -1007,7 +1007,7 @@
             if (likeCount) {
               const totalVc = getUnifiedCount(snap, cloud, item.id);
               likeCount.textContent = formatLikeCount(totalVc);
-              likeCount.title = totalVc + " community likes & shares";
+              likeCount.title = totalVc + " verified endorsements (two real ledgers: public GitHub issues + signed-in community; deduped within each source) plus your own like/share on this device";
             }
             updateLikeBtnStyle();
           };

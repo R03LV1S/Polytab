@@ -759,7 +759,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
   <script>
     // Cloud endorsement backend (optional): set to your Cloudflare Worker URL, e.g. "https://polytab-endorsement-ledger.<subdomain>.workers.dev"
     // Leave empty "" to keep using GitHub-issue endorsements only.
-    window.POLYTAB_ENDORSEMENT_API = window.POLYTAB_ENDORSEMENT_API || "";
+    window.POLYTAB_ENDORSEMENT_API = window.POLYTAB_ENDORSEMENT_API || "https://polytab-endorsement-ledger.roelvis35.workers.dev";
     // Basic like deterrence gate ($0-safe stateless Cloudflare Worker; per-IP + per-project
     // cooldown, 1/day default). Leave empty "" to disable. Best-effort deterrence only;
     // global endorsement counts remain authoritative from aggregated snapshots.
@@ -2292,7 +2292,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
           const refreshCounts = () => {
             const vCountForLike = verifiedEndorsementCount(item.id);
             likeCountBox.textContent = formatLikeCount(vCountForLike == null ? 0 : vCountForLike);
-            likeCountBox.title = (vCountForLike == null ? "0" : String(vCountForLike)) + " community likes & shares";
+            likeCountBox.title = (vCountForLike == null ? "0" : String(vCountForLike)) + " verified endorsements (two real ledgers: public GitHub issues + signed-in community; deduped within each source) plus your own like/share on this device";
             updateBtnStyle();
           };
           refreshCounts();
@@ -2473,7 +2473,7 @@ Type LIST, VOTE 1, or STATUS 1 below to test the Cloudflare Edge SMS parser:</di
             verifiedBadge.title = "Verified endorsement count is not available right now.";
           } else {
             verifiedBadge.textContent = vCount + " verified endorsement" + (vCount === 1 ? "" : "s");
-            verifiedBadge.title = "People who endorsed this campaign with hands-on experience. One per person.";
+            verifiedBadge.title = "People who endorsed this campaign with hands-on experience. Counted from two real ledgers - public GitHub issues and signed-in community endorsements - deduped within each source (one per person per source). Your own like/share on this device is shown separately.";
           }
           verifiedBadge.onclick = () => window.location.href = "./project.html?id=" + encodeURIComponent(String(item.id));
           endorseTop.appendChild(verifiedBadge);
