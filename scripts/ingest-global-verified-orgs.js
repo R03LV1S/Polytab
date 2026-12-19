@@ -16,10 +16,11 @@ import { createRequire } from 'node:module';
 import { createZipFirstEntryStream, streamLines, streamXmlRecords } from './lib/stream-zip-xml.js';
 import { loadShardedMasterMap, commitShardedDataset } from './lib/shard-store.js';
 
-// ISO-3166-1 validation (shared with scripts/verify-integrity.js, S5).
-// Live sources (IATI/HDX) still emit deprecated codes like AN (Netherlands Antilles);
-// those records are WITHHELD at canonicalization instead of recreating invalid shard dirs.
-const { ISO_CODES } = createRequire(import.meta.url)('./verify-integrity.js');
+// ISO-3166-1 withhold gate (shared with scripts/ingest-commonwealth-charities.js via
+// scripts/lib/iso-gate.js; mirrors scripts/verify-integrity.js S5). Live sources (IATI/HDX)
+// still emit deprecated codes like AN (Netherlands Antilles); those records are WITHHELD at
+// canonicalization instead of recreating invalid shard dirs.
+const { isWithheldIso } = createRequire(import.meta.url)('./lib/iso-gate.js');
 
 const DATA_DIR = path.resolve(process.cwd(), 'docs/data');
 
@@ -164,7 +165,7 @@ function computeVerificationRecord(raw) {
     audit_verified: hasIndependentAudit,
     audit_signals: auditSignals,
     location: {
-      country_iso2: (raw.country_iso2 || 'GLOBAL').toUpperCase(),
+      country_iso2: String(raw.country_iso2 || '').trim().toUpperCase() || 'GLOBAL',
       admin1_state_province: raw.admin1 || null,
       admin2_county_district: raw.admin2 || null,
       locality_city_town: raw.city || null,
@@ -544,8 +545,8 @@ async function main() {
         // ISO gate (shared with verify-integrity S5): skip records whose country_iso2
         // is not a valid ISO-3166-1 alpha-2 code (AN/invalid withheld, GLOBAL allowed)
         // so deprecated-code records never recreate invalid shard dirs.
-        const cc = String(record.location.country_iso2 || '').toUpperCase();
-        if (cc && cc !== 'GLOBAL' && !ISO_CODES.has(cc)) {
+        const cc = String(record.location.country_iso2 || '').trim().toUpperCase();
+        if (isWithheldIso(cc)) {
           withheld++;
           if (withheldSamples.length < 5) withheldSamples.push(`${record.registry_id} (country=${cc})`);
           continue;

@@ -9,6 +9,7 @@
 const assert = require("assert");
 const path = require("path");
 const { runAll, ISO_CODES } = require(path.join(__dirname, "..", "scripts", "verify-integrity.js"));
+const { isWithheldIso, normalizeIsoCode } = require(path.join(__dirname, "..", "scripts", "lib", "iso-gate.js"));
 
 let passed = 0, failed = 0;
 function test(name, fn) {
@@ -28,6 +29,23 @@ test("ISO code list: valid codes present, deprecated AN absent", () => {
   assert.ok(ISO_CODES.has("GB"));
   assert.ok(ISO_CODES.has("DE"));
   assert.ok(!ISO_CODES.has("AN"), "AN (Netherlands Antilles) is deprecated and must not validate");
+});
+
+test("ISO withhold gate: invalid/deprecated codes are withheld", () => {
+  assert.ok(isWithheldIso("AN"), "AN (Netherlands Antilles, deprecated) must be withheld");
+  assert.ok(isWithheldIso("QQ"), "non-ISO code QQ must be withheld");
+  assert.ok(isWithheldIso("123"), "numeric-looking code must be withheld");
+  assert.ok(isWithheldIso(" an "), "padded AN must be withheld");
+});
+
+test("ISO withhold gate: GLOBAL + valid codes pass (padded/lowercase normalized)", () => {
+  assert.ok(!isWithheldIso("GLOBAL"), "GLOBAL pseudo-code must be allowed");
+  assert.ok(!isWithheldIso(" global "), "padded GLOBAL must be allowed");
+  assert.ok(!isWithheldIso("US"), "valid US must be allowed");
+  assert.ok(!isWithheldIso("  US  "), "padded valid US must be allowed after trim");
+  assert.ok(!isWithheldIso("us"), "lowercase valid code must be allowed after upper");
+  assert.ok(!isWithheldIso(""), "empty must be allowed (GLOBAL fallback happens downstream)");
+  assert.strictEqual(normalizeIsoCode(" nl "), "NL", "normalizeIsoCode trims + uppercases");
 });
 
 test("cross-layer integrity: zero FAILs and zero WARNs on live data", () => {

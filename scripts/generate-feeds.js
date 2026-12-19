@@ -34,7 +34,15 @@ function esc(s) {
 
 function rfc822(iso) {
   if (!iso) return null;
-  const d = new Date(iso);
+  // Datetime strings without a timezone designator are treated as UTC: a global
+  // dataset must not have its published dates drift with the generating machine's
+  // local timezone (adversarial review MAJOR-2, 2026-12-18). Strings already
+  // carrying Z / +/-HH:mm offsets, and date-only strings (UTC per spec), are untouched.
+  let s = String(iso).trim();
+  if (!/(?:Z|[+-]\d{2}:?\d{2})$/i.test(s) && /\d{2}:\d{2}/.test(s)) {
+    s = s.replace(' ', 'T') + 'Z';
+  }
+  const d = new Date(s);
   if (Number.isNaN(d.getTime())) return null;
   return d.toUTCString();
 }

@@ -10,10 +10,11 @@ import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { loadShardedMasterMap, commitShardedDataset } from './lib/shard-store.js';
 
-// ISO-3166-1 validation (shared with scripts/verify-integrity.js, S5).
-// Live sources (HDX/IATI) still emit deprecated codes like AN (Netherlands Antilles);
-// those records are WITHHELD at the gate instead of recreating invalid shard dirs.
-const { ISO_CODES } = createRequire(import.meta.url)('./verify-integrity.js');
+// ISO-3166-1 withhold gate (shared with scripts/ingest-global-verified-orgs.js via
+// scripts/lib/iso-gate.js; mirrors scripts/verify-integrity.js S5). Live sources (HDX/IATI)
+// still emit deprecated codes like AN (Netherlands Antilles); those records are WITHHELD at
+// the gate instead of recreating invalid shard dirs.
+const { isWithheldIso } = createRequire(import.meta.url)('./lib/iso-gate.js');
 
 // ============================================================================
 // CONFIGURATION
@@ -47,7 +48,7 @@ function computeVerificationRecord(raw) {
     audit_verified: hasIndependentAudit,
     audit_signals: auditSignals,
     location: {
-      country_iso2: String(raw.country_iso2 || 'GLOBAL').toUpperCase(),
+      country_iso2: String(raw.country_iso2 || '').trim().toUpperCase() || 'GLOBAL',
       admin1_state_province: raw.admin1 || null,
       admin2_county_district: raw.admin2 || null,
       locality_city_town: raw.city || null,
@@ -750,8 +751,8 @@ async function main() {
         if (!rec?.registry_id) continue;
         // ISO gate: live sources (HDX/IATI) still emit deprecated codes (e.g. AN).
         // Withhold invalid codes instead of recreating invalid shard dirs (verify-integrity S5).
-        const cc = String(rec.country_iso2 || '').toUpperCase();
-        if (cc && cc !== 'GLOBAL' && !ISO_CODES.has(cc)) {
+        const cc = String(rec.country_iso2 || '').trim().toUpperCase();
+        if (isWithheldIso(cc)) {
           withheld++;
           if (withheldSamples.length < 5) withheldSamples.push(`${rec.registry_id} (country=${cc})`);
           continue;
