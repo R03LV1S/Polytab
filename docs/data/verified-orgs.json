@@ -2,14 +2,14 @@
   "schema_version": "3.0.0",
   "sharded": true,
   "manifest_path": "docs/data/orgs/manifest.json",
-  "merkle_root_sha256": "47ee6144e529222c5f8b29ab5ec1a428906b40f7da47f829dd9cd3729e728c5e",
-  "generated_at_utc": "2026-12-19T05:18:07.884Z",
+  "merkle_root_sha256": "97ea44cb2dd496f5c5a308b8265c9c1642f98f6f36a2fe223694a4fd5c2817a0",
+  "generated_at_utc": "2026-12-19T12:17:26.814Z",
   "cost_policy": "ZERO_COST_KEYLESS_PUBLIC_REGISTRIES_ONLY",
   "total_verified_orgs": 32316,
   "total_shards": 278,
   "summary_metrics": {
-    "added_this_cycle": 1,
-    "updated_this_cycle": 26,
+    "added_this_cycle": 0,
+    "updated_this_cycle": 4,
     "irs_revoked_purged_this_cycle": 0
   },
   "organizations": [
