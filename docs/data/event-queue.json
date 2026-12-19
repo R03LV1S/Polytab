@@ -3,6 +3,35 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "704",
+      "title": "School proprietress calls for greater support for children with developmental disabilities – Ghanamma . com",
+      "category": "Classrooms",
+      "organization": "Child Mind Institute",
+      "location": "Ghana",
+      "summary": "Community Radar current event: \"School proprietress calls for greater support for children with developmental disabilities – Ghanamma . com\" (GDELT (ghanamma.com), 2026-12-16). Proposed pairing with verified organization Child Mind Institute (Projects bounty #210) — pending governance verification.",
+      "plainSummary": "• Cause: School proprietress calls for greater support for children with developmental disabilities – Ghanamma . com\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.ghanamma.com/2026/12/16/school-proprietress-calls-for-greater-support-for-children-with-developmental-disabilities-5/ (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (ghanamma.com)",
+        "sourceUrl": "https://www.ghanamma.com/2026/12/16/school-proprietress-calls-for-greater-support-for-children-with-developmental-disabilities-5/",
+        "publishedAt": "2026-12-16T21:15:00.000Z",
+        "discoveredAt": "2026-12-19T16:33:44.920Z",
+        "proposedPairing": {
+          "bountyId": "210",
+          "organization": "Child Mind Institute",
+          "keywordMatches": 4
+        },
+        "dedupeHash": "05f6c0024ce6cbfaea1ff0e38856b0b407555a7724a6e9086295a7c1eaaefafb"
+      }
+    },
+    {
       "id": "703",
       "title": "Magnitude 7.1 earthquake — East of Hokkaido, Japan",
       "category": "Environmental",
@@ -1672,31 +1701,6 @@
         },
         "dedupeHash": "27b73942870cd0572f2642adeebaaf6159ad7d1429ba37c64ac2656968d211ad"
       }
-    },
-    {
-      "id": "643",
-      "title": "Having beaten cancer , rocker Awie stands with young fighters",
-      "category": "Accessibility & Universal Design",
-      "organization": "Verification Pending",
-      "location": "Malaysia",
-      "summary": "Community Radar current event: \"Having beaten cancer , rocker Awie stands with young fighters\" (GDELT (thestar.com.my), 2026-11-25). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
-      "plainSummary": "• Cause: Having beaten cancer , rocker Awie stands with young fighters\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.thestar.com.my/news/nation/2026/11/25/having-beaten-cancer-rocker-awie-stands-with-young-fighters (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (thestar.com.my)",
-        "sourceUrl": "https://www.thestar.com.my/news/nation/2026/11/25/having-beaten-cancer-rocker-awie-stands-with-young-fighters",
-        "publishedAt": "2026-11-25T00:45:00.000Z",
-        "discoveredAt": "2026-11-25T01:55:45.182Z",
-        "proposedPairing": null,
-        "dedupeHash": "70d50cf100bd02e51dd0c199c4978824332393cd1935a3b251642bdc45c0f6a7"
-      }
     }
   ],
   "processedHashes": [
@@ -1802,7 +1806,8 @@
     "729caf9880f637505dea93e8f16b8f6cc9e9806dbcf8108ad594e26cc4424276",
     "28c2ed23574511975baeac930670725a41234a45b8e2afb5779b0f32429c7a93",
     "662dacee1daa5e5829a9eb242269af22f319552b306accf74cb96b3ec94f6d7a",
-    "aad258bce80002468ce3e622f682c6747b8581b73218a000441392de7681046f"
+    "aad258bce80002468ce3e622f682c6747b8581b73218a000441392de7681046f",
+    "05f6c0024ce6cbfaea1ff0e38856b0b407555a7724a6e9086295a7c1eaaefafb"
   ],
-  "nextId": 704
+  "nextId": 705
 }
