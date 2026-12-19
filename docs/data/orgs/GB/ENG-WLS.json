@@ -2,7 +2,7 @@
   "schema_version": "3.0.0",
   "country_iso2": "GB",
   "admin1_state_province": "ENG-WLS",
-  "count": 5033,
+  "count": 5034,
   "organizations": [
     {
       "registry_id": "GB-CHC:200009",
@@ -5688,7 +5688,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -5698,7 +5699,7 @@
       },
       "website": null,
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.987Z",
+      "last_verified_utc": "2026-12-19T05:18:02.912Z",
       "integrity_sha256": "e37383fee63ce105f6ef4afdc41a6ed31d7e1763b2237863650430335e061dc7"
     },
     {
@@ -7166,7 +7167,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -7176,7 +7178,7 @@
       },
       "website": "https://www.cambridgeppf.org",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.987Z",
+      "last_verified_utc": "2026-12-19T05:18:02.913Z",
       "integrity_sha256": "7256c29a7b3fc789367845d7f0b4ed30ba194e3c3d9580ee098ad2ddbb977259"
     },
     {
@@ -9637,7 +9639,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
-        "ACCOUNTS_FILED_2025-02-28 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-02-28 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-02-28 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -9647,7 +9650,7 @@
       },
       "website": "https://www.nationaltrust.org.uk",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.988Z",
+      "last_verified_utc": "2026-12-19T05:18:02.914Z",
       "integrity_sha256": "9eb3ffae6936e72cc3255bda77fbd9ba8d795e632975d20a5de4c4535eccf973"
     },
     {
@@ -12061,6 +12064,28 @@
       "integrity_sha256": "1f42712ec9cf9f9ef3825febc6e15f397b4b06ee2863435e82b65f3892bc5c57"
     },
     {
+      "registry_id": "GB-CHC:206923",
+      "name": "ROTARY CLUB OF ST NEOTS BENEVOLENT FUND",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2026-06-30 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "ST. NEOTS"
+      },
+      "website": null,
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-19T05:18:02.915Z",
+      "integrity_sha256": "dff0d6de5ae052844ce3a6eb652b1f7884efca548bdab1609341284e77ce8a67"
+    },
+    {
       "registry_id": "GB-CHC:206928",
       "name": "THE LANDISDALE ALMSHOUSE AND UNKNOWN DONOR CHARITY",
       "status": "ACTIVE",
@@ -12929,7 +12954,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -12939,7 +12965,7 @@
       },
       "website": "https://www.wildlifetrusts.org",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.989Z",
+      "last_verified_utc": "2026-12-19T05:18:02.915Z",
       "integrity_sha256": "431e219c22d7b2a852d632503f87bf1ad84b0e2e8824200320f25a5ece8f6714"
     },
     {
@@ -16051,7 +16077,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-06-30 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-06-30 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-06-30 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -16061,7 +16088,7 @@
       },
       "website": "https://www.1930fundfornurses.org",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.989Z",
+      "last_verified_utc": "2026-12-19T05:18:02.916Z",
       "integrity_sha256": "1a3d81343978baf6c2dd271e615063b6d75197bd0a58e7167050c0608d081ff9"
     },
     {
@@ -21266,7 +21293,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -21276,7 +21304,7 @@
       },
       "website": null,
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.990Z",
+      "last_verified_utc": "2026-12-19T05:18:02.918Z",
       "integrity_sha256": "88fcbde850c19d3ee5e3587228a0384fc9811b410f46db5b74ee90414ae40539"
     },
     {
@@ -25220,7 +25248,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -25230,7 +25259,7 @@
       },
       "website": "https://www.eauk.org",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.991Z",
+      "last_verified_utc": "2026-12-19T05:18:02.920Z",
       "integrity_sha256": "d4d3c1bf60cdc8e80e0c3eba021cb3d41091801ca8c70727858fcae31025fe34"
     },
     {
@@ -29323,7 +29352,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-02-19 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-02-19 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-02-19 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -29333,7 +29363,7 @@
       },
       "website": "https://www.kenfigcorporationtrust.co.uk",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.992Z",
+      "last_verified_utc": "2026-12-19T05:18:02.922Z",
       "integrity_sha256": "29c03148d969a57960d3b6c9ec7d86b872dc7dcfa121c4b0d78cf9cc08f256b0"
     },
     {
@@ -31995,7 +32025,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -32005,7 +32036,7 @@
       },
       "website": "https://www.mordencollege.org.uk",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.992Z",
+      "last_verified_utc": "2026-12-19T05:18:02.923Z",
       "integrity_sha256": "c97ced6dd15c6f64c548c03f8c56884ba3be18aa9e9e6decc75b67d221e2fee8"
     },
     {
@@ -45563,7 +45594,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -45573,7 +45605,7 @@
       },
       "website": "https://www.beverleyhousingcharity.org",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.994Z",
+      "last_verified_utc": "2026-12-19T05:18:02.930Z",
       "integrity_sha256": "a788314d123d3eea3a873e2d8411fe27584d44c0241667aca01c9cd03301a1da"
     },
     {
@@ -46182,7 +46214,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -46192,7 +46225,7 @@
       },
       "website": "https://www.wardourchapel.co.uk",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.994Z",
+      "last_verified_utc": "2026-12-19T05:18:02.931Z",
       "integrity_sha256": "529834716c6f70ddc701581a7dfbf50d84567c4398204763a1e2f6dd7b4cfe2b"
     },
     {
@@ -46578,7 +46611,9 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -46588,7 +46623,7 @@
       },
       "website": "https://www.sailorschildren.org.uk",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.994Z",
+      "last_verified_utc": "2026-12-19T05:18:02.931Z",
       "integrity_sha256": "7e621b13940d120fe069664a2259d51c2a225556e8314ee7b1cb9a328477a5d7"
     },
     {
@@ -51255,7 +51290,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -51265,7 +51301,7 @@
       },
       "website": "https://www.strodepark.org.uk",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.995Z",
+      "last_verified_utc": "2026-12-19T05:18:02.933Z",
       "integrity_sha256": "738a31e17bf936a693066ec7eb6d41d866cdb5dacef7e2cc1eab29f6401b4e36"
     },
     {
@@ -51453,7 +51489,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -51463,7 +51500,7 @@
       },
       "website": "https://www.poorservants.com",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.995Z",
+      "last_verified_utc": "2026-12-19T05:18:02.933Z",
       "integrity_sha256": "1970b1fa7060fd3f51e6daf4ec30886ea26bda433465413cf8f34907b92511bc"
     },
     {
@@ -59973,7 +60010,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -59983,7 +60021,7 @@
       },
       "website": "https://www.evelyntrust.com",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.996Z",
+      "last_verified_utc": "2026-12-19T05:18:02.936Z",
       "integrity_sha256": "4b6463f2d5ff8f60b445fac0b4bc8cdb85fd41d5e02437517bea003f6f672898"
     },
     {
@@ -69831,7 +69869,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -69841,7 +69880,7 @@
       },
       "website": "https://www.somersetwildlife.org",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.998Z",
+      "last_verified_utc": "2026-12-19T05:18:02.939Z",
       "integrity_sha256": "ff75acd3249bff39a6ed6069bc70a265266d04896ac2f063029e626261a64049"
     },
     {
@@ -72719,7 +72758,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -72729,7 +72769,7 @@
       },
       "website": "https://www.bernardine.org",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:07.999Z",
+      "last_verified_utc": "2026-12-19T05:18:02.940Z",
       "integrity_sha256": "fa4ccd64ad1d569c92046395707757414ae60bbaf6e083249eef91fe638ec86d"
     },
     {
@@ -85624,7 +85664,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -85634,7 +85675,7 @@
       },
       "website": "https://www.ymcaporttalbot.wales",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:08.001Z",
+      "last_verified_utc": "2026-12-19T05:18:02.945Z",
       "integrity_sha256": "6bf1e2cd48501f41db9d0be3af8ba46a1561380d533ae4851fb72f2614f4290f"
     },
     {
@@ -93591,7 +93632,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-02-28 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-02-28 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-02-28 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -93601,7 +93643,7 @@
       },
       "website": "https://www.studenthealthassociation.co.uk",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:08.003Z",
+      "last_verified_utc": "2026-12-19T05:18:02.948Z",
       "integrity_sha256": "13dcb3ee61075c442a294844b02bd72e80e4f0b5460d5510abe0d28a025683f9"
     },
     {
@@ -95221,7 +95263,7 @@
     },
     {
       "registry_id": "GB-CHC:257912",
-      "name": "MARIAPOLIS LIMITED",
+      "name": "Focolare GB",
       "status": "ACTIVE",
       "verification_tier": "TIER_1_AUDITED",
       "audit_verified": true,
@@ -95238,8 +95280,8 @@
       },
       "website": "https://focolare.org.uk",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:08.003Z",
-      "integrity_sha256": "e03d55f67f6583751f506a8e45c04ac7c769c9186827cb75274a721239c44569"
+      "last_verified_utc": "2026-12-19T05:18:02.948Z",
+      "integrity_sha256": "bed27f23b39980642087ec496bf448fd56691af19cdf79e69514a7e160077cff"
     },
     {
       "registry_id": "GB-CHC:257928",
@@ -105943,7 +105985,8 @@
       "audit_signals": [
         "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
         "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
-        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000"
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
       ],
       "location": {
         "country_iso2": "GB",
@@ -105953,7 +105996,7 @@
       },
       "website": "https://www.beaumontcentre.co.uk",
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
-      "last_verified_utc": "2026-11-16T16:05:08.005Z",
+      "last_verified_utc": "2026-12-19T05:18:02.952Z",
       "integrity_sha256": "806be9dda3bae55fdc0f92dfcea34b63437d221f25a78fd7e9eee2619ea4953e"
     },
     {

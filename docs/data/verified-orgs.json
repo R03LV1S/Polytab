@@ -2,14 +2,14 @@
   "schema_version": "3.0.0",
   "sharded": true,
   "manifest_path": "docs/data/orgs/manifest.json",
-  "merkle_root_sha256": "7d6174d1f41d93e9444a5b6c22344770233d2ad842d10ed291f1896bbec4c9ba",
-  "generated_at_utc": "2026-12-18T22:03:23.798Z",
+  "merkle_root_sha256": "47ee6144e529222c5f8b29ab5ec1a428906b40f7da47f829dd9cd3729e728c5e",
+  "generated_at_utc": "2026-12-19T05:18:07.884Z",
   "cost_policy": "ZERO_COST_KEYLESS_PUBLIC_REGISTRIES_ONLY",
-  "total_verified_orgs": 32315,
+  "total_verified_orgs": 32316,
   "total_shards": 278,
   "summary_metrics": {
-    "added_this_cycle": 0,
-    "updated_this_cycle": 4,
+    "added_this_cycle": 1,
+    "updated_this_cycle": 26,
     "irs_revoked_purged_this_cycle": 0
   },
   "organizations": [
@@ -180,6 +180,30 @@
       "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
       "last_verified_utc": "2026-11-17T01:06:58.191Z",
       "integrity_sha256": "d73f30a9484b3ab6d7859affbe2d01dad8efc4d3057fc63d3c845d137af9a0d9"
+    },
+    {
+      "registry_id": "GB-CHC:224505",
+      "name": "SAILORS' CHILDREN'S SOCIETY",
+      "status": "ACTIVE",
+      "verification_tier": "TIER_1_AUDITED",
+      "audit_verified": true,
+      "audit_signals": [
+        "UK_CCEW_OGL_DAILY_EXTRACT_REGISTERED",
+        "UK_INDEPENDENT_EXAMINATION_OVER_25K_GBP",
+        "ACCOUNTS_FILED_2025-03-31 00:00:00.0000000",
+        "UK_STATUTORY_INDEPENDENT_AUDIT_OVER_1M_GBP",
+        "ACCOUNTS_FILED_2026-03-31 00:00:00.0000000"
+      ],
+      "location": {
+        "country_iso2": "GB",
+        "admin1_state_province": "ENG-WLS",
+        "admin2_county_district": null,
+        "locality_city_town": "Hesslewood Office Park"
+      },
+      "website": "https://www.sailorschildren.org.uk",
+      "source_authority": "Charity Commission for England and Wales (OGL v3.0 Daily Extract)",
+      "last_verified_utc": "2026-12-19T05:18:02.931Z",
+      "integrity_sha256": "7e621b13940d120fe069664a2259d51c2a225556e8314ee7b1cb9a328477a5d7"
     },
     {
       "registry_id": "GB-CHC:227151",
@@ -77397,37 +77421,6 @@
       "asset_amt": 864944732,
       "income_amt": 128386971,
       "integrity_sha256": "de85b5244882d62aeafd413423f7654163c9852a79faabf3cab398c59670ecc7"
-    },
-    {
-      "registry_id": "US-EIN:237098400",
-      "name": "THE NATIVE AMERICAN REHABILITATION ASSOC OF THE NORTHWEST INC",
-      "status": "ACTIVE",
-      "verification_tier": "TIER_1_AUDITED",
-      "audit_verified": true,
-      "audit_signals": [
-        "IRS_EO_BMF_ACTIVE_501C3",
-        "IRS_AUTO_REVOCATION_CLEAN",
-        "IRS_BMF_NTEE_F220",
-        "IRS_BMF_REVENUE_REPORTED",
-        "IRS_BMF_ASSETS_REPORTED"
-      ],
-      "location": {
-        "country_iso2": "US",
-        "admin1_state_province": "OR",
-        "admin2_county_district": null,
-        "locality_city_town": "PORTLAND"
-      },
-      "website": null,
-      "source_authority": "IRS EO BMF (eo_or.csv)",
-      "last_verified_utc": "2026-11-23T16:15:20.822Z",
-      "ein": "237098400",
-      "ntee_code": "F220",
-      "subsection_code": 3,
-      "ruling_date": "1971-03-01",
-      "revenue_amt": 71122610,
-      "asset_amt": 64816832,
-      "income_amt": 71216984,
-      "integrity_sha256": "192e40a43c69c78fb650b6a134f377b84e1f81c1d83719dc7a32c7592862b5ac"
     }
   ]
 }
