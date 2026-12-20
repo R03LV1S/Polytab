@@ -3,6 +3,56 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "705",
+      "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+      "category": "Environmental",
+      "organization": "Verification Pending",
+      "location": "Turkey",
+      "summary": "Community Radar current event: \"Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).\" (GDACS (EU JRC), 2026-12-19). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
+      "plainSummary": "• Cause: Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDACS (EU JRC)",
+        "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+        "publishedAt": "2026-12-19T21:57:25.000Z",
+        "discoveredAt": "2026-12-20T03:42:35.434Z",
+        "proposedPairing": null,
+        "dedupeHash": "8424d1b654173b70eb3526af64111d50dbfcbe08bdd82471ca1ba594eb647291"
+      }
+    },
+    {
+      "id": "706",
+      "title": "Magnitude 5.8 earthquake — 34 km ESE of Erciş, Turkey",
+      "category": "Environmental",
+      "organization": "Verification Pending",
+      "location": "34 km ESE of Erciş, Turkey",
+      "summary": "Community Radar current event: \"Magnitude 5.8 earthquake — 34 km ESE of Erciş, Turkey\" (USGS Significant Earthquakes, 2026-12-19). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
+      "plainSummary": "• Cause: Magnitude 5.8 earthquake — 34 km ESE of Erciş, Turkey\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "USGS Significant Earthquakes",
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+        "publishedAt": "2026-12-19T21:36:22.332Z",
+        "discoveredAt": "2026-12-20T03:42:35.609Z",
+        "proposedPairing": null,
+        "dedupeHash": "e4637f83999fdcc6049dd247a480a1812790d3431a0e52df1acfa108b1736491"
+      }
+    },
+    {
       "id": "704",
       "title": "School proprietress calls for greater support for children with developmental disabilities – Ghanamma . com",
       "category": "Classrooms",
@@ -1643,64 +1693,6 @@
         "proposedPairing": null,
         "dedupeHash": "f4740d119d2d1b990f1e5f029a9784022bb2c59043f8cf1a4f28b6502f5bd31f"
       }
-    },
-    {
-      "id": "646",
-      "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
-      "category": "Environmental",
-      "organization": "World Central Kitchen",
-      "location": "FL — Indian River (County)",
-      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-11-24). Proposed pairing with verified organization World Central Kitchen (Projects bounty #505) — pending governance verification.",
-      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4956 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "FEMA OpenFEMA (public domain)",
-        "sourceUrl": "https://www.fema.gov/disaster/4956",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
-        "discoveredAt": "2026-11-25T16:48:47.261Z",
-        "proposedPairing": {
-          "bountyId": "505",
-          "organization": "World Central Kitchen",
-          "keywordMatches": 5
-        },
-        "dedupeHash": "63dcdcec5a98d21beda2337e404c140a23ddcd0390c0e695701052de3ac06cf2"
-      }
-    },
-    {
-      "id": "642",
-      "title": "Childhood Cancer Survivor Harper on Hope , Healing and Giving Back",
-      "category": "Accessibility & Universal Design",
-      "organization": "Fisher House Foundation",
-      "location": "United States",
-      "summary": "Community Radar current event: \"Childhood Cancer Survivor Harper on Hope , Healing and Giving Back\" (GDELT (curetoday.com), 2026-11-25). Proposed pairing with verified organization Fisher House Foundation (Projects bounty #509) — pending governance verification.",
-      "plainSummary": "• Cause: Childhood Cancer Survivor Harper on Hope , Healing and Giving Back\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.curetoday.com/view/childhood-cancer-survivor-harper-on-hope-healing-and-giving-back (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (curetoday.com)",
-        "sourceUrl": "https://www.curetoday.com/view/childhood-cancer-survivor-harper-on-hope-healing-and-giving-back",
-        "publishedAt": "2026-11-25T00:45:00.000Z",
-        "discoveredAt": "2026-11-25T01:55:44.927Z",
-        "proposedPairing": {
-          "bountyId": "509",
-          "organization": "Fisher House Foundation",
-          "keywordMatches": 4
-        },
-        "dedupeHash": "27b73942870cd0572f2642adeebaaf6159ad7d1429ba37c64ac2656968d211ad"
-      }
     }
   ],
   "processedHashes": [
@@ -1807,7 +1799,9 @@
     "28c2ed23574511975baeac930670725a41234a45b8e2afb5779b0f32429c7a93",
     "662dacee1daa5e5829a9eb242269af22f319552b306accf74cb96b3ec94f6d7a",
     "aad258bce80002468ce3e622f682c6747b8581b73218a000441392de7681046f",
-    "05f6c0024ce6cbfaea1ff0e38856b0b407555a7724a6e9086295a7c1eaaefafb"
+    "05f6c0024ce6cbfaea1ff0e38856b0b407555a7724a6e9086295a7c1eaaefafb",
+    "8424d1b654173b70eb3526af64111d50dbfcbe08bdd82471ca1ba594eb647291",
+    "e4637f83999fdcc6049dd247a480a1812790d3431a0e52df1acfa108b1736491"
   ],
-  "nextId": 705
+  "nextId": 707
 }
