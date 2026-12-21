@@ -233,3 +233,11 @@ Owner/lead: PolyTab SME session. Mandate: "proceed with your recommendations/pla
 - [x] Probe drift owned: first probe checked it.campaignType instead of _polytab.campaignType → misleading "all 32,758 missing"; corrected via test-source read + targeted probe → true scope = 9 items
 - [x] STOP + handoff per owner: AGENT_HANDOFF.md item 15 written + SSOT manifest rebuilt (S11) + this entry; push WITHHELD pending owner decision on the 9 items (normalize / remove / investigate) — do NOT push red
 - [x] Model policy grep (Dec 20 global update): no iceman/inkling references in PolyTab — clean, nothing to change in-repo
+
+## Phase W — FEMA 9-item normalization + discover-orgs hardening (2026-12-21, owner delegated the decision)
+- [x] Root cause confirmed: discover-orgs.js toFeedItem wrote feed items without campaignType/parentCategory (hardcoded Accessibility fallback); discover-orgs.yml gated pre-mutation only -> bfcd59e landed post-gate
+- [x] Decision: normalize (not remove) - real FEMA data, honest-zero, zero-coordinate
+- [x] feed.json 512-520: campaignType open_ended + parentCategory Charities + category Environmental (deterministic categoryFor)
+- [x] Forward-fix: discover-orgs emits both fields + categoryFor fallback; discover-events Environmental += wildfires; discover-orgs.yml post-mutation gate before commit
+- [x] Gates: identity guard PASS | verifier PASS 0/0 (32,316 orgs / 278 shards / 32,758 items) | gate-check PASS -> GATE: PASS
+- [x] Pushed 6af5c58 (Pages 50705110452 SUCCESS 3m15s) + a6e47b9 (handoff item 16 + SSOT rebuild, Pages green)
