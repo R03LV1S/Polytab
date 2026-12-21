@@ -79,7 +79,7 @@ const CATEGORY_RULES = [
   },
   {
     category: "Environmental",
-    keywords: ["earthquake", "flood", "hurricane", "wildfire", "typhoon", "drought",
+    keywords: ["earthquake", "flood", "hurricane", "wildfire", "wildfires", "typhoon", "drought",
       "landslide", "volcano", "cyclone", "storm", "tsunami", "famine", "disaster"]
   },
   {

@@ -37,6 +37,8 @@ jobs:
         run: node scripts/discover-orgs.js
       - name: Generate feeds
         run: node scripts/generate-feeds.js
+      - name: Post-mutation gate (validate the tree about to be committed - fail closed)
+        run: node scripts/gate-check.js
       - name: Commit new orgs and feeds
         run: |
           git config user.name "polytab-bot"

@@ -96,7 +96,9 @@ function toFeedItem(block) {
       lat: block.lat,
       lng: block.lng,
       website: block.website || null,
-      socials: block.socials || {}
+      socials: block.socials || {},
+      parentCategory: "Charities",
+      campaignType: "open_ended"
     }
   };
 }
@@ -139,7 +141,7 @@ async function main() {
   const focusMatches = discovered.map(c => ({
     name: c.organization,
     title: c.event.headline,
-    category: c.event.category || "Accessibility & Universal Design",
+    category: c.event.category || de.categoryFor(c.event.headline + " " + (c.event.location || "")),
     location: c.event.location || "Global",
     summary: "Discovered via free public source " + c.event.sourceName + ": " + c.event.headline,
     whatIsBroken: "Community action needed around: " + c.event.headline,
