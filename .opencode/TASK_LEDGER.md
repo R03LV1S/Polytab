@@ -225,3 +225,11 @@ Owner/lead: PolyTab SME session. Mandate: "proceed with your recommendations/pla
 - [x] MAJOR-3 documented, NOT changed: ingest-audit-log.json merkle 20cffed3 is the pre-gate 16:55 ingest-cycle record; the AN-removal resync legitimately changed the committed merkle to f016bac3 afterward. Audit log is a historical record; re-running ingest to force a match would re-fetch live sources (fresh drift risk). No gate checks it.
 - [x] NIT-1 (withheld records console-only, not persisted per-record) + NIT-2 (commit-message "byte-identical" phrasing): noted, deferred as follow-ups
 - [x] Remediation committed ae60ed6 (8 files, +82/-20); gates green (guard PASS, verifier PASS 0/0, gate-check PASS 6 suites)
+
+## Phase V — push rejected → rebase → gate red → HANDOFF (2026-12-20, owner: "prepare a handoff")
+- [x] Push of ae60ed6+4df3308 REJECTED (non-fast-forward): origin +34 commits Dec 18→20 (gated cron cycles + license change b3f1896 PolyForm-Noncommercial + commercial dual-license — owner visibility)
+- [x] Rebased onto b3f1896 (backup branch safe/pre-rebase-4df3308); XML feed conflicts (origin regenerated ~11x with old TZ code) resolved by REGENERATING from merged feed.json with fixed UTC code → 32,758 items (+9); local = a0d5fab + 2f6064f
+- [x] Merged-tree gates: verifier PASS 0/0 (32,316 orgs / 278 shards / 122 dirs) BUT gate-check FAIL test:campaign-schema — 9 items 512-520 (FEMA disaster declarations, polytab-bot bfcd59e Dec 20 06:41Z) missing _polytab.campaignType + parentCategory; discover-* UNGATED (documented backlog) → origin Pages failing since bfcd59e, live site stale; source script unconfirmed (discover-events.js says promotion "never automatic" — possible governance violation)
+- [x] Probe drift owned: first probe checked it.campaignType instead of _polytab.campaignType → misleading "all 32,758 missing"; corrected via test-source read + targeted probe → true scope = 9 items
+- [x] STOP + handoff per owner: AGENT_HANDOFF.md item 15 written + SSOT manifest rebuilt (S11) + this entry; push WITHHELD pending owner decision on the 9 items (normalize / remove / investigate) — do NOT push red
+- [x] Model policy grep (Dec 20 global update): no iceman/inkling references in PolyTab — clean, nothing to change in-repo
