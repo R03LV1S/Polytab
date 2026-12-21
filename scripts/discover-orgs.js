@@ -1,25 +1,21 @@
-// GitHub Action script: discover and verify orgs focused on
-// disabled community, sick children, orphans, cancer, leukemia, pediatric health.
-// Emits blocks in the EXACT same JSON format as the curated blocks,
-// then merges them into docs/feed.json as JSON Feed items with _polytab.
-// Runs on free tier (unlimited minutes on public repos) — zero cost.
+// GitHub Action script: discover mission-relevant current events from FREE
+// public feeds and PROPOSE pairings with verified organizations in feed.json.
+// Writes PROPOSED blocks to the Event Radar queue (docs/data/event-queue.json) -
+// it NEVER writes to feed.json (Projects). Promotion out of the queue is a
+// human/governance decision (spec: docs/egm/specs/discover-orgs-propose-only/).
+// Runs on free tier (unlimited minutes on public repos) - zero cost.
 
 const fs = require("fs");
 const path = require("path");
 const de = require("./discover-events.js");
 
 const FEED_PATH = path.join(__dirname, "..", "docs", "feed.json");
-const SITE_URL = "https://polytab.store";
+const QUEUE_PATH = path.join(__dirname, "..", "docs", "data", "event-queue.json");
 
-const VALID_CATEGORIES = [
-  "Accessibility & Universal Design",
-  "Campus Grounds",
-  "Athletics",
-  "Classrooms",
-  "Arts & Clubs",
-  "Civic Tech",
-  "Environmental"
-];
+// Mirrors discover-events.js (shared queue contract; keep in sync by review).
+const ID_START = 601;              // radar ID series (never collides with curated 1-420 / org-discovery 501+)
+const MAX_QUEUE_ITEMS = 60;
+const MAX_PROCESSED_HASHES = 2000;
 
 const FOCUS_KEYWORDS = [
   "disability", "disabled", "accessibility", "assistive", "wheelchair",
@@ -38,70 +34,6 @@ const CRITERIA = {
   maxOverheadRatio: 0.25,        // max 25% overhead
   minProgramRatio: 0.70          // min 70% program spending
 };
-
-// All unclaimed bounties route to the placeholder wallet (page ships donation-locked)
-const ESCROW_WALLET = "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08";
-function walletFor(_id) {
-  return ESCROW_WALLET;
-}
-
-// Convert a discovered org into the EXACT block schema (15 fields, same order as curated blocks)
-function toBlock(org, id) {
-  const category = VALID_CATEGORIES.includes(org.category) ? org.category : "Accessibility & Universal Design";
-  return {
-    id: String(id),
-    title: org.title,
-    category: category,
-    organization: org.name,
-    location: org.location,
-    summary: org.summary,
-    plainSummary: [
-      "• Cause: " + org.whatIsBroken,
-      "• Resolution: " + org.whatWillBeDone,
-      "• Proof: " + org.proof
-    ].join("\n"),
-    votePriceUSD: org.votePriceUSD || 0.50,
-    targetUSD: org.targetUSD || 500.00,
-    fundedUSD: 0,   // ALWAYS zero until real on-chain votes
-    votesCount: 0,  // ALWAYS zero until real on-chain votes
-    wallet: walletFor(id),
-    status: "Active",
-    lat: org.lat,
-    lng: org.lng,
-    website: org.website || null,
-    socials: org.socials || {}
-  };
-}
-
-// Convert a block into the exact JSON Feed item shape used by docs/feed.json
-function toFeedItem(block) {
-  return {
-    id: block.id,
-    title: block.title,
-    content_html: "<p>" + block.summary + "</p>",
-    url: SITE_URL + "/#" + block.id,
-    date_published: new Date().toISOString(),
-    _polytab: {
-      category: block.category,
-      organization: block.organization,
-      location: block.location,
-      summary: block.summary,
-      plainSummary: block.plainSummary,
-      votePriceUSD: block.votePriceUSD,
-      targetUSD: block.targetUSD,
-      fundedUSD: 0,
-      votesCount: 0,
-      contract: block.wallet,
-      status: "Active",
-      lat: block.lat,
-      lng: block.lng,
-      website: block.website || null,
-      socials: block.socials || {},
-      parentCategory: "Charities",
-      campaignType: "open_ended"
-    }
-  };
-}
 
 async function discoverOrgs() {
   // Wire the FREE public sources (GDELT, FEMA OpenFEMA, GDACS, USGS) — the same
@@ -133,43 +65,64 @@ async function discoverOrgs() {
   return candidates;
 }
 
+// Pure planning step (offline-tested): turn discovered candidates into Proposed
+// queue blocks with dedupe + monotonic ids. No I/O; never mutates the queue.
+function planQueueBlocks(discovered, queue, maxNew) {
+  const items = Array.isArray(queue.items) ? queue.items : [];
+  const processed = new Set(Array.isArray(queue.processedHashes) ? queue.processedHashes : []);
+  const queued = new Set(items.map(i => i.radar && i.radar.dedupeHash).filter(Boolean));
+  let nextId = Math.max(ID_START, Number(queue.nextId) || 0, ...items.map(i => (parseInt(i.id) || 0) + 1));
+  const cap = maxNew === undefined ? de.MAX_NEW_PER_RUN : maxNew;
+  const blocks = [];
+  if (cap > 0) {
+    for (const c of discovered) {
+      const ev = c.event || {};
+      const hash = de.sha256(de.normalizeTitle(ev.headline) + "|" + de.normalizeTitle(ev.location || ""));
+      if (processed.has(hash) || queued.has(hash)) continue;
+      processed.add(hash);
+      queued.add(hash);
+      const pairing = { bountyId: c.bountyId, organization: c.organization, score: c.score };
+      blocks.push(de.toQueueBlock({ ...ev, hash, pairing }, nextId++));
+      if (blocks.length >= cap) break;
+    }
+  }
+  return { blocks, nextId, processedHashes: [...processed].slice(-MAX_PROCESSED_HASHES) };
+}
+
 async function main() {
-  const feed = JSON.parse(fs.readFileSync(FEED_PATH, "utf8"));
-  const existingIds = new Set(feed.items.map(i => String(i.id)));
+  // Load the radar queue. Seed ONLY when absent: a corrupt read must never
+  // silently reset the queue that the radar pipeline shares with us.
+  let queue;
+  if (fs.existsSync(QUEUE_PATH)) {
+    queue = JSON.parse(fs.readFileSync(QUEUE_PATH, "utf8")); // throws loudly on corrupt JSON
+  } else {
+    queue = { version: 1, description: "", items: [], processedHashes: [], nextId: ID_START };
+  }
+  if (!Array.isArray(queue.items)) queue.items = [];
+  if (!Array.isArray(queue.processedHashes)) queue.processedHashes = [];
 
   const discovered = await discoverOrgs();
-  const focusMatches = discovered.map(c => ({
-    name: c.organization,
-    title: c.event.headline,
-    category: c.event.category || de.categoryFor(c.event.headline + " " + (c.event.location || "")),
-    location: c.event.location || "Global",
-    summary: "Discovered via free public source " + c.event.sourceName + ": " + c.event.headline,
-    whatIsBroken: "Community action needed around: " + c.event.headline,
-    whatWillBeDone: "Verified partner organization " + c.organization + " converts the event into a fundable civic outcome.",
-    proof: c.event.url,
-    targetUSD: 500,
-    lat: null,
-    lng: null
-  }));
+  const plan = planQueueBlocks(discovered, queue);
 
-  // Auto-discovered orgs get IDs starting at 501 (curated blocks use 1-420)
-  let next = 501;
-  const newBlocks = [];
-  for (const org of focusMatches) {
-    while (existingIds.has(String(next))) next++;
-    const block = toBlock(org, next);
-    existingIds.add(block.id);
-    newBlocks.push(block);
-    next++;
-  }
-
-  if (newBlocks.length > 0) {
-    feed.items = feed.items.concat(newBlocks.map(toFeedItem));
-    fs.writeFileSync(FEED_PATH, JSON.stringify(feed, null, 2));
-    console.log("Added " + newBlocks.length + " blocks. Total items: " + feed.items.length);
+  if (plan.blocks.length > 0) {
+    // HONEST-ZERO GUARD (mirrors discover-events.js main): hard fail before writing
+    for (const b of plan.blocks) {
+      if (b.fundedUSD !== 0 || b.votesCount !== 0 || b.status !== "Proposed" || b.lat !== null || b.lng !== null) {
+        throw new Error("Honest-zero violation in " + b.id + " (metrics/coords/status must be zero/null/Proposed)");
+      }
+    }
+    queue.items = plan.blocks.concat(queue.items).slice(0, MAX_QUEUE_ITEMS);
+    queue.nextId = plan.nextId;
+    queue.processedHashes = plan.processedHashes;
+    fs.writeFileSync(QUEUE_PATH, JSON.stringify(queue, null, 2));
+    console.log("Added " + plan.blocks.length + " paired proposal(s). Queue: " + queue.items.length + " items. Promotion to Projects remains manual.");
   } else {
-    console.log("No new verified focus-area orgs found.");
+    console.log("No new paired events for the queue.");
   }
 }
 
-main().catch(e => { console.error(e); process.exit(1); });
+if (require.main === module) {
+  main().catch(e => { console.error(e); process.exit(1); });
+}
+
+module.exports = { planQueueBlocks, discoverOrgs, QUEUE_PATH, FEED_PATH, ID_START, MAX_QUEUE_ITEMS };

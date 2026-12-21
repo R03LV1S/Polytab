@@ -7,10 +7,11 @@ const fs = require("fs");
 const path = require("path");
 const {
   stripTags, parseRssItems, parseGdeltDate, categoryFor, walletFor,
-  proposePairing, toQueueBlock, normalizeTitle,
+  proposePairing, toQueueBlock, normalizeTitle, sha256,
   isFocus, isRecent, gdacsLocation, MAX_EVENT_AGE_DAYS, GDELT_QUERIES,
   GDELT_QUERIES_PER_RUN, gdeltQueriesForRun, femaRowsToEvents
 } = require(path.join(__dirname, "..", "scripts", "discover-events.js"));
+const { planQueueBlocks } = require(path.join(__dirname, "..", "scripts", "discover-orgs.js"));
 
 let passed = 0, failed = 0;
 function test(name, fn) {
@@ -250,6 +251,43 @@ test("FEMA: dedupes per county rows by disaster number, builds a mission-relevan
   assert.ok(/DR-4955-FL/.test(evs[0].headline));
   assert.ok(evs[0].date === "2026-10-27T00:00:00.000Z");
   assert.ok(/Florida/.test(String(evs[0].location || "")));
+});
+
+// --- discover-orgs propose-only planner: pairs land in the radar queue, never Projects ---
+test("planQueueBlocks: paired event -> one Proposed honest-zero block with pairing provenance", () => {
+  const queue = { items: [], processedHashes: [], nextId: 700 };
+  const discovered = [{
+    score: 3, organization: "Example Org", bountyId: "42",
+    event: { headline: "Severe Storm hits Kansas", sourceName: "FEMA OpenFEMA (public domain)", url: "https://www.fema.gov/disaster/1", date: "2026-12-20T00:00:00.000Z", location: "KS - Example County" }
+  }];
+  const plan = planQueueBlocks(discovered, queue, 25);
+  assert.strictEqual(plan.blocks.length, 1);
+  const b = plan.blocks[0];
+  assert.strictEqual(b.id, "700");
+  assert.strictEqual(b.status, "Proposed");
+  assert.strictEqual(b.fundedUSD, 0);
+  assert.strictEqual(b.votesCount, 0);
+  assert.strictEqual(b.lat, null);
+  assert.strictEqual(b.lng, null);
+  assert.deepStrictEqual(b.radar.proposedPairing, { bountyId: "42", organization: "Example Org", keywordMatches: 3 });
+  assert.strictEqual(b.category, "Environmental", "hazard headline must classify via categoryFor");
+  assert.strictEqual(plan.nextId, 701);
+});
+
+test("planQueueBlocks: dedupes against processed hashes and already-queued blocks", () => {
+  const ev = { headline: "Flood in Example County", sourceName: "FEMA OpenFEMA (public domain)", url: "https://www.fema.gov/disaster/2", date: "2026-12-20T00:00:00.000Z", location: "CO" };
+  const hash = sha256(normalizeTitle(ev.headline) + "|" + normalizeTitle(ev.location));
+  const c = { score: 2, organization: "A", bountyId: "1", event: ev };
+  assert.strictEqual(planQueueBlocks([c], { items: [], processedHashes: [hash], nextId: 700 }, 25).blocks.length, 0);
+  assert.strictEqual(planQueueBlocks([c], { items: [{ id: "5", radar: { dedupeHash: hash } }], processedHashes: [], nextId: 700 }, 25).blocks.length, 0);
+});
+
+test("planQueueBlocks: caps new blocks, keeps ids monotonic, guards maxNew <= 0", () => {
+  const mk = n => ({ organization: "O", bountyId: "1", score: 2, event: { headline: "Storm " + n, sourceName: "s", url: "u" + n, date: null, location: "L" + n } });
+  const plan = planQueueBlocks([mk(1), mk(2), mk(3)], { items: [{ id: "707" }], processedHashes: [], nextId: 707 }, 2);
+  assert.deepStrictEqual(plan.blocks.map(b => b.id), ["708", "709"]);
+  assert.strictEqual(plan.nextId, 710);
+  assert.strictEqual(planQueueBlocks([mk(4)], { items: [], processedHashes: [], nextId: 700 }, 0).blocks.length, 0);
 });
 
 console.log("\n" + passed + " passed, " + failed + " failed");

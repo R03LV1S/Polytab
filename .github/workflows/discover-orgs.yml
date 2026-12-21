@@ -1,4 +1,4 @@
-name: Discover Verified Organizations
+name: Discover Org Pairings (propose-only)
 
 # COST SAFETY: free/public sources only. Keep repo public and set GitHub billing spending limit to $0.
 # If any action may incur charges, stop runs and wait for free quota/tokens to replenish.
@@ -29,25 +29,23 @@ jobs:
           node-version: 20
       - name: Integrity gate (identity guard + verifier + 6 suites - fail closed)
         run: node scripts/gate-check.js
-      - name: Discover and verify orgs
+      - name: Discover events and propose org pairings (never writes Projects)
         env:
           CHARITY_NAV_API_KEY: ${{ secrets.CHARITY_NAV_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: node scripts/discover-orgs.js
-      - name: Generate feeds
-        run: node scripts/generate-feeds.js
       - name: Post-mutation gate (validate the tree about to be committed - fail closed)
         run: node scripts/gate-check.js
-      - name: Commit new orgs and feeds
+      - name: Commit radar queue proposals
         run: |
           git config user.name "polytab-bot"
           git config user.email "polytab-bot@users.noreply.github.com"
-          git add docs/
+          git add docs/data/event-queue.json
           if git diff --cached --quiet; then
-            echo "No new orgs found"
+            echo "No new proposals"
             exit 0
           fi
-          git commit -m "Auto-discover verified organizations + feeds"
+          git commit -m "Radar queue: propose org-paired events"
           git pull --rebase --autostash origin main || true
           git push origin HEAD:main
