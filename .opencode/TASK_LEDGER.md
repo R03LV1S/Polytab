@@ -241,3 +241,11 @@ Owner/lead: PolyTab SME session. Mandate: "proceed with your recommendations/pla
 - [x] Forward-fix: discover-orgs emits both fields + categoryFor fallback; discover-events Environmental += wildfires; discover-orgs.yml post-mutation gate before commit
 - [x] Gates: identity guard PASS | verifier PASS 0/0 (32,316 orgs / 278 shards / 32,758 items) | gate-check PASS -> GATE: PASS
 - [x] Pushed 6af5c58 (Pages 50705110452 SUCCESS 3m15s) + a6e47b9 (handoff item 16 + SSOT rebuild, Pages green)
+
+## Phase X — discover-orgs propose-only, EGM cycle (2026-12-21, owner delegated)
+- [x] EGM: brief + design draft (docs/egm/specs/discover-orgs-propose-only/) -> inline Goldfish review (docs/egm/reports/2026-12-21_REVIEW_discover-orgs-propose-only.md) APPROVE-WITH-CHANGES -> owner delegation approval
+- [x] discover-orgs.js: planQueueBlocks() (pure, exported) -> writes Proposed blocks to docs/data/event-queue.json; dedupe (processedHashes + queued hashes), monotonic 601+ ids, cap 25/run, queue cap 60, honest-zero hard-fail, ENOENT-only seeding; feed-writing half removed; require.main guard
+- [x] discover-orgs.yml: propose-only name, no feed generation, commits only the queue, pre-run + post-mutation gates kept
+- [x] tests/event-radar.test.js +3 (schema/provenance, dedupe, cap/ids/maxNew guard) -> 25/25
+- [x] Review findings applied: HIGH-1 corrupt-read re-seed (fixed), MEDIUM-2 maxNew<=0 (fixed), MEDIUM-1 shared-queue race (documented), LOW-3 discover-events seed-on-error (follow-up)
+- [x] Gate PASS; push rebased over escrow-watchdog cron commit; pushed 29e1355; Pages green
