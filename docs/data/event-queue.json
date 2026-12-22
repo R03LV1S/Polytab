@@ -3,6 +3,35 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "707",
+      "title": "CDC Releases Plan to Regain U.S. Measles Elimination Status",
+      "category": "Civic Tech",
+      "organization": "Fisher House Foundation",
+      "location": "United States",
+      "summary": "Community Radar current event: \"CDC Releases Plan to Regain U.S. Measles Elimination Status\" (CDC Online Newsroom, 2026-12-22). Proposed pairing with verified organization Fisher House Foundation (Projects bounty #507) — pending governance verification.",
+      "plainSummary": "• Cause: CDC Releases Plan to Regain U.S. Measles Elimination Status\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=767280 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "CDC Online Newsroom",
+        "sourceUrl": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=767280",
+        "publishedAt": "2026-12-22T10:00:00.000Z",
+        "discoveredAt": "2026-12-22T22:47:26.441Z",
+        "proposedPairing": {
+          "bountyId": "507",
+          "organization": "Fisher House Foundation",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "0b5bfbc57be0a1409825427ab117e8ec6d244da4aebedef07cafecebfb2f1678"
+      }
+    },
+    {
       "id": "705",
       "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
       "category": "Environmental",
@@ -1668,31 +1697,6 @@
         },
         "dedupeHash": "d2654326f4ec3dc64bba7b93b7630de08f5f1d32190ecd5d0888a3ab2b710628"
       }
-    },
-    {
-      "id": "647",
-      "title": "A Bangladeshi orphanage built on compassion struggles to keep its doors open",
-      "category": "Classrooms",
-      "organization": "Verification Pending",
-      "location": "China",
-      "summary": "Community Radar current event: \"A Bangladeshi orphanage built on compassion struggles to keep its doors open\" (GDELT (asianews.network), 2026-11-25). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
-      "plainSummary": "• Cause: A Bangladeshi orphanage built on compassion struggles to keep its doors open\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://asianews.network/a-bangladeshi-orphanage-built-on-compassion-struggles-to-keep-its-doors-open/ (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (asianews.network)",
-        "sourceUrl": "https://asianews.network/a-bangladeshi-orphanage-built-on-compassion-struggles-to-keep-its-doors-open/",
-        "publishedAt": "2026-11-25T05:45:00.000Z",
-        "discoveredAt": "2026-11-26T01:34:48.292Z",
-        "proposedPairing": null,
-        "dedupeHash": "f4740d119d2d1b990f1e5f029a9784022bb2c59043f8cf1a4f28b6502f5bd31f"
-      }
     }
   ],
   "processedHashes": [
@@ -1801,7 +1805,8 @@
     "aad258bce80002468ce3e622f682c6747b8581b73218a000441392de7681046f",
     "05f6c0024ce6cbfaea1ff0e38856b0b407555a7724a6e9086295a7c1eaaefafb",
     "8424d1b654173b70eb3526af64111d50dbfcbe08bdd82471ca1ba594eb647291",
-    "e4637f83999fdcc6049dd247a480a1812790d3431a0e52df1acfa108b1736491"
+    "e4637f83999fdcc6049dd247a480a1812790d3431a0e52df1acfa108b1736491",
+    "0b5bfbc57be0a1409825427ab117e8ec6d244da4aebedef07cafecebfb2f1678"
   ],
-  "nextId": 707
+  "nextId": 708
 }
