@@ -3,6 +3,122 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "708",
+      "title": "Eric Trump cancer charity paid Mar - a - Lago record $232 , 000",
+      "category": "Accessibility & Universal Design",
+      "organization": "NAVY LEAGUE OF THE UNITED STATES NEWPORT RHODE ISLAND COUNCIL",
+      "location": "United States",
+      "summary": "Community Radar current event: \"Eric Trump cancer charity paid Mar - a - Lago record $232 , 000\" (GDELT (inquisitr.com), 2026-12-22). Proposed pairing with verified organization NAVY LEAGUE OF THE UNITED STATES NEWPORT RHODE ISLAND COUNCIL (Projects bounty #45688) — pending governance verification.",
+      "plainSummary": "• Cause: Eric Trump cancer charity paid Mar - a - Lago record $232 , 000\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.inquisitr.com/eric-trump-charity-mar-lago-bill/ (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (inquisitr.com)",
+        "sourceUrl": "https://www.inquisitr.com/eric-trump-charity-mar-lago-bill/",
+        "publishedAt": "2026-12-22T06:30:00.000Z",
+        "discoveredAt": "2026-12-23T13:09:06.994Z",
+        "proposedPairing": {
+          "bountyId": "45688",
+          "organization": "NAVY LEAGUE OF THE UNITED STATES NEWPORT RHODE ISLAND COUNCIL",
+          "keywordMatches": 4
+        },
+        "dedupeHash": "b0ba9cbd711a594d1f3ccc7e04fa60e9f701ccfa329487e52a7478bfe7595a6e"
+      }
+    },
+    {
+      "id": "709",
+      "title": "Harry Potter Daniel Radcliffe Says He Wont Redo Role , See Cursed Child",
+      "category": "Accessibility & Universal Design",
+      "organization": "Fisher House Foundation",
+      "location": "United States",
+      "summary": "Community Radar current event: \"Harry Potter Daniel Radcliffe Says He Wont Redo Role , See Cursed Child\" (GDELT (eonline.com), 2026-12-22). Proposed pairing with verified organization Fisher House Foundation (Projects bounty #501) — pending governance verification.",
+      "plainSummary": "• Cause: Harry Potter Daniel Radcliffe Says He Wont Redo Role , See Cursed Child\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.eonline.com/news/1439006/harry-potters-daniel-radcliffe-says-he-wont-redo-role-see-cursed-child (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (eonline.com)",
+        "sourceUrl": "https://www.eonline.com/news/1439006/harry-potters-daniel-radcliffe-says-he-wont-redo-role-see-cursed-child",
+        "publishedAt": "2026-12-22T06:30:00.000Z",
+        "discoveredAt": "2026-12-23T13:09:07.250Z",
+        "proposedPairing": {
+          "bountyId": "501",
+          "organization": "Fisher House Foundation",
+          "keywordMatches": 3
+        },
+        "dedupeHash": "4e867f921b7616d8e6e0178637b9626f05899644411b8f2535a220cd4f353653"
+      }
+    },
+    {
+      "id": "710",
+      "title": "Cancer research has been disrupted under Trump | Hawaii Tribune - Herald",
+      "category": "Accessibility & Universal Design",
+      "organization": "Polytab Community — Policy & Governance Votes",
+      "location": "United States",
+      "summary": "Community Radar current event: \"Cancer research has been disrupted under Trump | Hawaii Tribune - Herald\" (GDELT (hawaiitribune-herald.com), 2026-12-21). Proposed pairing with verified organization Polytab Community — Policy & Governance Votes (Projects bounty #93013) — pending governance verification.",
+      "plainSummary": "• Cause: Cancer research has been disrupted under Trump | Hawaii Tribune - Herald\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.hawaiitribune-herald.com/2026/12/21/nation-world-news/cancer-research-has-been-disrupted-under-trump/ (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (hawaiitribune-herald.com)",
+        "sourceUrl": "https://www.hawaiitribune-herald.com/2026/12/21/nation-world-news/cancer-research-has-been-disrupted-under-trump/",
+        "publishedAt": "2026-12-21T13:15:00.000Z",
+        "discoveredAt": "2026-12-23T13:09:07.523Z",
+        "proposedPairing": {
+          "bountyId": "93013",
+          "organization": "Polytab Community — Policy & Governance Votes",
+          "keywordMatches": 4
+        },
+        "dedupeHash": "d880b02cc87882e86ded4e179967421ec6ab0d3126ff898ce1268a153826186e"
+      }
+    },
+    {
+      "id": "711",
+      "title": "Experimental mRNA Vaccine Shrank Neuroblastoma Tumors About 70 % in Mice , but No Child Has Received It Yet",
+      "category": "Accessibility & Universal Design",
+      "organization": "Canine Companions",
+      "location": "United States",
+      "summary": "Community Radar current event: \"Experimental mRNA Vaccine Shrank Neuroblastoma Tumors About 70 % in Mice , but No Child Has Received It Yet\" (GDELT (medicaldaily.com), 2026-12-19). Proposed pairing with verified organization Canine Companions (Projects bounty #502) — pending governance verification.",
+      "plainSummary": "• Cause: Experimental mRNA Vaccine Shrank Neuroblastoma Tumors About 70 % in Mice , but No Child Has Received It Yet\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.medicaldaily.com/mrna-vaccine-neuroblastoma-mice-70-percent-482562 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (medicaldaily.com)",
+        "sourceUrl": "https://www.medicaldaily.com/mrna-vaccine-neuroblastoma-mice-70-percent-482562",
+        "publishedAt": "2026-12-19T01:00:00.000Z",
+        "discoveredAt": "2026-12-23T13:09:07.801Z",
+        "proposedPairing": {
+          "bountyId": "502",
+          "organization": "Canine Companions",
+          "keywordMatches": 4
+        },
+        "dedupeHash": "f46fb0c1ed231cc8739b04ca74a5cd0768ae8d0ae9558d66a1e765f79db5d1c8"
+      }
+    },
+    {
       "id": "707",
       "title": "CDC Releases Plan to Regain U.S. Measles Elimination Status",
       "category": "Civic Tech",
@@ -1581,122 +1697,6 @@
         },
         "dedupeHash": "91849077732d7eb61ea59032287d2fb7f953b82daea58edd41688b5bbe9802e4"
       }
-    },
-    {
-      "id": "651",
-      "title": "Audit finds $2 . 2M in errors while reviewing North Dakota Child Care Assistance Program",
-      "category": "Accessibility & Universal Design",
-      "organization": "Freedom Service Dogs of America",
-      "location": "United States",
-      "summary": "Community Radar current event: \"Audit finds $2 . 2M in errors while reviewing North Dakota Child Care Assistance Program\" (GDELT (inforum.com), 2026-11-25). Proposed pairing with verified organization Freedom Service Dogs of America (Projects bounty #306) — pending governance verification.",
-      "plainSummary": "• Cause: Audit finds $2 . 2M in errors while reviewing North Dakota Child Care Assistance Program\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.inforum.com/news/north-dakota/audit-finds-2-2m-in-errors-while-reviewing-north-dakota-child-care-assistance-program (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (inforum.com)",
-        "sourceUrl": "https://www.inforum.com/news/north-dakota/audit-finds-2-2m-in-errors-while-reviewing-north-dakota-child-care-assistance-program",
-        "publishedAt": "2026-11-25T02:15:00.000Z",
-        "discoveredAt": "2026-11-27T01:29:46.091Z",
-        "proposedPairing": {
-          "bountyId": "306",
-          "organization": "Freedom Service Dogs of America",
-          "keywordMatches": 3
-        },
-        "dedupeHash": "dbca8b691c9ba5466690a8a53e9981c84a4f9c369bab98b38a3c42c34ab423dc"
-      }
-    },
-    {
-      "id": "652",
-      "title": "Emmett native honors late son through new children book",
-      "category": "Accessibility & Universal Design",
-      "organization": "Room to Read",
-      "location": "United States",
-      "summary": "Community Radar current event: \"Emmett native honors late son through new children book\" (GDELT (idahopress.com), 2026-11-25). Proposed pairing with verified organization Room to Read (Projects bounty #105) — pending governance verification.",
-      "plainSummary": "• Cause: Emmett native honors late son through new children book\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: http://www.idahopress.com/emmett/news/emmett-native-honors-late-son-through-new-childrens-book/article_a906e97b-e9c2-439a-9ec6-0a9057f825fd.html (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (idahopress.com)",
-        "sourceUrl": "http://www.idahopress.com/emmett/news/emmett-native-honors-late-son-through-new-childrens-book/article_a906e97b-e9c2-439a-9ec6-0a9057f825fd.html",
-        "publishedAt": "2026-11-25T01:15:00.000Z",
-        "discoveredAt": "2026-11-27T01:29:46.328Z",
-        "proposedPairing": {
-          "bountyId": "105",
-          "organization": "Room to Read",
-          "keywordMatches": 3
-        },
-        "dedupeHash": "9daaba742a91e924a0b2733fbf35c2bceaef43e4845c7e7a3126565696680bc1"
-      }
-    },
-    {
-      "id": "653",
-      "title": "Special needs families face long waits , high costs",
-      "category": "Accessibility & Universal Design",
-      "organization": "The Hole in the Wall Gang Camp",
-      "location": "Malaysia",
-      "summary": "Community Radar current event: \"Special needs families face long waits , high costs\" (GDELT (thestar.com.my), 2026-11-25). Proposed pairing with verified organization The Hole in the Wall Gang Camp (Projects bounty #111) — pending governance verification.",
-      "plainSummary": "• Cause: Special needs families face long waits , high costs\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.thestar.com.my/news/nation/2026/11/25/special-needs-families-face-long-waits-high-costs (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (thestar.com.my)",
-        "sourceUrl": "https://www.thestar.com.my/news/nation/2026/11/25/special-needs-families-face-long-waits-high-costs",
-        "publishedAt": "2026-11-25T00:45:00.000Z",
-        "discoveredAt": "2026-11-27T01:29:46.537Z",
-        "proposedPairing": {
-          "bountyId": "111",
-          "organization": "The Hole in the Wall Gang Camp",
-          "keywordMatches": 2
-        },
-        "dedupeHash": "a1047dbf7fbe6e6d1bc3469dfdf8abcf7816f3ce4f4443ea1f7592ce80005db2"
-      }
-    },
-    {
-      "id": "654",
-      "title": "INTERACTIVE : More young children registered with learning disabilities amid greater awareness",
-      "category": "Accessibility & Universal Design",
-      "organization": "CHILDREN'S INTERNATIONAL LEARNING CENTRE (HAMILTON)",
-      "location": "Malaysia",
-      "summary": "Community Radar current event: \"INTERACTIVE : More young children registered with learning disabilities amid greater awareness\" (GDELT (thestar.com.my), 2026-11-25). Proposed pairing with verified organization CHILDREN'S INTERNATIONAL LEARNING CENTRE (HAMILTON) (Projects bounty #40297) — pending governance verification.",
-      "plainSummary": "• Cause: INTERACTIVE : More young children registered with learning disabilities amid greater awareness\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.thestar.com.my/news/nation/2026/11/25/interactive-more-young-children-registered-with-learning-disabilities-amid-greater-awareness (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (thestar.com.my)",
-        "sourceUrl": "https://www.thestar.com.my/news/nation/2026/11/25/interactive-more-young-children-registered-with-learning-disabilities-amid-greater-awareness",
-        "publishedAt": "2026-11-25T00:45:00.000Z",
-        "discoveredAt": "2026-11-27T01:29:46.779Z",
-        "proposedPairing": {
-          "bountyId": "40297",
-          "organization": "CHILDREN'S INTERNATIONAL LEARNING CENTRE (HAMILTON)",
-          "keywordMatches": 3
-        },
-        "dedupeHash": "d2654326f4ec3dc64bba7b93b7630de08f5f1d32190ecd5d0888a3ab2b710628"
-      }
     }
   ],
   "processedHashes": [
@@ -1806,7 +1806,11 @@
     "05f6c0024ce6cbfaea1ff0e38856b0b407555a7724a6e9086295a7c1eaaefafb",
     "8424d1b654173b70eb3526af64111d50dbfcbe08bdd82471ca1ba594eb647291",
     "e4637f83999fdcc6049dd247a480a1812790d3431a0e52df1acfa108b1736491",
-    "0b5bfbc57be0a1409825427ab117e8ec6d244da4aebedef07cafecebfb2f1678"
+    "0b5bfbc57be0a1409825427ab117e8ec6d244da4aebedef07cafecebfb2f1678",
+    "b0ba9cbd711a594d1f3ccc7e04fa60e9f701ccfa329487e52a7478bfe7595a6e",
+    "4e867f921b7616d8e6e0178637b9626f05899644411b8f2535a220cd4f353653",
+    "d880b02cc87882e86ded4e179967421ec6ab0d3126ff898ce1268a153826186e",
+    "f46fb0c1ed231cc8739b04ca74a5cd0768ae8d0ae9558d66a1e765f79db5d1c8"
   ],
-  "nextId": 708
+  "nextId": 712
 }
