@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T06:39:29.831Z",
+  "updated_at": "2026-12-23T14:27:37.192Z",
   "description": "Polytab verified charity master list. Captured from free public sources (ProPublica Nonprofit Explorer / IRS filings). Evidence-backed; no fabricated ratings. No coordinates or personal data.",
   "counts": {
-    "total": 498,
-    "with_recent_filing": 498
+    "total": 547,
+    "with_recent_filing": 547
   },
   "progress": {
-    "query_index": 1,
+    "query_index": 4,
     "pages": {
       "children disability": 0,
-      "pediatric cancer": 1,
-      "children hospital": 17,
+      "pediatric cancer": 0,
+      "children hospital": 20,
       "childhood leukemia": 0,
-      "orphan children": 0,
+      "orphan children": 1,
       "foster children": 0,
       "special needs children": 0,
       "autism children": 0,
@@ -329,6 +329,39 @@
       "captured_at": "2026-12-19T05:47:45.370Z"
     },
     {
+      "ein": "316027695",
+      "name": "Aladdin Shriners Hospital Association For Children Inc",
+      "city": "Grove City",
+      "state": "OH",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1942-07-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 13819726,
+      "income_amount": 6205558,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F316027695_202412_990_2026030223961282.pdf",
+        "total_revenue": 1016655,
+        "total_expenses": 976844,
+        "total_assets_eoy": 8821101,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/316027695",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:47.186Z"
+    },
+    {
       "ein": "770634034",
       "name": "All Blind Children Of Texas",
       "city": "Austin",
@@ -527,6 +560,39 @@
       "captured_at": "2026-12-18T13:28:19.484Z"
     },
     {
+      "ein": "956118986",
+      "name": "Anchors Guild Of Childrens Hospital Of Los Angeles",
+      "city": "Los Angeles",
+      "state": "CA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1957-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 1386,
+      "income_amount": 236,
+      "latest_filing": {
+        "tax_year": 2019,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=09_2019_prefixes_95-99%2F956118986_201902_990EZ_2019090416617044.pdf",
+        "total_revenue": 471,
+        "total_expenses": 0,
+        "total_assets_eoy": 1150,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/956118986",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2019)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:18.514Z"
+    },
+    {
       "ein": "990384215",
       "name": "Angkor Hospital For Children Inc",
       "city": "Putney",
@@ -558,6 +624,72 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-21T16:20:53.495Z"
+    },
+    {
+      "ein": "362170833",
+      "name": "Ann & Robert H Lurie Childrens Hospital Of Chicago",
+      "city": "Chicago",
+      "state": "IL",
+      "ntee_code": "E24Z",
+      "subsection_code": 3,
+      "ruling_date": "1923-04-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 12,
+      "asset_amount": 3706334514,
+      "income_amount": 3992126269,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F362170833_202408_990_2025082223669054.pdf",
+        "total_revenue": 1526366047,
+        "total_expenses": 1487076341,
+        "total_assets_eoy": 3553203774,
+        "reported_program_spend": 1360085882,
+        "program_expense_ratio": 0.915
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/362170833",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:06.328Z"
+    },
+    {
+      "ein": "363357006",
+      "name": "Ann & Robert H Lurie Childrens Hospital Of Chicago Foundation",
+      "city": "Chicago",
+      "state": "IL",
+      "ntee_code": "E110",
+      "subsection_code": 3,
+      "ruling_date": "1987-07-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 927211,
+      "income_amount": 74657355,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F363357006_202408_990_2025082223669930.pdf",
+        "total_revenue": 63227727,
+        "total_expenses": 61659201,
+        "total_assets_eoy": 2621341,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/363357006",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:25.415Z"
     },
     {
       "ein": "861763469",
@@ -921,6 +1053,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T13:29:05.821Z"
+    },
+    {
+      "ein": "311275888",
+      "name": "Association For The Benefit Concert For Childrens Hospital",
+      "city": "Columbus",
+      "state": "OH",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1989-09-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 1,
+      "income_amount": 41384,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F311275888_202506_990EZ_2026052724207998.pdf",
+        "total_revenue": 12600,
+        "total_expenses": 12600,
+        "total_assets_eoy": 1,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/311275888",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:16.846Z"
     },
     {
       "ein": "203310936",
@@ -1319,6 +1484,39 @@
       "captured_at": "2026-12-18T22:29:52.771Z"
     },
     {
+      "ein": "824232647",
+      "name": "Cajun Woodstock For St Jude Childrens Research Hospital",
+      "city": "Church Point",
+      "state": "LA",
+      "ntee_code": "H12",
+      "subsection_code": 3,
+      "ruling_date": "2024-02-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 8499,
+      "income_amount": 109234,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F824232647_202412_990EZ_2026052124194925.pdf",
+        "total_revenue": 63945,
+        "total_expenses": 68544,
+        "total_assets_eoy": 10443,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/824232647",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:22.815Z"
+    },
+    {
       "ein": "300087852",
       "name": "Cancer Free Kids Pediatric Cancer Research Alliance",
       "city": "Cincinnati",
@@ -1449,6 +1647,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T05:59:04.745Z"
+    },
+    {
+      "ein": "141878642",
+      "name": "Centennial Guild Of Childrens Hospital Los Angeles",
+      "city": "Los Angeles",
+      "state": "CA",
+      "ntee_code": "T11",
+      "subsection_code": 3,
+      "ruling_date": "2005-04-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 5536,
+      "income_amount": 785,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F141878642_202502_990EZ_2026061624339758.pdf",
+        "total_revenue": 785,
+        "total_expenses": 43143,
+        "total_assets_eoy": 5536,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/141878642",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:58.904Z"
     },
     {
       "ein": "461749201",
@@ -3959,6 +4190,39 @@
       "captured_at": "2026-12-17T13:51:20.898Z"
     },
     {
+      "ein": "946103587",
+      "name": "Childrens Hospital Little Jim Club Of San Francisco",
+      "city": "San Francisco",
+      "state": "CA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1955-08-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 553602,
+      "income_amount": 30000,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F946103587_202505_990_2026012223862145.pdf",
+        "total_revenue": 25102,
+        "total_expenses": 62999,
+        "total_assets_eoy": 602780,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/946103587",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:15.107Z"
+    },
+    {
       "ein": "951690977",
       "name": "Childrens Hospital Los Angeles",
       "city": "Los Angeles",
@@ -3990,6 +4254,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-19T05:47:43.067Z"
+    },
+    {
+      "ein": "953777340",
+      "name": "Childrens Hospital Los Angeles Medical Group Inc",
+      "city": "Los Angeles",
+      "state": "CA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1986-12-01",
+      "classification_codes": "5000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 124536091,
+      "income_amount": 279173131,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F953777340_202406_990_2025120923807034.pdf",
+        "total_revenue": 254291265,
+        "total_expenses": 252803537,
+        "total_assets_eoy": 124192229,
+        "reported_program_spend": 251918854,
+        "program_expense_ratio": 0.997
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/953777340",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:52.577Z"
     },
     {
       "ein": "310833936",
@@ -4056,6 +4353,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-22T23:36:55.603Z"
+    },
+    {
+      "ein": "316197894",
+      "name": "Childrens Hospital Medical Center Uninsured Loss Fund 2",
+      "city": "Cincinnati",
+      "state": "OH",
+      "ntee_code": "E24I",
+      "subsection_code": 3,
+      "ruling_date": "1979-01-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 157454,
+      "income_amount": 8,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F316197894_202506_990EZ_2026061624330134.pdf",
+        "total_revenue": 8,
+        "total_expenses": 395,
+        "total_assets_eoy": 157840,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/316197894",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:17.882Z"
     },
     {
       "ein": "721318421",
@@ -4223,6 +4553,39 @@
       "captured_at": "2026-12-22T23:37:12.921Z"
     },
     {
+      "ein": "363393780",
+      "name": "Childrens Hospital Of Chicago Faculty Practice Plan Inc",
+      "city": "Chicago",
+      "state": "IL",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1986-02-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 26828477,
+      "income_amount": 29543564,
+      "latest_filing": {
+        "tax_year": 2023,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F363393780_202308_990_2024080522767138.pdf",
+        "total_revenue": 26364441,
+        "total_expenses": 25781491,
+        "total_assets_eoy": 26063308,
+        "reported_program_spend": 26435949,
+        "program_expense_ratio": 1
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/363393780",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2023)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:10.047Z"
+    },
+    {
       "ein": "363357004",
       "name": "Childrens Hospital Of Chicago Medical Center",
       "city": "Chicago",
@@ -4386,6 +4749,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-22T23:37:11.428Z"
+    },
+    {
+      "ein": "540506321",
+      "name": "Childrens Hospital Of The Kings Daughters Inc",
+      "city": "Norfolk",
+      "state": "VA",
+      "ntee_code": "E240",
+      "subsection_code": 3,
+      "ruling_date": "1934-06-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 12,
+      "asset_amount": 1270930081,
+      "income_amount": 923129913,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F540506321_202406_990_2025052223441670.pdf",
+        "total_revenue": 665830718,
+        "total_expenses": 675991928,
+        "total_assets_eoy": 1159825174,
+        "reported_program_spend": 621558620,
+        "program_expense_ratio": 0.919
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/540506321",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:52.118Z"
     },
     {
       "ein": "391500075",
@@ -4716,6 +5112,72 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-19T21:46:18.528Z"
+    },
+    {
+      "ein": "546030369",
+      "name": "Childrens Hospital U W Adw Trust 05-500-6356638",
+      "city": "Dallas",
+      "state": "TX",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "2023-11-01",
+      "classification_codes": "1000",
+      "deductibility_code": 0,
+      "foundation_code": 4,
+      "asset_amount": 3836989,
+      "income_amount": 1356955,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F546030369_202506_990PF_2025112123781980.pdf",
+        "total_revenue": 304698,
+        "total_expenses": 38897,
+        "total_assets_eoy": 3557465,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/546030369",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:25.873Z"
+    },
+    {
+      "ein": "521619682",
+      "name": "Childrens House At Johns Hopkins Hospital Inc",
+      "city": "Baltimore",
+      "state": "MD",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1989-04-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 0,
+      "income_amount": 45914,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F521619682_202412_990_2026012023846656.pdf",
+        "total_revenue": -439582,
+        "total_expenses": 297631,
+        "total_assets_eoy": 277639,
+        "reported_program_spend": 2285,
+        "program_expense_ratio": 0.008
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/521619682",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:58.233Z"
     },
     {
       "ein": "882386324",
@@ -5213,6 +5675,39 @@
       "captured_at": "2026-12-17T13:51:24.639Z"
     },
     {
+      "ein": "43554536",
+      "name": "Dana-farber Childrens Hospital Cancer Care Inc",
+      "city": "Boston",
+      "state": "MA",
+      "ntee_code": "E022",
+      "subsection_code": 3,
+      "ruling_date": "2002-06-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 0,
+      "income_amount": 0,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F043554536_202409_990_2026012023850409.pdf",
+        "total_revenue": 0,
+        "total_expenses": 250724,
+        "total_assets_eoy": 0,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/43554536",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:01.210Z"
+    },
+    {
       "ein": "310672132",
       "name": "Dayton Childrens Hospital",
       "city": "Dayton",
@@ -5378,6 +5873,72 @@
       "captured_at": "2026-12-18T13:28:26.444Z"
     },
     {
+      "ein": "237294093",
+      "name": "Delta Delta Delta For Childrens Hospital Hematology Research",
+      "city": "Los Angeles",
+      "state": "CA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1971-12-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 2369,
+      "income_amount": 3915,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F237294093_202502_990EZ_2026050724166166.pdf",
+        "total_revenue": 8874,
+        "total_expenses": 8972,
+        "total_assets_eoy": 2646,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/237294093",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:17.409Z"
+    },
+    {
+      "ein": "840725877",
+      "name": "Delta Delta Delta Fund For The Childrens Hospital",
+      "city": "Aurora",
+      "state": "CO",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1977-03-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 0,
+      "income_amount": 0,
+      "latest_filing": {
+        "tax_year": 2018,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=03_2019_prefixes_81-84%2F840725877_201807_990EZ_2019031216168161.pdf",
+        "total_revenue": 14949,
+        "total_expenses": 14949,
+        "total_assets_eoy": 4601,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/840725877",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2018)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:19.617Z"
+    },
+    {
       "ein": "922280592",
       "name": "Dion Foundation For Children With Rare Diseases Inc",
       "city": "Marshfield",
@@ -5508,6 +6069,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T05:59:10.742Z"
+    },
+    {
+      "ein": "844801136",
+      "name": "Dr Ricardo Gutierrez Children S Hospital Foundation Inc",
+      "city": "Key Biscayne",
+      "state": "FL",
+      "ntee_code": "E22",
+      "subsection_code": 3,
+      "ruling_date": "2020-06-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 27106,
+      "income_amount": 7663,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "2",
+        "pdf_url": null,
+        "total_revenue": 30289,
+        "total_expenses": 27082,
+        "total_assets_eoy": 71890,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/844801136",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:04.527Z"
     },
     {
       "ein": "742577746",
@@ -5673,6 +6267,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-21T06:29:38.584Z"
+    },
+    {
+      "ein": "256893709",
+      "name": "Edna B Cole Tr Fbo St Judes Children Hospital",
+      "city": "Saint Louis",
+      "state": "MO",
+      "ntee_code": "T20",
+      "subsection_code": 3,
+      "ruling_date": "2008-10-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 475213,
+      "income_amount": 195466,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F256893709_202412_990PF_2025091923734056.pdf",
+        "total_revenue": 28256,
+        "total_expenses": 33640,
+        "total_assets_eoy": 471415,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/256893709",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:21.825Z"
     },
     {
       "ein": "391540021",
@@ -6003,6 +6630,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-19T21:45:33.914Z"
+    },
+    {
+      "ein": "956118993",
+      "name": "Flintridge Guild Of Childrens Hospital Of Los Angeles",
+      "city": "Los Angeles",
+      "state": "CA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1957-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 9824,
+      "income_amount": 210778,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F956118993_202502_990_2026020223879073.pdf",
+        "total_revenue": 119088,
+        "total_expenses": 124956,
+        "total_assets_eoy": 9824,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/956118993",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:14.488Z"
     },
     {
       "ein": "593352342",
@@ -7523,6 +8183,39 @@
       "captured_at": "2026-12-18T05:59:25.803Z"
     },
     {
+      "ein": "592810375",
+      "name": "Jessie E Hancock Tuw Fbo Miami Childrens Hospital Fdn",
+      "city": "Saint Louis",
+      "state": "MO",
+      "ntee_code": "T122",
+      "subsection_code": 3,
+      "ruling_date": "2000-01-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 2362040,
+      "income_amount": 759847,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F592810375_202501_990PF_2025112123769237.pdf",
+        "total_revenue": 93094,
+        "total_expenses": 145900,
+        "total_assets_eoy": 2159042,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/592810375",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:26.493Z"
+    },
+    {
       "ein": "650492343",
       "name": "Joe Dimaggio Childrens Hospital Foundation Inc",
       "city": "Hollywood",
@@ -7787,6 +8480,39 @@
       "captured_at": "2026-12-19T05:47:48.163Z"
     },
     {
+      "ein": "941610308",
+      "name": "Kings Guild Of The Valley Childrens Hospital",
+      "city": "Hanford",
+      "state": "CA",
+      "ntee_code": "E24Z",
+      "subsection_code": 3,
+      "ruling_date": "1957-09-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 193007,
+      "income_amount": 281338,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F941610308_202506_990_2026020223881038.pdf",
+        "total_revenue": 218218,
+        "total_expenses": 255649,
+        "total_assets_eoy": 215617,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/941610308",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:56.856Z"
+    },
+    {
       "ein": "510408147",
       "name": "Krysti Bingham Cerebral Palsy Foundation Inc",
       "city": "Stuart",
@@ -7884,6 +8610,72 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-21T16:20:58.654Z"
+    },
+    {
+      "ein": "596898410",
+      "name": "Laola K Bannan Uta Fbo All Childrens Hospital",
+      "city": "Dallas",
+      "state": "TX",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1988-03-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 1858072,
+      "income_amount": 406655,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F596898410_202507_990PF_2025120323786128.pdf",
+        "total_revenue": 182123,
+        "total_expenses": 135891,
+        "total_assets_eoy": 1858072,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/596898410",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:12.766Z"
+    },
+    {
+      "ein": "813400939",
+      "name": "Larue Carter Hospital Childrens Christmas Fund Inc",
+      "city": "Fishers",
+      "state": "IN",
+      "ntee_code": "O11",
+      "subsection_code": 3,
+      "ruling_date": "2016-09-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 28702,
+      "income_amount": 1,
+      "latest_filing": {
+        "tax_year": 2023,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F813400939_202312_990PF_2024112522930161.pdf",
+        "total_revenue": 1,
+        "total_expenses": 0,
+        "total_assets_eoy": 28702,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/813400939",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2023)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:01.770Z"
     },
     {
       "ein": "852626772",
@@ -8348,6 +9140,39 @@
       "captured_at": "2026-12-18T13:28:49.994Z"
     },
     {
+      "ein": "770003859",
+      "name": "Lucile Salter Packard Childrens Hospital At Stanford",
+      "city": "Palo Alto",
+      "state": "CA",
+      "ntee_code": "E240",
+      "subsection_code": 3,
+      "ruling_date": "1984-01-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 12,
+      "asset_amount": 4874750628,
+      "income_amount": 2890698902,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F770003859_202408_990_2025082223670637.pdf",
+        "total_revenue": 2778743275,
+        "total_expenses": 2641711665,
+        "total_assets_eoy": 4547589135,
+        "reported_program_spend": 2676413094,
+        "program_expense_ratio": 1
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/770003859",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:51.647Z"
+    },
+    {
       "ein": "133915116",
       "name": "Marjory S Rowley Trust Uw Fbo Orange County Cerebral Palsy Assn",
       "city": "Goshen",
@@ -8412,6 +9237,72 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T22:29:54.855Z"
+    },
+    {
+      "ein": "16067109",
+      "name": "Mary B Marston Trust Fbo Shriners Hospital For Crippled Children",
+      "city": "Dallas",
+      "state": "TX",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1981-09-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 1487452,
+      "income_amount": 319389,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "2",
+        "pdf_url": null,
+        "total_revenue": 151992,
+        "total_expenses": 98899,
+        "total_assets_eoy": 1433652,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/16067109",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:24.952Z"
+    },
+    {
+      "ein": "260109744",
+      "name": "Mens Guild Of Childrens Hospital Los Angeles",
+      "city": "Los Angeles",
+      "state": "CA",
+      "ntee_code": "E112",
+      "subsection_code": 3,
+      "ruling_date": "2006-08-01",
+      "classification_codes": "5000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 19591,
+      "income_amount": 190695,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F260109744_202402_990EZ_2025041023339853.pdf",
+        "total_revenue": 104315,
+        "total_expenses": 100154,
+        "total_assets_eoy": 5295,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/260109744",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:57.771Z"
     },
     {
       "ein": "752428911",
@@ -8645,6 +9536,39 @@
       "captured_at": "2026-12-18T05:58:30.912Z"
     },
     {
+      "ein": "956068402",
+      "name": "Miller Childrens Hospital Long Beach Auxiliary Inc",
+      "city": "Long Beach",
+      "state": "CA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1962-04-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 12,
+      "asset_amount": 717899,
+      "income_amount": 369226,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F956068402_202406_990_2025042323381449.pdf",
+        "total_revenue": 362594,
+        "total_expenses": 334700,
+        "total_assets_eoy": 711353,
+        "reported_program_spend": 210352,
+        "program_expense_ratio": 0.628
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/956068402",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:54.728Z"
+    },
+    {
       "ein": "232906372",
       "name": "Mission For Educating Children With Autism",
       "city": "Chester Sprgs",
@@ -8841,6 +9765,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T22:29:45.103Z"
+    },
+    {
+      "ein": "510120256",
+      "name": "National Association Of Childrens Hospital And Related Institutions",
+      "city": "Washington",
+      "state": "DC",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1974-11-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 183484835,
+      "income_amount": 132223165,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F510120256_202412_990_2026012223859414.pdf",
+        "total_revenue": 46202413,
+        "total_expenses": 35270296,
+        "total_assets_eoy": 169224195,
+        "reported_program_spend": 38444524,
+        "program_expense_ratio": 1
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/510120256",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:09.368Z"
     },
     {
       "ein": "821211399",
@@ -9437,6 +10394,39 @@
       "captured_at": "2026-12-22T14:41:21.141Z"
     },
     {
+      "ein": "452848263",
+      "name": "Ohio Childrens Hospital Solutions For Patient Safety",
+      "city": "Columbus",
+      "state": "OH",
+      "ntee_code": "E70",
+      "subsection_code": 3,
+      "ruling_date": "2012-06-01",
+      "classification_codes": "2100",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 9043261,
+      "income_amount": 11039262,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F452848263_202412_990_2026011323838277.pdf",
+        "total_revenue": 6108355,
+        "total_expenses": 5517068,
+        "total_assets_eoy": 8376805,
+        "reported_program_spend": 5743250,
+        "program_expense_ratio": 1
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/452848263",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:53.652Z"
+    },
+    {
       "ein": "832335370",
       "name": "Ohio Lions Pediatric Cancer Foundation",
       "city": "Columbus",
@@ -9866,6 +10856,72 @@
       "captured_at": "2026-12-18T13:28:06.230Z"
     },
     {
+      "ein": "956121932",
+      "name": "Pasadena Guild Of Childrens Hospital Of Los Angeles",
+      "city": "Los Angeles",
+      "state": "CA",
+      "ntee_code": "E24I",
+      "subsection_code": 3,
+      "ruling_date": "1959-10-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 87678,
+      "income_amount": 896531,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F956121932_202502_990_2026030623988050.pdf",
+        "total_revenue": 602112,
+        "total_expenses": 631208,
+        "total_assets_eoy": 87678,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/956121932",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:10.503Z"
+    },
+    {
+      "ein": "923377271",
+      "name": "Patrons Of The Bambino Gesu Childrens Hospital Inc",
+      "city": "New York",
+      "state": "NY",
+      "ntee_code": "E60",
+      "subsection_code": 3,
+      "ruling_date": "2023-09-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 546427,
+      "income_amount": 582069,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F923377271_202412_990_2026020923913139.pdf",
+        "total_revenue": 500118,
+        "total_expenses": 261885,
+        "total_assets_eoy": 451174,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/923377271",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:10.984Z"
+    },
+    {
       "ein": "464807923",
       "name": "Pediatric Cancer Action Network",
       "city": "Lincoln",
@@ -10229,6 +11285,39 @@
       "captured_at": "2026-12-22T23:36:59.163Z"
     },
     {
+      "ein": "232665855",
+      "name": "Radiology Associates Of Childrens Hospital Inc",
+      "city": "Philadelphia",
+      "state": "PA",
+      "ntee_code": "E31",
+      "subsection_code": 3,
+      "ruling_date": "1995-07-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 44808684,
+      "income_amount": 49736225,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F232665855_202406_990_2025042523392664.pdf",
+        "total_revenue": 45996234,
+        "total_expenses": 47437596,
+        "total_assets_eoy": 49533936,
+        "reported_program_spend": 43901054,
+        "program_expense_ratio": 0.925
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/232665855",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:05.458Z"
+    },
+    {
       "ein": "330170626",
       "name": "Rady Childrens Hospital Foundation San Diego",
       "city": "San Diego",
@@ -10394,6 +11483,39 @@
       "captured_at": "2026-12-18T05:59:04.285Z"
     },
     {
+      "ein": "316352028",
+      "name": "Robert E Jones Tr Fbo Childrens Hospital",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1991-01-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 2868747,
+      "income_amount": 1805836,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F316352028_202505_990PF_2026042324146373.pdf",
+        "total_revenue": 177362,
+        "total_expenses": 202904,
+        "total_assets_eoy": 2832018,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/316352028",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:55.793Z"
+    },
+    {
       "ein": "346557819",
       "name": "Rotary Camp For Children With Special Needs Inc",
       "city": "New Franklin",
@@ -10491,6 +11613,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-22T23:36:49.538Z"
+    },
+    {
+      "ein": "916026134",
+      "name": "Sarah Harris Johnson-childrens Orthopedic Hospital Fund",
+      "city": "Dallas",
+      "state": "TX",
+      "ntee_code": "E24I",
+      "subsection_code": 3,
+      "ruling_date": "1977-11-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 1065288,
+      "income_amount": 323089,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F916026134_202505_990PF_2025112123772814.pdf",
+        "total_revenue": 92228,
+        "total_expenses": 68472,
+        "total_assets_eoy": 943274,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/916026134",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:57.300Z"
     },
     {
       "ein": "830756177",
@@ -11912,6 +13067,72 @@
       "captured_at": "2026-12-18T05:58:36.843Z"
     },
     {
+      "ein": "756618424",
+      "name": "Shriners Hospital For Children Tuw Isobel Cousins",
+      "city": "Birmingham",
+      "state": "AL",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "2017-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 1931394,
+      "income_amount": 764905,
+      "latest_filing": {
+        "tax_year": 2020,
+        "form_type": "2",
+        "pdf_url": null,
+        "total_revenue": 127819,
+        "total_expenses": 147157,
+        "total_assets_eoy": 1931394,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/756618424",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2020)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:47.730Z"
+    },
+    {
+      "ein": "46621260",
+      "name": "Shriners Hospital For Crippled Children Tr 2225-02",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1998-10-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 309955,
+      "income_amount": 172433,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F046621260_202412_990PF_2025091123725431.pdf",
+        "total_revenue": 17794,
+        "total_expenses": 20978,
+        "total_assets_eoy": 304475,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/46621260",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:21.227Z"
+    },
+    {
       "ein": "362193608",
       "name": "Shriners Hospitals For Children",
       "city": "Tampa",
@@ -12174,6 +13395,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T05:59:02.187Z"
+    },
+    {
+      "ein": "200872821",
+      "name": "Spiritual Care Guild Of Childrens Hospital Los Angeles",
+      "city": "Los Angeles",
+      "state": "CA",
+      "ntee_code": "E112",
+      "subsection_code": 3,
+      "ruling_date": "2005-06-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 19291,
+      "income_amount": 27153,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F200872821_202502_990EZ_2026061624341344.pdf",
+        "total_revenue": 27153,
+        "total_expenses": 26398,
+        "total_assets_eoy": 19291,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/200872821",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:16.253Z"
     },
     {
       "ein": "430738490",
@@ -12473,6 +13727,39 @@
       "captured_at": "2026-12-20T05:43:39.794Z"
     },
     {
+      "ein": "461411759",
+      "name": "Tarahumara Childrens Hospital Fund Of El Paso",
+      "city": "El Paso",
+      "state": "TX",
+      "ntee_code": "P12",
+      "subsection_code": 3,
+      "ruling_date": "2013-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 8090327,
+      "income_amount": 3257860,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F461411759_202412_990_2026021923943357.pdf",
+        "total_revenue": 2242701,
+        "total_expenses": 107357,
+        "total_assets_eoy": 6986000,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/461411759",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:54.261Z"
+    },
+    {
       "ein": "261641869",
       "name": "Tarahumara Childrens Hospital Fund Of Oregon",
       "city": "Milwaukie",
@@ -12638,6 +13925,72 @@
       "captured_at": "2026-12-22T23:36:49.163Z"
     },
     {
+      "ein": "460683787",
+      "name": "Texas Scottish Rite Hospital For Children Foundation",
+      "city": "Dallas",
+      "state": "TX",
+      "ntee_code": "E11",
+      "subsection_code": 3,
+      "ruling_date": "2013-07-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 15,
+      "asset_amount": 384231,
+      "income_amount": 259947,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F460683787_202409_990EZ_2025091123714139.pdf",
+        "total_revenue": 94229,
+        "total_expenses": 94277,
+        "total_assets_eoy": 452959,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/460683787",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:48.327Z"
+    },
+    {
+      "ein": "756013875",
+      "name": "Texas Scottish Rite Hospital For Children Trust",
+      "city": "Chicago",
+      "state": "IL",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1970-12-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 1259411,
+      "income_amount": 263297,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F756013875_202507_990PF_2026062524393102.pdf",
+        "total_revenue": 66395,
+        "total_expenses": 95810,
+        "total_assets_eoy": 1259411,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/756013875",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:48.891Z"
+    },
+    {
       "ein": "541549004",
       "name": "The 24-hour Childrens Foster Care Center",
       "city": "Richmond",
@@ -12669,6 +14022,72 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T05:58:48.357Z"
+    },
+    {
+      "ein": "222637953",
+      "name": "The Auxiliary Of Nemours Childrens Hospital Delaware",
+      "city": "Wilmington",
+      "state": "DE",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1986-03-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 226786,
+      "income_amount": 441418,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F222637953_202505_990_2026020223886117.pdf",
+        "total_revenue": 216826,
+        "total_expenses": 233671,
+        "total_assets_eoy": 226786,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/222637953",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:56.392Z"
+    },
+    {
+      "ein": "310935599",
+      "name": "The Butterfly Guild Of Nationwide Childrens Hospital",
+      "city": "Columbus",
+      "state": "OH",
+      "ntee_code": "E24I",
+      "subsection_code": 3,
+      "ruling_date": "1978-11-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 0,
+      "income_amount": 247421,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F310935599_202406_990_2025122923826174.pdf",
+        "total_revenue": 126644,
+        "total_expenses": 126644,
+        "total_assets_eoy": 0,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/310935599",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:55.193Z"
     },
     {
       "ein": "221532195",
@@ -12834,6 +14253,72 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-22T23:36:56.499Z"
+    },
+    {
+      "ein": "232311482",
+      "name": "The Childrens Hospital Of Philadelphia Practice Association",
+      "city": "Philadelphia",
+      "state": "PA",
+      "ntee_code": "F32Z",
+      "subsection_code": 3,
+      "ruling_date": "1986-03-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 3610120,
+      "income_amount": 30516729,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F232311482_202406_990_2025051623436195.pdf",
+        "total_revenue": 20068780,
+        "total_expenses": 59542307,
+        "total_assets_eoy": 3821112,
+        "reported_program_spend": 19575055,
+        "program_expense_ratio": 0.329
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/232311482",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:53.044Z"
+    },
+    {
+      "ein": "237356912",
+      "name": "The Childrens Hospital Volunteers Inc",
+      "city": "Oklahoma City",
+      "state": "OK",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1975-08-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 1200352,
+      "income_amount": 563727,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F237356912_202412_990_2026012223862146.pdf",
+        "total_revenue": 873305,
+        "total_expenses": 1270033,
+        "total_assets_eoy": 1123747,
+        "reported_program_spend": 11079,
+        "program_expense_ratio": 0.009
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/237356912",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:26:46.589Z"
     },
     {
       "ein": "840893509",
@@ -13034,6 +14519,39 @@
       "captured_at": "2026-12-17T13:50:55.664Z"
     },
     {
+      "ein": "954445549",
+      "name": "This Little Light Childrens Hospital Los Angeles",
+      "city": "Los Angeles",
+      "state": "CA",
+      "ntee_code": "E87N",
+      "subsection_code": 3,
+      "ruling_date": "1995-01-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 1,
+      "income_amount": 0,
+      "latest_filing": {
+        "tax_year": 2019,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=09_2019_prefixes_91-95%2F954445549_201902_990EZ_2019091016634626.pdf",
+        "total_revenue": 0,
+        "total_expenses": 0,
+        "total_assets_eoy": 161,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/954445549",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2019)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:02.385Z"
+    },
+    {
       "ein": "203618021",
       "name": "Thoresen Foundation For Special Needs Children Inc",
       "city": "Colts Neck",
@@ -13230,6 +14748,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T22:29:47.984Z"
+    },
+    {
+      "ein": "610609784",
+      "name": "Twigs & Auxiliary For Norton Childrens Hospital Inc",
+      "city": "Louisville",
+      "state": "KY",
+      "ntee_code": "T50",
+      "subsection_code": 3,
+      "ruling_date": "2016-04-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 16,
+      "asset_amount": 0,
+      "income_amount": 0,
+      "latest_filing": {
+        "tax_year": 2020,
+        "form_type": "1",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=07_2021_prefixes_01-61%2F610609784_202006_990EZ_2021072218593831.pdf",
+        "total_revenue": 4032,
+        "total_expenses": 818,
+        "total_assets_eoy": 15614,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/610609784",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2020)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:02.916Z"
     },
     {
       "ein": "316015354",
@@ -16235,6 +17786,39 @@
       "captured_at": "2026-12-22T23:37:06.478Z"
     },
     {
+      "ein": "446007539",
+      "name": "Walter Jaccard Tr Uw Fbo Childrens Mercy Hospital",
+      "city": "Kansas City",
+      "state": "MO",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1989-08-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 4,
+      "asset_amount": 2149612,
+      "income_amount": 400666,
+      "latest_filing": {
+        "tax_year": 2024,
+        "form_type": "2",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F446007539_202409_990PF_2025021023081523.pdf",
+        "total_revenue": 270739,
+        "total_expenses": 159850,
+        "total_assets_eoy": 2160180,
+        "reported_program_spend": null,
+        "program_expense_ratio": null
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/446007539",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2024)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:13.899Z"
+    },
+    {
       "ein": "251095385",
       "name": "Western Pennsylvania School For Blind Children",
       "city": "Pittsburgh",
@@ -16299,6 +17883,39 @@
         "is_501c3": true
       },
       "captured_at": "2026-12-18T13:27:53.339Z"
+    },
+    {
+      "ein": "956059321",
+      "name": "Westside Guild Of Childrens Hospital Of Los Angeles",
+      "city": "Los Angeles",
+      "state": "CA",
+      "ntee_code": null,
+      "subsection_code": 3,
+      "ruling_date": "1957-05-01",
+      "classification_codes": "1000",
+      "deductibility_code": 1,
+      "foundation_code": 17,
+      "asset_amount": 69791,
+      "income_amount": 535336,
+      "latest_filing": {
+        "tax_year": 2025,
+        "form_type": "0",
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F956059321_202502_990_2026030623982875.pdf",
+        "total_revenue": 423868,
+        "total_expenses": 417813,
+        "total_assets_eoy": 69791,
+        "reported_program_spend": 0,
+        "program_expense_ratio": 0
+      },
+      "verification": {
+        "source": "ProPublica Nonprofit Explorer API (IRS EO BMF + IRS financial extracts)",
+        "source_url": "https://projects.propublica.org/nonprofits/organizations/956059321",
+        "evidence": "IRS Form 990/990-EZ/990-PF filing (tax year 2025)",
+        "independently_filed": true,
+        "has_recent_filing": true,
+        "is_501c3": true
+      },
+      "captured_at": "2026-12-23T14:27:11.592Z"
     },
     {
       "ein": "300585272",
