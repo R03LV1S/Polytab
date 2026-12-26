@@ -3,6 +3,31 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "715",
+      "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+      "category": "Environmental",
+      "organization": "Verification Pending",
+      "location": "China",
+      "summary": "Community Radar current event: \"Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.\" (GDACS (EU JRC), 2026-12-26). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
+      "plainSummary": "• Cause: Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDACS (EU JRC)",
+        "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
+        "publishedAt": "2026-12-26T09:18:16.000Z",
+        "discoveredAt": "2026-12-26T12:29:34.680Z",
+        "proposedPairing": null,
+        "dedupeHash": "6700e46558990b29cdd81e66aa7add20e48df694465023a7ec5c54e383df28cd"
+      }
+    },
+    {
       "id": "712",
       "title": "Save Nations Foundation Extends Christmas Support To Orphanage In Accra – Ghanamma . com",
       "category": "Classrooms",
@@ -1668,35 +1693,6 @@
         },
         "dedupeHash": "db65b810141156d0f5532bf804c336e112a7abfa3ddc3dd38c5354fdff6dde5a"
       }
-    },
-    {
-      "id": "657",
-      "title": "How did Steve Carter find out he was a missing child ?",
-      "category": "Accessibility & Universal Design",
-      "organization": "NATIONAL CENTER FOR MISSING AND EXPLOITED CHILDREN",
-      "location": "Japan",
-      "summary": "Community Radar current event: \"How did Steve Carter find out he was a missing child ?\" (GDELT (attackofthefanboy.com), 2026-11-26). Proposed pairing with verified organization NATIONAL CENTER FOR MISSING AND EXPLOITED CHILDREN (Projects bounty #48409) — pending governance verification.",
-      "plainSummary": "• Cause: How did Steve Carter find out he was a missing child ?\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://attackofthefanboy.com/news/an-adopted-man-looked-into-his-medical-history-before-starting-a-family-and-found-himself-listed-as-a-baby-who-had-been-missing-for-33-years/ (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (attackofthefanboy.com)",
-        "sourceUrl": "https://attackofthefanboy.com/news/an-adopted-man-looked-into-his-medical-history-before-starting-a-family-and-found-himself-listed-as-a-baby-who-had-been-missing-for-33-years/",
-        "publishedAt": "2026-11-26T03:15:00.000Z",
-        "discoveredAt": "2026-11-27T16:08:44.171Z",
-        "proposedPairing": {
-          "bountyId": "48409",
-          "organization": "NATIONAL CENTER FOR MISSING AND EXPLOITED CHILDREN",
-          "keywordMatches": 2
-        },
-        "dedupeHash": "d4ec90cb8f10dca88ffa1ccbba8b20450c10972612428920de033b5a5dae110c"
-      }
     }
   ],
   "processedHashes": [
@@ -1813,7 +1809,8 @@
     "f46fb0c1ed231cc8739b04ca74a5cd0768ae8d0ae9558d66a1e765f79db5d1c8",
     "34ac0ddcdbc27aee366e4432247d3564a4c6161459276b3b90158a79603f99db",
     "bfee72614d60599e4ddeb13cf88fb9bed8ac487597c83393fc532a0e30fbfda5",
-    "73915536646cbca8daac21f9d9c5bb4fad5bcf0ac7f53d8ac60a00b98355d609"
+    "73915536646cbca8daac21f9d9c5bb4fad5bcf0ac7f53d8ac60a00b98355d609",
+    "6700e46558990b29cdd81e66aa7add20e48df694465023a7ec5c54e383df28cd"
   ],
-  "nextId": 715
+  "nextId": 716
 }
