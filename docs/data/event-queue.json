@@ -3,6 +3,93 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "712",
+      "title": "Save Nations Foundation Extends Christmas Support To Orphanage In Accra – Ghanamma . com",
+      "category": "Classrooms",
+      "organization": "STAR-Ghana Foundation",
+      "location": "Ghana",
+      "summary": "Community Radar current event: \"Save Nations Foundation Extends Christmas Support To Orphanage In Accra – Ghanamma . com\" (GDELT (ghanamma.com), 2026-12-25). Proposed pairing with verified organization STAR-Ghana Foundation (Projects bounty #45273) — pending governance verification.",
+      "plainSummary": "• Cause: Save Nations Foundation Extends Christmas Support To Orphanage In Accra – Ghanamma . com\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.ghanamma.com/2026/12/25/save-nations-foundation-extends-christmas-support-to-orphanage-in-accra-17/ (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (ghanamma.com)",
+        "sourceUrl": "https://www.ghanamma.com/2026/12/25/save-nations-foundation-extends-christmas-support-to-orphanage-in-accra-17/",
+        "publishedAt": "2026-12-25T12:00:00.000Z",
+        "discoveredAt": "2026-12-26T04:39:13.700Z",
+        "proposedPairing": {
+          "bountyId": "45273",
+          "organization": "STAR-Ghana Foundation",
+          "keywordMatches": 3
+        },
+        "dedupeHash": "34ac0ddcdbc27aee366e4432247d3564a4c6161459276b3b90158a79603f99db"
+      }
+    },
+    {
+      "id": "713",
+      "title": "Save Nations Foundation spreads Christmas cheer to children at Happy Family Home – Ghanamma . com",
+      "category": "Accessibility & Universal Design",
+      "organization": "Make-A-Wish Foundation",
+      "location": "Ghana",
+      "summary": "Community Radar current event: \"Save Nations Foundation spreads Christmas cheer to children at Happy Family Home – Ghanamma . com\" (GDELT (ghanamma.com), 2026-12-25). Proposed pairing with verified organization Make-A-Wish Foundation (Projects bounty #220) — pending governance verification.",
+      "plainSummary": "• Cause: Save Nations Foundation spreads Christmas cheer to children at Happy Family Home – Ghanamma . com\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.ghanamma.com/2026/12/25/save-nations-foundation-spreads-christmas-cheer-to-children-at-happy-family-home-14/ (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (ghanamma.com)",
+        "sourceUrl": "https://www.ghanamma.com/2026/12/25/save-nations-foundation-spreads-christmas-cheer-to-children-at-happy-family-home-14/",
+        "publishedAt": "2026-12-25T10:15:00.000Z",
+        "discoveredAt": "2026-12-26T04:39:13.897Z",
+        "proposedPairing": {
+          "bountyId": "220",
+          "organization": "Make-A-Wish Foundation",
+          "keywordMatches": 3
+        },
+        "dedupeHash": "bfee72614d60599e4ddeb13cf88fb9bed8ac487597c83393fc532a0e30fbfda5"
+      }
+    },
+    {
+      "id": "714",
+      "title": "SNF puts smiles on children faces with Christmas donation – Ghanamma . com",
+      "category": "Accessibility & Universal Design",
+      "organization": "Theirworld",
+      "location": "Ghana",
+      "summary": "Community Radar current event: \"SNF puts smiles on children faces with Christmas donation – Ghanamma . com\" (GDELT (ghanamma.com), 2026-12-25). Proposed pairing with verified organization Theirworld (Projects bounty #508) — pending governance verification.",
+      "plainSummary": "• Cause: SNF puts smiles on children faces with Christmas donation – Ghanamma . com\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.ghanamma.com/2026/12/25/snf-puts-smiles-on-childrens-faces-with-christmas-donation-30/ (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (ghanamma.com)",
+        "sourceUrl": "https://www.ghanamma.com/2026/12/25/snf-puts-smiles-on-childrens-faces-with-christmas-donation-30/",
+        "publishedAt": "2026-12-25T10:15:00.000Z",
+        "discoveredAt": "2026-12-26T04:39:14.068Z",
+        "proposedPairing": {
+          "bountyId": "508",
+          "organization": "Theirworld",
+          "keywordMatches": 2
+        },
+        "dedupeHash": "73915536646cbca8daac21f9d9c5bb4fad5bcf0ac7f53d8ac60a00b98355d609"
+      }
+    },
+    {
       "id": "708",
       "title": "Eric Trump cancer charity paid Mar - a - Lago record $232 , 000",
       "category": "Accessibility & Universal Design",
@@ -1610,93 +1697,6 @@
         },
         "dedupeHash": "d4ec90cb8f10dca88ffa1ccbba8b20450c10972612428920de033b5a5dae110c"
       }
-    },
-    {
-      "id": "648",
-      "title": "[ Blog ] An Appointment for Life By M . Ali Jookhun , O . S . K . Executive Council Member , African Disability Forum R…",
-      "category": "Accessibility & Universal Design",
-      "organization": "Fisher House Foundation",
-      "location": "Mauritius",
-      "summary": "Community Radar current event: \"[ Blog ] An Appointment for Life By M . Ali Jookhun , O . S . K . Executive Council Member , African Disability Forum Representing organisations of families with members with disabilities\" (GDELT (defimedia.info), 2026-11-26). Proposed pairing with verified organization Fisher House Foundation (Projects bounty #108) — pending governance verification.",
-      "plainSummary": "• Cause: [ Blog ] An Appointment for Life By M . Ali Jookhun , O . S . K . Executive Council Member , African Disability Forum Representing organisations of families with members with disabilities\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://defimedia.info/blog-appointment-life-m-ali-jookhun-osk-executive-council-member-african-disability-forum (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (defimedia.info)",
-        "sourceUrl": "https://defimedia.info/blog-appointment-life-m-ali-jookhun-osk-executive-council-member-african-disability-forum",
-        "publishedAt": "2026-11-26T05:15:00.000Z",
-        "discoveredAt": "2026-11-27T01:29:45.336Z",
-        "proposedPairing": {
-          "bountyId": "108",
-          "organization": "Fisher House Foundation",
-          "keywordMatches": 3
-        },
-        "dedupeHash": "8b43313cad102dd51480cbabe5e1e8f557850c4a8e0cf8b5db635ae2985b0c1c"
-      }
-    },
-    {
-      "id": "649",
-      "title": "More young Malaysian children registered with learning disabilities amid greater awareness",
-      "category": "Accessibility & Universal Design",
-      "organization": "CHILDREN'S INTERNATIONAL LEARNING CENTRE (HAMILTON)",
-      "location": "China",
-      "summary": "Community Radar current event: \"More young Malaysian children registered with learning disabilities amid greater awareness\" (GDELT (asianews.network), 2026-11-25). Proposed pairing with verified organization CHILDREN'S INTERNATIONAL LEARNING CENTRE (HAMILTON) (Projects bounty #40297) — pending governance verification.",
-      "plainSummary": "• Cause: More young Malaysian children registered with learning disabilities amid greater awareness\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://asianews.network/more-young-malaysian-children-registered-with-learning-disabilities-amid-greater-awareness/ (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (asianews.network)",
-        "sourceUrl": "https://asianews.network/more-young-malaysian-children-registered-with-learning-disabilities-amid-greater-awareness/",
-        "publishedAt": "2026-11-25T05:45:00.000Z",
-        "discoveredAt": "2026-11-27T01:29:45.584Z",
-        "proposedPairing": {
-          "bountyId": "40297",
-          "organization": "CHILDREN'S INTERNATIONAL LEARNING CENTRE (HAMILTON)",
-          "keywordMatches": 3
-        },
-        "dedupeHash": "9e709a9d5bf1425bdc234ef7fbc1d05f073932976106d8f83d1cd15b6831f7dc"
-      }
-    },
-    {
-      "id": "650",
-      "title": "Enid children hope for inclusive playground equipment",
-      "category": "Accessibility & Universal Design",
-      "organization": "Fisher House Foundation",
-      "location": "United States",
-      "summary": "Community Radar current event: \"Enid children hope for inclusive playground equipment\" (GDELT (koco.com), 2026-11-25). Proposed pairing with verified organization Fisher House Foundation (Projects bounty #501) — pending governance verification.",
-      "plainSummary": "• Cause: Enid children hope for inclusive playground equipment\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.koco.com/article/enid-inclusive-playground-painted-sky-park/74524589 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "GDELT (koco.com)",
-        "sourceUrl": "https://www.koco.com/article/enid-inclusive-playground-painted-sky-park/74524589",
-        "publishedAt": "2026-11-25T02:45:00.000Z",
-        "discoveredAt": "2026-11-27T01:29:45.815Z",
-        "proposedPairing": {
-          "bountyId": "501",
-          "organization": "Fisher House Foundation",
-          "keywordMatches": 3
-        },
-        "dedupeHash": "91849077732d7eb61ea59032287d2fb7f953b82daea58edd41688b5bbe9802e4"
-      }
     }
   ],
   "processedHashes": [
@@ -1810,7 +1810,10 @@
     "b0ba9cbd711a594d1f3ccc7e04fa60e9f701ccfa329487e52a7478bfe7595a6e",
     "4e867f921b7616d8e6e0178637b9626f05899644411b8f2535a220cd4f353653",
     "d880b02cc87882e86ded4e179967421ec6ab0d3126ff898ce1268a153826186e",
-    "f46fb0c1ed231cc8739b04ca74a5cd0768ae8d0ae9558d66a1e765f79db5d1c8"
+    "f46fb0c1ed231cc8739b04ca74a5cd0768ae8d0ae9558d66a1e765f79db5d1c8",
+    "34ac0ddcdbc27aee366e4432247d3564a4c6161459276b3b90158a79603f99db",
+    "bfee72614d60599e4ddeb13cf88fb9bed8ac487597c83393fc532a0e30fbfda5",
+    "73915536646cbca8daac21f9d9c5bb4fad5bcf0ac7f53d8ac60a00b98355d609"
   ],
-  "nextId": 712
+  "nextId": 715
 }
