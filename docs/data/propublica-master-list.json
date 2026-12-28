@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T22:42:24.234Z",
+  "updated_at": "2026-12-28T07:31:12.914Z",
   "description": "Polytab verified charity master list. Captured from free public sources (ProPublica Nonprofit Explorer / IRS filings). Evidence-backed; no fabricated ratings. No coordinates or personal data.",
   "counts": {
     "total": 578,
     "with_recent_filing": 578
   },
   "progress": {
-    "query_index": 6,
+    "query_index": 1,
     "pages": {
       "children disability": 0,
-      "pediatric cancer": 0,
+      "pediatric cancer": 1,
       "children hospital": 14,
       "childhood leukemia": 0,
       "orphan children": 0,
@@ -25,7 +25,7 @@
       "hospice children": 0,
       "disability accessibility": 0,
       "assistive technology": 0,
-      "cerebral palsy": 6,
+      "cerebral palsy": 0,
       "prosthetic children": 0,
       "neonatal intensive care": 0
     }
