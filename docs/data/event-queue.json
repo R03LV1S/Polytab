@@ -3,6 +3,35 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "718",
+      "title": "Rawan Was Just 10 … The Story of a Little Girl Reminding the World of the Tragedy of 22 , 000 Palestinian Children Kill…",
+      "category": "Accessibility & Universal Design",
+      "organization": "Room to Read",
+      "location": "Israel",
+      "summary": "Community Radar current event: \"Rawan Was Just 10 … The Story of a Little Girl Reminding the World of the Tragedy of 22 , 000 Palestinian Children Killed\" (GDELT (english.pnn.ps), 2026-12-30). Proposed pairing with verified organization Room to Read (Projects bounty #105) — pending governance verification.",
+      "plainSummary": "• Cause: Rawan Was Just 10 … The Story of a Little Girl Reminding the World of the Tragedy of 22 , 000 Palestinian Children Killed\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://english.pnn.ps/news/48435 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (english.pnn.ps)",
+        "sourceUrl": "https://english.pnn.ps/news/48435",
+        "publishedAt": "2026-12-30T00:30:00.000Z",
+        "discoveredAt": "2026-12-30T04:58:49.232Z",
+        "proposedPairing": {
+          "bountyId": "105",
+          "organization": "Room to Read",
+          "keywordMatches": 2
+        },
+        "dedupeHash": "0d942d0f9f566259e921612c2b40e2f93bb81690a09de7cd6db5533afbc310f4"
+      }
+    },
+    {
       "id": "716",
       "title": "Ask Rusty – How much Social Security will our disabled children get when I die ?",
       "category": "Accessibility & Universal Design",
@@ -1668,35 +1697,6 @@
         "proposedPairing": null,
         "dedupeHash": "5fd349919ac7ff47ee8476942d7229c6ca74a3b1cf4caf4bdfc13584d39b756c"
       }
-    },
-    {
-      "id": "659",
-      "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
-      "category": "Environmental",
-      "organization": "World Central Kitchen",
-      "location": "FL — Orange (County)",
-      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-11-26). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
-      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4957 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "FEMA OpenFEMA (public domain)",
-        "sourceUrl": "https://www.fema.gov/disaster/4957",
-        "publishedAt": "2026-11-26T00:00:00.000Z",
-        "discoveredAt": "2026-11-28T15:02:43.703Z",
-        "proposedPairing": {
-          "bountyId": "511",
-          "organization": "World Central Kitchen",
-          "keywordMatches": 5
-        },
-        "dedupeHash": "b003e0d96c0f5063bbeae313a6e6b40cbbeabccc035e0fac2dd2848afa9f81a5"
-      }
     }
   ],
   "processedHashes": [
@@ -1816,7 +1816,8 @@
     "73915536646cbca8daac21f9d9c5bb4fad5bcf0ac7f53d8ac60a00b98355d609",
     "6700e46558990b29cdd81e66aa7add20e48df694465023a7ec5c54e383df28cd",
     "bee394a60f6b387915ec45e57b984fb8f2c7385d33a0e751c5a1d5f5acbca4ec",
-    "65e2eece5118e2bdcab3bb5b34d014a684d97507416c572811e2beb6d1b5a2a3"
+    "65e2eece5118e2bdcab3bb5b34d014a684d97507416c572811e2beb6d1b5a2a3",
+    "0d942d0f9f566259e921612c2b40e2f93bb81690a09de7cd6db5533afbc310f4"
   ],
-  "nextId": 718
+  "nextId": 719
 }
