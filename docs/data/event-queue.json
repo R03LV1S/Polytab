@@ -3,6 +3,151 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "719",
+      "title": "Federal Register :: Reducing Bureaucracy and Burden in the Child Care and Development Fund ( CCDF )",
+      "category": "Accessibility & Universal Design",
+      "organization": "Polytab Community — Policy & Governance Votes",
+      "location": "United States",
+      "summary": "Community Radar current event: \"Federal Register :: Reducing Bureaucracy and Burden in the Child Care and Development Fund ( CCDF )\" (GDELT (federalregister.gov), 2026-12-31). Proposed pairing with verified organization Polytab Community — Policy & Governance Votes (Projects bounty #93034) — pending governance verification.",
+      "plainSummary": "• Cause: Federal Register :: Reducing Bureaucracy and Burden in the Child Care and Development Fund ( CCDF )\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.federalregister.gov/documents/2026/12/22/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund-ccdf (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (federalregister.gov)",
+        "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund-ccdf",
+        "publishedAt": "2026-12-31T09:45:00.000Z",
+        "discoveredAt": "2026-12-31T13:57:23.434Z",
+        "proposedPairing": {
+          "bountyId": "93034",
+          "organization": "Polytab Community — Policy & Governance Votes",
+          "keywordMatches": 5
+        },
+        "dedupeHash": "7bf75610d1064ab525d7b901d959fc54bd6cfbf36dce6d0fd3b0b21c9b1cfcdf"
+      }
+    },
+    {
+      "id": "720",
+      "title": "New policy for unlicensed workers at ABA clinics serving AZ kids with autism may not go far enough",
+      "category": "Accessibility & Universal Design",
+      "organization": "Polytab Community — Policy & Governance Votes",
+      "location": "United States",
+      "summary": "Community Radar current event: \"New policy for unlicensed workers at ABA clinics serving AZ kids with autism may not go far enough\" (GDELT (kjzz.org), 2026-12-30). Proposed pairing with verified organization Polytab Community — Policy & Governance Votes (Projects bounty #93015) — pending governance verification.",
+      "plainSummary": "• Cause: New policy for unlicensed workers at ABA clinics serving AZ kids with autism may not go far enough\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.kjzz.org/the-show/2026-12-30/new-policy-for-unlicensed-workers-at-aba-clinics-serving-az-kids-with-autism-may-not-go-far-enough (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (kjzz.org)",
+        "sourceUrl": "https://www.kjzz.org/the-show/2026-12-30/new-policy-for-unlicensed-workers-at-aba-clinics-serving-az-kids-with-autism-may-not-go-far-enough",
+        "publishedAt": "2026-12-30T19:45:00.000Z",
+        "discoveredAt": "2026-12-31T13:57:23.694Z",
+        "proposedPairing": {
+          "bountyId": "93015",
+          "organization": "Polytab Community — Policy & Governance Votes",
+          "keywordMatches": 4
+        },
+        "dedupeHash": "cf23e3c877854cff76adc87b5e7415937c04a8b3f54bdb4a9f3903b09157537e"
+      }
+    },
+    {
+      "id": "721",
+      "title": "Three Problems Affect Children in Four Municipalities",
+      "category": "Accessibility & Universal Design",
+      "organization": "War Child",
+      "location": "Global",
+      "summary": "Community Radar current event: \"Three Problems Affect Children in Four Municipalities\" (GDELT (thediliweekly.com), 2026-12-30). Proposed pairing with verified organization War Child (Projects bounty #418) — pending governance verification.",
+      "plainSummary": "• Cause: Three Problems Affect Children in Four Municipalities\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://thediliweekly.com/2026/12/28/three-problems-affect-children-in-four-municipalities/ (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (thediliweekly.com)",
+        "sourceUrl": "https://thediliweekly.com/2026/12/28/three-problems-affect-children-in-four-municipalities/",
+        "publishedAt": "2026-12-30T14:30:00.000Z",
+        "discoveredAt": "2026-12-31T13:57:23.920Z",
+        "proposedPairing": {
+          "bountyId": "418",
+          "organization": "War Child",
+          "keywordMatches": 2
+        },
+        "dedupeHash": "58f6b227f298f1f8c74e567fdccb34185f58dffa6d0d9c99392d3ec4d92d7df7"
+      }
+    },
+    {
+      "id": "722",
+      "title": "US proposes ending federal method for assessing disability disparities",
+      "category": "Accessibility & Universal Design",
+      "organization": "Polytab Community — Policy & Governance Votes",
+      "location": "United States",
+      "summary": "Community Radar current event: \"US proposes ending federal method for assessing disability disparities\" (GDELT (econotimes.com), 2026-12-30). Proposed pairing with verified organization Polytab Community — Policy & Governance Votes (Projects bounty #93027) — pending governance verification.",
+      "plainSummary": "• Cause: US proposes ending federal method for assessing disability disparities\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://econotimes.com/US-proposes-ending-federal-method-for-assessing-disability-disparities-1790720 (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (econotimes.com)",
+        "sourceUrl": "https://econotimes.com/US-proposes-ending-federal-method-for-assessing-disability-disparities-1790720",
+        "publishedAt": "2026-12-30T11:00:00.000Z",
+        "discoveredAt": "2026-12-31T13:57:24.179Z",
+        "proposedPairing": {
+          "bountyId": "93027",
+          "organization": "Polytab Community — Policy & Governance Votes",
+          "keywordMatches": 4
+        },
+        "dedupeHash": "d5a3e095cb8481310d63be866894642d1f7113aba1669277ea55e764da3ac84a"
+      }
+    },
+    {
+      "id": "723",
+      "title": "Project provides eye care for children with disabilities in schools",
+      "category": "Accessibility & Universal Design",
+      "organization": "Room to Read",
+      "location": "Vietnam",
+      "summary": "Community Radar current event: \"Project provides eye care for children with disabilities in schools\" (GDELT (vietnamnews.vn), 2026-12-30). Proposed pairing with verified organization Room to Read (Projects bounty #105) — pending governance verification.",
+      "plainSummary": "• Cause: Project provides eye care for children with disabilities in schools\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://vietnamnews.vn/society/1807559/project-provides-eye-care-for-children-with-disabilities-in-schools.html (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (vietnamnews.vn)",
+        "sourceUrl": "https://vietnamnews.vn/society/1807559/project-provides-eye-care-for-children-with-disabilities-in-schools.html",
+        "publishedAt": "2026-12-30T08:30:00.000Z",
+        "discoveredAt": "2026-12-31T13:57:24.411Z",
+        "proposedPairing": {
+          "bountyId": "105",
+          "organization": "Room to Read",
+          "keywordMatches": 2
+        },
+        "dedupeHash": "9a39ddd0a398237271a80cbe2ca4edd280684fda0e65406981f83e535039c56e"
+      }
+    },
+    {
       "id": "718",
       "title": "Rawan Was Just 10 … The Story of a Little Girl Reminding the World of the Tragedy of 22 , 000 Palestinian Children Kill…",
       "category": "Accessibility & Universal Design",
@@ -1560,143 +1705,6 @@
         },
         "dedupeHash": "6bedf358b0349e171b6b73f890ee64a946591979363c301d3a991188ac6a6e68"
       }
-    },
-    {
-      "id": "665",
-      "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
-      "category": "Environmental",
-      "organization": "World Central Kitchen",
-      "location": "FL — Hardee (County)",
-      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-11-24). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
-      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4956 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "FEMA OpenFEMA (public domain)",
-        "sourceUrl": "https://www.fema.gov/disaster/4956",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
-        "discoveredAt": "2026-12-03T06:14:59.452Z",
-        "proposedPairing": {
-          "bountyId": "511",
-          "organization": "World Central Kitchen",
-          "keywordMatches": 5
-        },
-        "dedupeHash": "9dbcc80fe24da842f3ad7949a9de50673f02ffb09674ddd4b0c2644016b212f0"
-      }
-    },
-    {
-      "id": "662",
-      "title": "Magnitude 6.8 earthquake — 4 km ESE of Nueva Palestina, Mexico",
-      "category": "Environmental",
-      "organization": "Verification Pending",
-      "location": "4 km ESE of Nueva Palestina, Mexico",
-      "summary": "Community Radar current event: \"Magnitude 6.8 earthquake — 4 km ESE of Nueva Palestina, Mexico\" (USGS Significant Earthquakes, 2026-11-30). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
-      "plainSummary": "• Cause: Magnitude 6.8 earthquake — 4 km ESE of Nueva Palestina, Mexico\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "USGS Significant Earthquakes",
-        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
-        "publishedAt": "2026-11-30T13:36:01.024Z",
-        "discoveredAt": "2026-12-01T01:02:19.202Z",
-        "proposedPairing": null,
-        "dedupeHash": "0c4d8b1aabb78d4d957eea75fc9b4043792e89335e30fb10ac7aff4fb7696008"
-      }
-    },
-    {
-      "id": "661",
-      "title": "Magnitude 7.4 earthquake — 295 km ESE of Attu Station, Alaska",
-      "category": "Environmental",
-      "organization": "Save the Children",
-      "location": "295 km ESE of Attu Station, Alaska",
-      "summary": "Community Radar current event: \"Magnitude 7.4 earthquake — 295 km ESE of Attu Station, Alaska\" (USGS Significant Earthquakes, 2026-11-30). Proposed pairing with verified organization Save the Children (Projects bounty #16) — pending governance verification.",
-      "plainSummary": "• Cause: Magnitude 7.4 earthquake — 295 km ESE of Attu Station, Alaska\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "USGS Significant Earthquakes",
-        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
-        "publishedAt": "2026-11-30T03:07:41.480Z",
-        "discoveredAt": "2026-11-30T06:10:02.427Z",
-        "proposedPairing": {
-          "bountyId": "16",
-          "organization": "Save the Children",
-          "keywordMatches": 2
-        },
-        "dedupeHash": "89982bbd4ccf6b67e676b8e9f5326c6f5b2b69c8f525a337c43802c467a7cafb"
-      }
-    },
-    {
-      "id": "660",
-      "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
-      "category": "Environmental",
-      "organization": "World Central Kitchen",
-      "location": "FL — Flagler (County)",
-      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-11-26). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
-      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4957 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "FEMA OpenFEMA (public domain)",
-        "sourceUrl": "https://www.fema.gov/disaster/4957",
-        "publishedAt": "2026-11-26T00:00:00.000Z",
-        "discoveredAt": "2026-11-29T15:03:39.178Z",
-        "proposedPairing": {
-          "bountyId": "511",
-          "organization": "World Central Kitchen",
-          "keywordMatches": 5
-        },
-        "dedupeHash": "79f7736e05d11639c8913b35c4ed33367b1265153912ef3172d19ce1b49b7a7c"
-      }
-    },
-    {
-      "id": "658",
-      "title": "Magnitude 6.7 earthquake — 62 km NNW of Yelizovo, Russia",
-      "category": "Environmental",
-      "organization": "Verification Pending",
-      "location": "62 km NNW of Yelizovo, Russia",
-      "summary": "Community Radar current event: \"Magnitude 6.7 earthquake — 62 km NNW of Yelizovo, Russia\" (USGS Significant Earthquakes, 2026-11-28). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
-      "plainSummary": "• Cause: Magnitude 6.7 earthquake — 62 km NNW of Yelizovo, Russia\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "USGS Significant Earthquakes",
-        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
-        "publishedAt": "2026-11-28T13:15:06.781Z",
-        "discoveredAt": "2026-11-28T15:02:43.508Z",
-        "proposedPairing": null,
-        "dedupeHash": "5fd349919ac7ff47ee8476942d7229c6ca74a3b1cf4caf4bdfc13584d39b756c"
-      }
     }
   ],
   "processedHashes": [
@@ -1817,7 +1825,12 @@
     "6700e46558990b29cdd81e66aa7add20e48df694465023a7ec5c54e383df28cd",
     "bee394a60f6b387915ec45e57b984fb8f2c7385d33a0e751c5a1d5f5acbca4ec",
     "65e2eece5118e2bdcab3bb5b34d014a684d97507416c572811e2beb6d1b5a2a3",
-    "0d942d0f9f566259e921612c2b40e2f93bb81690a09de7cd6db5533afbc310f4"
+    "0d942d0f9f566259e921612c2b40e2f93bb81690a09de7cd6db5533afbc310f4",
+    "7bf75610d1064ab525d7b901d959fc54bd6cfbf36dce6d0fd3b0b21c9b1cfcdf",
+    "cf23e3c877854cff76adc87b5e7415937c04a8b3f54bdb4a9f3903b09157537e",
+    "58f6b227f298f1f8c74e567fdccb34185f58dffa6d0d9c99392d3ec4d92d7df7",
+    "d5a3e095cb8481310d63be866894642d1f7113aba1669277ea55e764da3ac84a",
+    "9a39ddd0a398237271a80cbe2ca4edd280684fda0e65406981f83e535039c56e"
   ],
-  "nextId": 719
+  "nextId": 724
 }
