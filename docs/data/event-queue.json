@@ -3,6 +3,147 @@
   "description": "Polytab Event Radar queue. Current events (last 21 days) surfaced from free public feeds (GDELT, CDC Newsroom, GDACS, USGS) as candidate civic-action blocks in the exact Polytab block format. All metrics are honest-zero (fundedUSD=0, votesCount=0). Items are PROPOSED — promotion to the Projects (feed.json) requires a verified organization pairing and governance sign-off, never automatic. Wallet series: 0x71E + ID (601+). No coordinates are stored (lat/lng null); locations are public place-name strings only.",
   "items": [
     {
+      "id": "724",
+      "title": "Woman diagnosed with rare disease after decades of stumping doctors and severe suffering thanks to Tinder match",
+      "category": "Accessibility & Universal Design",
+      "organization": "U.S. House Majority & Speaker Mandate Pool",
+      "location": "United States",
+      "summary": "Community Radar current event: \"Woman diagnosed with rare disease after decades of stumping doctors and severe suffering thanks to Tinder match\" (GDELT (dailymail.com), 2026-12-31). Proposed pairing with verified organization U.S. House Majority & Speaker Mandate Pool (Projects bounty #92041) — pending governance verification.",
+      "plainSummary": "• Cause: Woman diagnosed with rare disease after decades of stumping doctors and severe suffering thanks to Tinder match\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.dailymail.com/lifestyle/fitness-wellbeing/article-16402751/woman-diagnosed-rare-disease-tinder-match.html (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (dailymail.com)",
+        "sourceUrl": "https://www.dailymail.com/lifestyle/fitness-wellbeing/article-16402751/woman-diagnosed-rare-disease-tinder-match.html",
+        "publishedAt": "2026-12-31T18:30:00.000Z",
+        "discoveredAt": "2027-01-01T23:18:12.142Z",
+        "proposedPairing": {
+          "bountyId": "92041",
+          "organization": "U.S. House Majority & Speaker Mandate Pool",
+          "keywordMatches": 3
+        },
+        "dedupeHash": "ddf659c8d3eeb9750c377391790292cfe76eec94a5a744207351232491597757"
+      }
+    },
+    {
+      "id": "725",
+      "title": "Some rare disease patients got first approved treatments this year .",
+      "category": "Accessibility & Universal Design",
+      "organization": "Polytab Community — Policy & Governance Votes",
+      "location": "United States",
+      "summary": "Community Radar current event: \"Some rare disease patients got first approved treatments this year .\" (GDELT (cnbc.com), 2026-12-30). Proposed pairing with verified organization Polytab Community — Policy & Governance Votes (Projects bounty #93005) — pending governance verification.",
+      "plainSummary": "• Cause: Some rare disease patients got first approved treatments this year .\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (cnbc.com)",
+        "sourceUrl": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+        "publishedAt": "2026-12-30T12:00:00.000Z",
+        "discoveredAt": "2027-01-01T23:18:12.345Z",
+        "proposedPairing": {
+          "bountyId": "93005",
+          "organization": "Polytab Community — Policy & Governance Votes",
+          "keywordMatches": 3
+        },
+        "dedupeHash": "4d2fde13ad65ce1499843c203fcfd47cda6632a59c4f0f7c25658bf43d60ae6c"
+      }
+    },
+    {
+      "id": "726",
+      "title": "Dana - Farber Cancer Institute dog comforts pediatric patients",
+      "category": "Accessibility & Universal Design",
+      "organization": "Fisher House Foundation",
+      "location": "United States",
+      "summary": "Community Radar current event: \"Dana - Farber Cancer Institute dog comforts pediatric patients\" (GDELT (bostonglobe.com), 2026-12-29). Proposed pairing with verified organization Fisher House Foundation (Projects bounty #509) — pending governance verification.",
+      "plainSummary": "• Cause: Dana - Farber Cancer Institute dog comforts pediatric patients\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.bostonglobe.com/2026/12/29/business/opry-dog-dana-farber/ (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (bostonglobe.com)",
+        "sourceUrl": "https://www.bostonglobe.com/2026/12/29/business/opry-dog-dana-farber/",
+        "publishedAt": "2026-12-29T12:00:00.000Z",
+        "discoveredAt": "2027-01-01T23:18:12.547Z",
+        "proposedPairing": {
+          "bountyId": "509",
+          "organization": "Fisher House Foundation",
+          "keywordMatches": 3
+        },
+        "dedupeHash": "769682748e865b8f24eb7a8278c7419324191502df7c0b850f60e665773e5c27"
+      }
+    },
+    {
+      "id": "727",
+      "title": "Dutch 5 - year - old with rare genetic disorder seeks gene therapy in Wisconsin",
+      "category": "Accessibility & Universal Design",
+      "organization": "Verification Pending",
+      "location": "Global",
+      "summary": "Community Radar current event: \"Dutch 5 - year - old with rare genetic disorder seeks gene therapy in Wisconsin\" (GDELT (wmtv15news.com), 2026-12-28). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
+      "plainSummary": "• Cause: Dutch 5 - year - old with rare genetic disorder seeks gene therapy in Wisconsin\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.wmtv15news.com/2026/12/28/dutch-5-year-old-with-rare-genetic-disorder-seeks-gene-therapy-wisconsin/ (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (wmtv15news.com)",
+        "sourceUrl": "https://www.wmtv15news.com/2026/12/28/dutch-5-year-old-with-rare-genetic-disorder-seeks-gene-therapy-wisconsin/",
+        "publishedAt": "2026-12-28T18:00:00.000Z",
+        "discoveredAt": "2027-01-01T23:18:12.731Z",
+        "proposedPairing": null,
+        "dedupeHash": "bb558f6b6820ebd0a47f8a7633732d6221f19fe524e8deb0467f2b023267bf38"
+      }
+    },
+    {
+      "id": "728",
+      "title": "PharmaTher Receives FDA Rare Pediatric Disease Designation for Creatine Monohydrate in GAMT Deficiency and Provides Cor…",
+      "category": "Accessibility & Universal Design",
+      "organization": "Angel Flight West",
+      "location": "Canada",
+      "summary": "Community Radar current event: \"PharmaTher Receives FDA Rare Pediatric Disease Designation for Creatine Monohydrate in GAMT Deficiency and Provides Corporate Update\" (GDELT (chathamdailynews.ca), 2026-12-28). Proposed pairing with verified organization Angel Flight West (Projects bounty #317) — pending governance verification.",
+      "plainSummary": "• Cause: PharmaTher Receives FDA Rare Pediatric Disease Designation for Creatine Monohydrate in GAMT Deficiency and Provides Corporate Update\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.chathamdailynews.ca/press-releases/newsfile/pharmather-receives-fda-rare-pediatric-disease-designation-for-creatine-monohydrate-in-gamt-deficiency-and-provides-corporate-update/ (public reporting; verification trail in docs/data/event-queue.json)",
+      "votePriceUSD": 0.5,
+      "targetUSD": 500,
+      "fundedUSD": 0,
+      "votesCount": 0,
+      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
+      "status": "Proposed",
+      "lat": null,
+      "lng": null,
+      "radar": {
+        "sourceFeed": "GDELT (chathamdailynews.ca)",
+        "sourceUrl": "https://www.chathamdailynews.ca/press-releases/newsfile/pharmather-receives-fda-rare-pediatric-disease-designation-for-creatine-monohydrate-in-gamt-deficiency-and-provides-corporate-update/",
+        "publishedAt": "2026-12-28T15:30:00.000Z",
+        "discoveredAt": "2027-01-01T23:18:12.951Z",
+        "proposedPairing": {
+          "bountyId": "317",
+          "organization": "Angel Flight West",
+          "keywordMatches": 2
+        },
+        "dedupeHash": "90e17123d60cc454c3c494e08aa076cae14f13c95b3cce19e7b7fc0530ac8fb2"
+      }
+    },
+    {
       "id": "719",
       "title": "Federal Register :: Reducing Bureaucracy and Burden in the Child Care and Development Fund ( CCDF )",
       "category": "Accessibility & Universal Design",
@@ -1564,147 +1705,6 @@
         },
         "dedupeHash": "8034eea89da4022da5b80a685a032aad3d7693055815298d7514ebe88f068a9a"
       }
-    },
-    {
-      "id": "669",
-      "title": "Severe Storm — SEVERE STORMS AND STRAIGHT-LINE WINDS — (DR)",
-      "category": "Environmental",
-      "organization": "World Central Kitchen",
-      "location": "KS — Wyandotte (County)",
-      "summary": "Community Radar current event: \"Severe Storm — SEVERE STORMS AND STRAIGHT-LINE WINDS — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-01). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
-      "plainSummary": "• Cause: Severe Storm — SEVERE STORMS AND STRAIGHT-LINE WINDS — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4958 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "FEMA OpenFEMA (public domain)",
-        "sourceUrl": "https://www.fema.gov/disaster/4958",
-        "publishedAt": "2026-12-01T00:00:00.000Z",
-        "discoveredAt": "2026-12-04T07:31:28.867Z",
-        "proposedPairing": {
-          "bountyId": "511",
-          "organization": "World Central Kitchen",
-          "keywordMatches": 4
-        },
-        "dedupeHash": "c1507d052b7df6752b7a8c6541144ab68da046c94e358ae1f964b7cf01586062"
-      }
-    },
-    {
-      "id": "670",
-      "title": "Flood — SEVERE STORMS, FLOODING, LANDSLIDES, AND MUDSLIDES — (DR)",
-      "category": "Environmental",
-      "organization": "World Central Kitchen",
-      "location": "CO — Archuleta (County)",
-      "summary": "Community Radar current event: \"Flood — SEVERE STORMS, FLOODING, LANDSLIDES, AND MUDSLIDES — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-01). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
-      "plainSummary": "• Cause: Flood — SEVERE STORMS, FLOODING, LANDSLIDES, AND MUDSLIDES — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4966 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "FEMA OpenFEMA (public domain)",
-        "sourceUrl": "https://www.fema.gov/disaster/4966",
-        "publishedAt": "2026-12-01T00:00:00.000Z",
-        "discoveredAt": "2026-12-04T07:31:29.039Z",
-        "proposedPairing": {
-          "bountyId": "511",
-          "organization": "World Central Kitchen",
-          "keywordMatches": 5
-        },
-        "dedupeHash": "8ca4947ece84f7457fe38d328c4d24266b2bcdf2905ac74afd1276ee3eb2ba12"
-      }
-    },
-    {
-      "id": "671",
-      "title": "Severe Storm — SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING — (DR)",
-      "category": "Environmental",
-      "organization": "World Central Kitchen",
-      "location": "KS — Mitchell (County)",
-      "summary": "Community Radar current event: \"Severe Storm — SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-01). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
-      "plainSummary": "• Cause: Severe Storm — SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4965 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "FEMA OpenFEMA (public domain)",
-        "sourceUrl": "https://www.fema.gov/disaster/4965",
-        "publishedAt": "2026-12-01T00:00:00.000Z",
-        "discoveredAt": "2026-12-04T07:31:29.195Z",
-        "proposedPairing": {
-          "bountyId": "511",
-          "organization": "World Central Kitchen",
-          "keywordMatches": 5
-        },
-        "dedupeHash": "b95368beed50138802178903efcd7ca7a2dd54a0233d08f4d0f965a40b628481"
-      }
-    },
-    {
-      "id": "663",
-      "title": "Hurricane — HURRICANE ISAIAS — (DR)",
-      "category": "Environmental",
-      "organization": "Verification Pending",
-      "location": "AL — Sumter (County)",
-      "summary": "Community Radar current event: \"Hurricane — HURRICANE ISAIAS — (DR)\" (FEMA OpenFEMA (public domain), 2026-12-01). Awaiting a verified 501(c)(3) partner pairing before Projects listing.",
-      "plainSummary": "• Cause: Hurricane — HURRICANE ISAIAS — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4963 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "FEMA OpenFEMA (public domain)",
-        "sourceUrl": "https://www.fema.gov/disaster/4963",
-        "publishedAt": "2026-12-01T00:00:00.000Z",
-        "discoveredAt": "2026-12-03T06:14:59.097Z",
-        "proposedPairing": null,
-        "dedupeHash": "06d16ee7cdfc522f294cdab0a4e2dbf53ef76cf738b408d9f83eef9d6b293882"
-      }
-    },
-    {
-      "id": "664",
-      "title": "Flood — SEVERE STORMS AND FLOODING — (DR)",
-      "category": "Environmental",
-      "organization": "World Central Kitchen",
-      "location": "FL — Seminole (County)",
-      "summary": "Community Radar current event: \"Flood — SEVERE STORMS AND FLOODING — (DR)\" (FEMA OpenFEMA (public domain), 2026-11-26). Proposed pairing with verified organization World Central Kitchen (Projects bounty #511) — pending governance verification.",
-      "plainSummary": "• Cause: Flood — SEVERE STORMS AND FLOODING — (DR)\n• Resolution: A verified organization pairing converts this event into a fundable, escrowed civic outcome.\n• Proof: https://www.fema.gov/disaster/4957 (public reporting; verification trail in docs/data/event-queue.json)",
-      "votePriceUSD": 0.5,
-      "targetUSD": 500,
-      "fundedUSD": 0,
-      "votesCount": 0,
-      "wallet": "0x1e89ff2c2922528c8AcE8dB07F73ef979Ea76C08",
-      "status": "Proposed",
-      "lat": null,
-      "lng": null,
-      "radar": {
-        "sourceFeed": "FEMA OpenFEMA (public domain)",
-        "sourceUrl": "https://www.fema.gov/disaster/4957",
-        "publishedAt": "2026-11-26T00:00:00.000Z",
-        "discoveredAt": "2026-12-03T06:14:59.281Z",
-        "proposedPairing": {
-          "bountyId": "511",
-          "organization": "World Central Kitchen",
-          "keywordMatches": 5
-        },
-        "dedupeHash": "6bedf358b0349e171b6b73f890ee64a946591979363c301d3a991188ac6a6e68"
-      }
     }
   ],
   "processedHashes": [
@@ -1830,7 +1830,12 @@
     "cf23e3c877854cff76adc87b5e7415937c04a8b3f54bdb4a9f3903b09157537e",
     "58f6b227f298f1f8c74e567fdccb34185f58dffa6d0d9c99392d3ec4d92d7df7",
     "d5a3e095cb8481310d63be866894642d1f7113aba1669277ea55e764da3ac84a",
-    "9a39ddd0a398237271a80cbe2ca4edd280684fda0e65406981f83e535039c56e"
+    "9a39ddd0a398237271a80cbe2ca4edd280684fda0e65406981f83e535039c56e",
+    "ddf659c8d3eeb9750c377391790292cfe76eec94a5a744207351232491597757",
+    "4d2fde13ad65ce1499843c203fcfd47cda6632a59c4f0f7c25658bf43d60ae6c",
+    "769682748e865b8f24eb7a8278c7419324191502df7c0b850f60e665773e5c27",
+    "bb558f6b6820ebd0a47f8a7633732d6221f19fe524e8deb0467f2b023267bf38",
+    "90e17123d60cc454c3c494e08aa076cae14f13c95b3cce19e7b7fc0530ac8fb2"
   ],
-  "nextId": 724
+  "nextId": 729
 }
